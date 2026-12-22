@@ -240,6 +240,7 @@
 | Place | World | Made by | Engine | AI | Code |
 |---|---|---|---|---|---|
 | Curvelo, BR | **[Curvelo 3D](https://dmoliveira.github.io/curvelo-3d-minas-gerais-brasil/)**. Walk through the historic centre. | [dmoliveira](https://github.com/dmoliveira) | three.js |  | [no licence](https://github.com/dmoliveira/curvelo-3d-minas-gerais-brasil) |
+| Mexico City, MX | **[Radar Normativo MX · Explorador 3D de la CDMX](https://radar-normativo.com.mx/cdmx/)**. Explore Mexico City from above or switch to Modo Calle on desktop to walk or cycle. Read more: [Quetzali Ramírez Guillen on X](https://x.com/QuetzalRG/status/2135401945276022933). | [Quetzali Ramírez Guillen](https://x.com/QuetzalRG) | not stated |  | not public |
 | San Juan, PR | **[Procedural San Juan](https://webgpu-demos.github.io/procedural-sanjuan/)**. The city from public data, on foot, by car, by bicycle or in the air. | [webgpu-demos](https://github.com/webgpu-demos) | three.js |  | [no licence](https://github.com/webgpu-demos/procedural-sanjuan) |
 | Santiago, CL | **[Paseo Providencia](https://providencia.pedro-bahamondes.com/)**. The district of Providencia in a VW Beetle, with jobs and night races. | [pibahamondesw](https://github.com/pibahamondesw) | three.js |  | [MIT](https://github.com/pibahamondesw/paseo-providencia) |
 

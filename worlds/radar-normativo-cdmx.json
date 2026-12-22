@@ -1,0 +1,15 @@
+{
+  "roamhere": "0.1",
+  "id": "radar-normativo-cdmx",
+  "checked": "2026-12-23",
+  "name": "Radar Normativo MX · Explorador 3D de la CDMX",
+  "place": "Mexico City",
+  "country": ["MX"],
+  "summary": "Explore Mexico City from above or switch to Modo Calle on desktop to walk or cycle",
+  "center": { "lat": 19.420107, "lon": -99.160154 },
+  "play": "https://radar-normativo.com.mx/cdmx/",
+  "makers": [{ "name": "Quetzali Ramírez Guillen", "url": "https://x.com/QuetzalRG" }],
+  "data": ["INEGI"],
+  "tags": ["walk", "bike", "fly"],
+  "links": [{ "title": "Quetzali Ramírez Guillen on X", "url": "https://x.com/QuetzalRG/status/2135401945276022933" }]
+}
