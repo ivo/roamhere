@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "luoyang-city",
+  "checked": "2026-12-22",
+  "name": "Luoyang City",
+  "place": "Luoyang",
+  "country": ["CN"],
+  "summary": "City at 1:1. Contributors can claim tasks",
+  "center": {
+    "lat": 34.6197,
+    "lon": 112.4477
+  },
+  "play": "https://davidshang93.github.io/luoyang-city/",
+  "links": [
+    { "title": "The maker's page", "url": "https://loveaigame.com/zh/cocreate/luoyang-city" }
+  ],
+  "makers": [
+    { "name": "davidshang93", "url": "https://github.com/davidshang93" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive"],
+  "source": {
+    "url": "https://github.com/davidshang93/luoyang-city",
+    "licence": "own terms"
+  }
+}

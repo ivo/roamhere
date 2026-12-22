@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "princeton-simulator",
+  "checked": "2026-12-22",
+  "name": "Princeton Simulator",
+  "place": "Princeton",
+  "country": ["US"],
+  "summary": "The Princeton campus on foot, by bike or in the air, alone or with others",
+  "center": {
+    "lat": 40.3431,
+    "lon": -74.6551
+  },
+  "play": "https://princetonsimulator.com/",
+  "makers": [
+    { "name": "Lester Yu", "url": "https://x.com/LesterYu0" }
+  ],
+  "tags": ["walk", "bike", "fly", "multiplayer"]
+}

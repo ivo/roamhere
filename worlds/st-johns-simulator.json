@@ -1,0 +1,20 @@
+{
+  "roamhere": "0.1",
+  "id": "st-johns-simulator",
+  "checked": "2026-12-22",
+  "name": "St. John’s University Simulator",
+  "place": "New York",
+  "country": ["US"],
+  "summary": "The campus in Queens with eight sights",
+  "center": {
+    "lat": 40.7214,
+    "lon": -73.7946
+  },
+  "play": "https://stjohnsnysimulator.vercel.app/",
+  "makers": [
+    {
+      "name": "Juan Cabrera"
+    }
+  ],
+  "tags": ["walk", "bike"]
+}

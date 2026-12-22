@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "k-hangang",
+  "checked": "2026-12-22",
+  "name": "K-Hangang",
+  "place": "Seoul",
+  "country": ["KR"],
+  "summary": "Shared walk in Yeouido Hangang Park",
+  "center": {
+    "lat": 37.5667,
+    "lon": 126.9783
+  },
+  "play": "https://k-hangang.com/world/",
+  "links": [
+    { "title": "The maker's story", "url": "https://dev.to/ttx478/i-built-k-hangang-a-peaceful-3d-walk-along-seouls-han-river-4jp0" }
+  ],
+  "makers": [
+    {
+      "name": "K-Hangang"
+    }
+  ],
+  "tags": ["walk", "fly", "boat", "multiplayer"]
+}

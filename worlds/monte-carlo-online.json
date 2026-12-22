@@ -1,0 +1,16 @@
+{
+  "roamhere": "0.1",
+  "id": "monte-carlo-online",
+  "checked": "2026-12-22",
+  "name": "Monte Carlo Online",
+  "place": "Monaco",
+  "country": ["MC"],
+  "summary": "Cars, boats, taxi jobs and police chases, alone or with other players",
+  "center": {
+    "lat": 43.7323,
+    "lon": 7.4277
+  },
+  "play": "https://montecarlo.st/",
+  "engine": "three.js †",
+  "tags": ["walk", "drive", "boat", "multiplayer", "missions"]
+}

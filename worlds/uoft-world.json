@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "uoft-world",
+  "checked": "2026-12-22",
+  "name": "UofT World",
+  "place": "Toronto",
+  "country": ["CA"],
+  "summary": "The St. George campus of the University of Toronto at full scale, with other players and snowball fights",
+  "center": {
+    "lat": 43.6629,
+    "lon": -79.3957
+  },
+  "play": "https://uoftsimulator.com/",
+  "makers": [
+    { "name": "Kabir", "url": "https://x.com/fund_kabir" }
+  ],
+  "tags": ["walk", "multiplayer"]
+}

@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "ut-dallas-simulator",
+  "checked": "2026-12-22",
+  "name": "UT Dallas Simulator",
+  "place": "Richardson",
+  "country": ["US"],
+  "summary": "The campus and the area around it, on foot, by bike, on a skateboard or in the air",
+  "center": {
+    "lat": 32.9858,
+    "lon": -96.7501
+  },
+  "play": "https://utdsimulator.vercel.app/",
+  "makers": [
+    { "name": "@abd4laTX", "url": "https://x.com/abd4laTX" }
+  ],
+  "tags": ["walk", "bike", "fly"]
+}

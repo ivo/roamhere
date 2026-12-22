@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "stanford-simulator",
+  "checked": "2026-12-22",
+  "name": "Stanford Simulator",
+  "place": "Stanford",
+  "country": ["US"],
+  "summary": "University campus on foot and by bike, from the Oval to Hoover Tower",
+  "center": {
+    "lat": 37.4292,
+    "lon": -122.1695
+  },
+  "play": "https://stanfordsimulator.com/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/matthewyuart/status/2127181770022150152" }
+  ],
+  "makers": [
+    {
+      "name": "Matthew Yu"
+    }
+  ],
+  "tags": ["walk", "bike"]
+}

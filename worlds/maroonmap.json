@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "maroonmap",
+  "checked": "2026-12-22",
+  "name": "MaroonMap",
+  "place": "College Station",
+  "country": ["US"],
+  "summary": "The campus of Texas A&M University and 13 of its traditions",
+  "center": {
+    "lat": 30.6187,
+    "lon": -96.3365
+  },
+  "play": "https://maroonmap.com/",
+  "makers": [
+    { "name": "Joseph M", "url": "https://x.com/josephmorgan96" }
+  ],
+  "tags": ["walk", "bike", "multiplayer"]
+}

@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "ratikka",
+  "checked": "2026-12-22",
+  "name": "Ratikka",
+  "place": "Helsinki",
+  "country": ["FI"],
+  "summary": "Tram, metro and train simulator with real timetables. You can get off and walk",
+  "center": {
+    "lat": 60.1666,
+    "lon": 24.9435
+  },
+  "play": "https://ratikka.emiliarepo.dev",
+  "makers": [
+    { "name": "emiliarepo", "url": "https://github.com/emiliarepo" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "transit"],
+  "source": {
+    "url": "https://github.com/emiliarepo/ratikka",
+    "licence": "no licence"
+  }
+}

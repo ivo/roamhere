@@ -1,0 +1,19 @@
+{
+  "roamhere": "0.1",
+  "id": "barockstadt-solothurn",
+  "checked": "2026-12-22",
+  "name": "Barockstadt Solothurn",
+  "place": "Solothurn",
+  "country": ["CH"],
+  "summary": "The old town and the cathedral on foot, in four languages",
+  "center": {
+    "lat": 47.2083,
+    "lon": 7.5371
+  },
+  "play": "https://solothurn3d.ch/",
+  "makers": [
+    { "name": "Alain Kaiser", "url": "https://x.com/alainkbuilds" }
+  ],
+  "data": ["swisstopo", "Amtliche Vermessung Kanton Solothurn"],
+  "tags": ["walk"]
+}

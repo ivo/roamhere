@@ -1,0 +1,28 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-new-york",
+  "checked": "2026-12-22",
+  "name": "Slop New York",
+  "place": "New York",
+  "country": ["US"],
+  "summary": "Manhattan by foot, car, bicycle and helicopter. The base for many other cities",
+  "center": {
+    "lat": 40.758,
+    "lon": -73.9855
+  },
+  "play": "https://mrdoob.github.io/slop-newyork/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/mrdoob/status/2113177383658561721" },
+    { "title": "Hacker News", "url": "https://news.ycombinator.com/item?id=50193682" }
+  ],
+  "makers": [
+    { "name": "mrdoob", "url": "https://github.com/mrdoob" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "NYC Open Data"],
+  "tags": ["walk", "drive", "bike", "fly"],
+  "source": {
+    "url": "https://github.com/mrdoob/slop-newyork",
+    "licence": "MIT"
+  }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+private/
+dist/
+.env*
+CLAUDE.local.md

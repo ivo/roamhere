@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-sz",
+  "checked": "2026-12-22",
+  "name": "GTA_SZ",
+  "place": "Shenzhen",
+  "country": ["CN"],
+  "summary": "On foot and by car, with missions. Others already build on it",
+  "center": {
+    "lat": 22.5446,
+    "lon": 114.0545
+  },
+  "play": "https://gtasz.vercel.app",
+  "makers": [
+    { "name": "linranff", "url": "https://github.com/linranff" }
+  ],
+  "engine": "Babylon.js",
+  "data": ["OpenStreetMap", "Copernicus DEM"],
+  "tags": ["walk", "drive", "missions"],
+  "source": {
+    "url": "https://github.com/linranff/GTA_SZ",
+    "licence": "MIT"
+  }
+}

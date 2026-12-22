@@ -1,0 +1,29 @@
+{
+  "roamhere": "0.1",
+  "id": "procedural-san-juan",
+  "checked": "2026-12-22",
+  "name": "Procedural San Juan",
+  "place": "San Juan",
+  "country": ["PR"],
+  "summary": "The city from public data, on foot, by car, by bicycle or in the air",
+  "center": {
+    "lat": 18.3842,
+    "lon": -66.0534
+  },
+  "play": "https://webgpu-demos.github.io/procedural-sanjuan/",
+  "makers": [
+    { "name": "webgpu-demos", "url": "https://github.com/webgpu-demos" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "Overture Maps", "USGS", "PLATEAU", "AWS Terrain Tiles"],
+  "tags": ["walk", "drive", "bike", "fly"],
+  "source": {
+    "url": "https://github.com/webgpu-demos/procedural-sanjuan",
+    "licence": "no licence"
+  },
+  "jump": {
+    "spawns": [
+      { "name": "Condado", "url": "https://webgpu-demos.github.io/procedural-sanjuan/?area=condado" }
+    ]
+  }
+}

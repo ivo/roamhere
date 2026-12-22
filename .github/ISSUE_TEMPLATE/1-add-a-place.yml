@@ -1,0 +1,45 @@
+name: Add a place
+description: A world of a real place, yours or one that you found
+title: 'Add: '
+labels: [world]
+body:
+  - type: input
+    id: play
+    attributes:
+      label: Link to the world
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Place and country
+    validations:
+      required: true
+  - type: input
+    id: maker
+    attributes:
+      label: Maker
+      description: The name that they use in public for this project. No private names or addresses.
+  - type: input
+    id: view
+    attributes:
+      label: Link to a good view
+      description: Optional. A deep link that puts the player where the picture for the website should be. We take the picture.
+      placeholder: https://
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: What fits?
+      options:
+        - label: It shows a real place, from real map, terrain or building data
+        - label: It is 3D, and you are inside it on foot or in a vehicle
+        - label: You choose your own way
+        - label: You can play in the browser without an account and without personal data
+        - label: It is free
+        - label: It has no advertising
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: Announcement, public code, map sources, engine, AI tools.

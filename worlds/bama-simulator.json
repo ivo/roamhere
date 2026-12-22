@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "bama-simulator",
+  "checked": "2026-12-22",
+  "name": "Bama Simulator",
+  "place": "Tuscaloosa",
+  "country": ["US"],
+  "summary": "The campus of the University of Alabama, free or against the clock",
+  "center": {
+    "lat": 33.214,
+    "lon": -87.5391
+  },
+  "play": "https://bama-sim.vercel.app/",
+  "makers": [
+    { "name": "Vedanta", "url": "https://x.com/thvdnta" }
+  ],
+  "tags": ["walk", "missions"]
+}

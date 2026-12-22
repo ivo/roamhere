@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "bamla-ch",
+  "checked": "2026-12-22",
+  "name": "Bamla.ch",
+  "place": "Bamlach",
+  "country": ["DE"],
+  "summary": "A village in the Markgräflerland, multiplayer",
+  "center": {
+    "lat": 47.7173,
+    "lon": 7.5473
+  },
+  "play": "https://bamla.ch",
+  "makers": [
+    { "name": "junkibunki", "url": "https://github.com/junkibunki" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "LGL Baden-Württemberg"],
+  "tags": ["walk", "drive", "multiplayer", "missions"],
+  "source": {
+    "url": "https://github.com/junkibunki/Bamla.ch",
+    "licence": "no licence"
+  }
+}

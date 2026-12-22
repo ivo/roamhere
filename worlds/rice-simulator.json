@@ -1,0 +1,20 @@
+{
+  "roamhere": "0.1",
+  "id": "rice-simulator",
+  "checked": "2026-12-22",
+  "name": "Rice Simulator",
+  "place": "Houston",
+  "country": ["US"],
+  "summary": "Rice University on foot, by scooter or in the air, with the weather of today",
+  "center": {
+    "lat": 29.7174,
+    "lon": -95.4018
+  },
+  "play": "https://ricesimulator.com/",
+  "makers": [
+    {
+      "name": "Michael McNeil"
+    }
+  ],
+  "tags": ["walk", "fly", "multiplayer"]
+}

@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "altenburg-world",
+  "checked": "2026-12-22",
+  "name": "Altenburg.world",
+  "place": "Altenburg",
+  "country": ["DE"],
+  "summary": "The Christmas market, the castle and the island zoo, now and in past centuries",
+  "center": {
+    "lat": 50.985,
+    "lon": 12.434
+  },
+  "play": "https://www.altenburg.world/",
+  "links": [
+    { "title": "Leipziger Volkszeitung", "url": "https://www.lvz.de/lokales/altenburger-land/altenburg-gta-in-der-skatstadt-grafiker-erschafft-digitale-3d-welt-ICZCAW5YSNB3RBPIUBWHAVC6IQ.html" }
+  ],
+  "makers": [
+    {
+      "name": "Michael Herrmann"
+    }
+  ],
+  "tags": ["walk", "history"]
+}

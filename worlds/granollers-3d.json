@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "granollers-3d",
+  "checked": "2026-12-22",
+  "name": "Granollers in 3D",
+  "place": "Granollers",
+  "country": [
+    "ES"
+  ],
+  "summary": "The portfolio of a developer as a town. Visit the office first, then walk through the streets and find 8 secrets",
+  "center": {
+    "lat": 41.6081,
+    "lon": 2.2876
+  },
+  "play": "https://danimarin.dev/",
+  "links": [
+    {
+      "title": "The maker on X",
+      "url": "https://x.com/danimarin_04/status/2135137282172530904"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Dani Marín",
+      "url": "https://x.com/danimarin_04"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "ICGC",
+    "Catastro"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

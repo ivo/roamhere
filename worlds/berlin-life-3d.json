@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "berlin-life-3d",
+  "checked": "2026-12-22",
+  "name": "Berlin Life 3D",
+  "place": "Berlin",
+  "country": ["DE"],
+  "summary": "A day in Berlin: walk, drive, ride the S-Bahn, visit cafés",
+  "center": {
+    "lat": 52.5174,
+    "lon": 13.3951
+  },
+  "play": "https://contactnasriimen-ctrl.github.io/berlin-life-3d/",
+  "makers": [
+    { "name": "contactnasriimen-ctrl", "url": "https://github.com/contactnasriimen-ctrl" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "transit"],
+  "source": {
+    "url": "https://github.com/contactnasriimen-ctrl/berlin-life-3d",
+    "licence": "no licence"
+  }
+}

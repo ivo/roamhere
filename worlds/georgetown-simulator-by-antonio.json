@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "georgetown-simulator-by-antonio",
+  "checked": "2026-12-22",
+  "name": "Georgetown Simulator",
+  "place": "Washington",
+  "country": ["US"],
+  "summary": "The Georgetown campus with the clock tower of Healy Hall and the Exorcist Steps",
+  "center": {
+    "lat": 38.9076,
+    "lon": -77.0723
+  },
+  "play": "https://georgetown-simulator.vercel.app/",
+  "makers": [
+    { "name": "@antnoniooo", "url": "https://x.com/antnoniooo" }
+  ],
+  "tags": ["walk", "bike"]
+}

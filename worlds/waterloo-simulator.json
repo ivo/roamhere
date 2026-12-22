@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "waterloo-simulator",
+  "checked": "2026-12-22",
+  "name": "Waterloo Simulator",
+  "place": "Waterloo",
+  "country": ["CA"],
+  "summary": "The University of Waterloo on foot, by bike or in a racing car around Ring Road. You can also be a goose",
+  "center": {
+    "lat": 43.4723,
+    "lon": -80.5449
+  },
+  "play": "https://waterloo-simulator.vercel.app/",
+  "makers": [
+    { "name": "Rohanth Marem", "url": "https://x.com/rohanth" }
+  ],
+  "tags": ["walk", "bike", "drive", "multiplayer"]
+}

@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-theft-auto-vibe-city",
+  "checked": "2026-12-22",
+  "name": "Grand Theft Auto: Vibe City",
+  "place": "Singapore",
+  "country": ["SG"],
+  "summary": "The centre on foot, by car, by boat and in the air, with a story",
+  "center": {
+    "lat": 1.2868,
+    "lon": 103.8545
+  },
+  "play": "https://vibe-city-sg.vercel.app/",
+  "makers": [
+    { "name": "realityzero", "url": "https://github.com/realityzero" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "fly", "boat", "missions"],
+  "source": {
+    "url": "https://github.com/realityzero/vibe-city-sg"
+  }
+}

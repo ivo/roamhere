@@ -1,0 +1,26 @@
+name: Correct or remove an entry
+description: Makers do not need to give a reason
+title: 'Change: '
+labels: [correction]
+body:
+  - type: input
+    id: world
+    attributes:
+      label: World
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What do you want?
+      options:
+        - Correct the entry
+        - Remove the entry
+        - Remove the picture
+        - Report a dead link
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: What is right?

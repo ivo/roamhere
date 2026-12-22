@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "web-bornheim",
+  "checked": "2026-12-22",
+  "name": "web.bornheim",
+  "place": "Frankfurt am Main",
+  "country": ["DE"],
+  "summary": "All of Frankfurt, starting in the Bornheim district",
+  "center": {
+    "lat": 50.1106,
+    "lon": 8.6821
+  },
+  "play": "https://nixblick.github.io/web.bornheim/",
+  "makers": [
+    { "name": "nixblick", "url": "https://github.com/nixblick" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "missions"],
+  "source": {
+    "url": "https://github.com/nixblick/web.bornheim",
+    "licence": "no licence"
+  }
+}

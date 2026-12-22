@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "cherwell-valley-motor-club",
+  "checked": "2026-12-22",
+  "name": "Cherwell Valley Motor Club",
+  "place": "North Oxfordshire",
+  "country": ["GB"],
+  "summary": "Classic cars on village roads, with multiplayer races",
+  "center": {
+    "lat": 52.0602,
+    "lon": -1.3403
+  },
+  "play": "https://cherwellvalleymotorclub.app",
+  "links": [
+    { "title": "The maker on Hacker News", "url": "https://news.ycombinator.com/item?id=50574412" }
+  ],
+  "makers": [
+    { "name": "johnwards", "url": "https://news.ycombinator.com/item?id=50574412" }
+  ],
+  "ai": "Claude",
+  "tags": ["drive", "multiplayer"]
+}

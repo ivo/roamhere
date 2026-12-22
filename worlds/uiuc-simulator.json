@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "uiuc-simulator",
+  "checked": "2026-12-22",
+  "name": "UIUC Simulator",
+  "place": "Urbana-Champaign",
+  "country": ["US"],
+  "summary": "The campus of the University of Illinois at full scale, with the time and weather of today",
+  "center": {
+    "lat": 40.1074,
+    "lon": -88.2272
+  },
+  "play": "https://victorliwentao.github.io/uiuc-simulator/",
+  "makers": [
+    { "name": "Victor", "url": "https://x.com/Is__Victor" }
+  ],
+  "tags": ["walk"]
+}

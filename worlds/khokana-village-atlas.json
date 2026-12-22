@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "khokana-village-atlas",
+  "checked": "2026-12-22",
+  "name": "Khokana Village Atlas",
+  "place": "Khokana",
+  "country": ["NP"],
+  "summary": "The historic centre on foot, with a temple and an oil workshop",
+  "center": {
+    "lat": 27.6358,
+    "lon": 85.2981
+  },
+  "play": "https://khokana.live/",
+  "makers": [
+    { "name": "Prensu", "url": "https://github.com/Prensu" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "AWS Terrain Tiles"],
+  "tags": ["walk"],
+  "source": {
+    "url": "https://github.com/Prensu/Khokana-3d-Atlas"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "ksu-3d-campus-map",
+  "checked": "2026-12-22",
+  "name": "Kentucky State University 3D Campus",
+  "place": "Frankfort, Kentucky",
+  "country": ["US"],
+  "summary": "The campus in flight or on foot, with routes between buildings",
+  "center": {
+    "lat": 38.2004,
+    "lon": -84.8566
+  },
+  "play": "https://nischalspk.github.io/ksu-3d-campus-map/",
+  "makers": [
+    { "name": "nischalspk", "url": "https://github.com/nischalspk" }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Code",
+  "data": ["OpenStreetMap", "Overture Maps", "USGS 3DEP", "KyFromAbove"],
+  "tags": ["walk", "fly"],
+  "source": {
+    "url": "https://github.com/nischalspk/ksu-3d-campus-map",
+    "licence": "MIT"
+  }
+}

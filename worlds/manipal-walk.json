@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "manipal-walk",
+  "checked": "2026-12-22",
+  "name": "Manipal Walk",
+  "place": "Manipal",
+  "country": ["IN"],
+  "summary": "The campus town in the monsoon. Leave the hostel at 8:50 and reach the lecture before the rain",
+  "center": {
+    "lat": 13.3525,
+    "lon": 74.7928
+  },
+  "play": "https://manipal-walk.vercel.app/",
+  "makers": [
+    { "name": "Syed Suhaan", "url": "https://x.com/suhaanxsyed" }
+  ],
+  "tags": ["walk"]
+}

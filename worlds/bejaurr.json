@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "bejaurr",
+  "checked": "2026-12-22",
+  "name": "Bejaurr",
+  "place": "Seria",
+  "country": ["BN"],
+  "summary": "The coast road from Seria to Jerudong by car",
+  "center": {
+    "lat": 4.6064,
+    "lon": 114.3246
+  },
+  "play": "https://ajeemofbrunei-glitch.github.io/bejaurr/",
+  "makers": [
+    { "name": "ajeemofbrunei-glitch", "url": "https://github.com/ajeemofbrunei-glitch" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "AWS Terrain Tiles"],
+  "tags": ["drive"],
+  "source": {
+    "url": "https://github.com/ajeemofbrunei-glitch/bejaurr"
+  }
+}

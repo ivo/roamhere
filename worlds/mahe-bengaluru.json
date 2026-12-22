@@ -1,0 +1,20 @@
+{
+  "roamhere": "0.1",
+  "id": "mahe-bengaluru",
+  "checked": "2026-12-22",
+  "name": "MAHE Bengaluru",
+  "place": "Bengaluru",
+  "country": ["IN"],
+  "summary": "The campus from the hostel to the cricket terraces, free or against the clock",
+  "center": {
+    "lat": 13.148,
+    "lon": 77.614
+  },
+  "play": "https://enthusiastic-gentleness-production-315b8b8f.up.railway.app/",
+  "makers": [
+    {
+      "name": "Nishant"
+    }
+  ],
+  "tags": ["walk"]
+}

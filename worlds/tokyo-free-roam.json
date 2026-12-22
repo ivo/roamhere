@@ -1,0 +1,31 @@
+{
+  "roamhere": "0.1",
+  "id": "tokyo-free-roam",
+  "checked": "2026-12-22",
+  "name": "Tokyo Free Roam",
+  "place": "Tokyo",
+  "country": ["JP"],
+  "summary": "Five districts from surveyed data, with other players",
+  "center": {
+    "lat": 35.6769,
+    "lon": 139.7639
+  },
+  "play": "https://tokyo.liko.page",
+  "makers": [
+    { "name": "Ralphbupt", "url": "https://github.com/Ralphbupt" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "PLATEAU"],
+  "tags": ["walk", "fly", "multiplayer"],
+  "source": {
+    "url": "https://github.com/Ralphbupt/tokyo-free-roam",
+    "licence": "own terms",
+    "contributing": true
+  },
+  "jump": {
+    "spawns": [
+      { "name": "Shibuya", "url": "https://tokyo.liko.page/?area=shibuya" },
+      { "name": "Shinjuku", "url": "https://tokyo.liko.page/?area=shinjuku" }
+    ]
+  }
+}

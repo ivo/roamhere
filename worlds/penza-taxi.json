@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "penza-taxi",
+  "checked": "2026-12-22",
+  "name": "Penza Taxi",
+  "place": "Penza",
+  "country": ["RU"],
+  "summary": "Taxi game on real relief",
+  "center": {
+    "lat": 53.1953,
+    "lon": 45.019
+  },
+  "play": "https://mikky-a.github.io/penza-taxi/",
+  "makers": [
+    { "name": "mikky-a", "url": "https://github.com/mikky-a" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "Copernicus DEM", "AWS Terrain Tiles"],
+  "tags": ["drive", "missions"],
+  "source": {
+    "url": "https://github.com/mikky-a/penza-taxi",
+    "licence": "no licence"
+  }
+}

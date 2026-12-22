@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-latur",
+  "checked": "2026-12-22",
+  "name": "GTA Latur",
+  "place": "Latur",
+  "country": ["IN"],
+  "summary": "Drive an auto-rickshaw through the city",
+  "center": {
+    "lat": 18.3553,
+    "lon": 76.7549
+  },
+  "play": "https://aapla-latur.web.app",
+  "makers": [
+    { "name": "abhishinde24", "url": "https://github.com/abhishinde24" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["drive", "missions"],
+  "source": {
+    "url": "https://github.com/abhishinde24/gta-latur",
+    "licence": "no licence"
+  }
+}

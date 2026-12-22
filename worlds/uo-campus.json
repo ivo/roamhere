@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "uo-campus",
+  "checked": "2026-12-22",
+  "name": "UO Campus",
+  "place": "Eugene",
+  "country": ["US"],
+  "summary": "The University of Oregon and its street trees, on foot, by bike, by scooter or in the air",
+  "center": {
+    "lat": 44.0448,
+    "lon": -123.0726
+  },
+  "play": "https://uo-campus-sim.pages.dev/",
+  "makers": [
+    { "name": "Justin Hatch", "url": "https://x.com/jjhatch11" }
+  ],
+  "tags": ["walk", "bike", "fly"]
+}

@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "palermo",
+  "checked": "2026-12-22",
+  "name": "Palermo",
+  "place": "Palermo",
+  "country": ["IT"],
+  "summary": "Jobs on a scooter in the old town and at the port, or just ride around",
+  "center": {
+    "lat": 38.1157,
+    "lon": 13.3615
+  },
+  "play": "https://chossguill.itch.io/palermo",
+  "links": [
+    { "title": "The maker's page", "url": "https://chossguill.itch.io/palermo" }
+  ],
+  "makers": [
+    { "name": "Chossguill", "url": "https://chossguill.itch.io" }
+  ],
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "missions"]
+}

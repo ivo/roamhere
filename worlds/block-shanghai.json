@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "block-shanghai",
+  "checked": "2026-12-22",
+  "name": "Block Shanghai",
+  "place": "Shanghai",
+  "country": ["CN"],
+  "summary": "Block-style city with the real metro network",
+  "center": {
+    "lat": 31.2313,
+    "lon": 121.47
+  },
+  "play": "https://shanghai.renyijiu.com/",
+  "makers": [
+    { "name": "renyijiu", "url": "https://github.com/renyijiu" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "bike", "transit", "missions"],
+  "source": {
+    "url": "https://github.com/renyijiu/block-shanghai",
+    "licence": "MIT",
+    "contributing": true
+  }
+}

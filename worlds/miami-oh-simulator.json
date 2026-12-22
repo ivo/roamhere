@@ -1,0 +1,19 @@
+{
+  "roamhere": "0.1",
+  "id": "miami-oh-simulator",
+  "checked": "2026-12-22",
+  "name": "Miami OH Simulator",
+  "place": "Oxford, Ohio",
+  "country": ["US"],
+  "summary": "The university campus and the streets of Uptown, with other players",
+  "center": {
+    "lat": 39.5103,
+    "lon": -84.7421
+  },
+  "play": "https://miamiohsimulator.com/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/AidanZarski/status/2132937836735115528" }
+  ],
+  "engine": "three.js †",
+  "tags": ["walk", "multiplayer", "missions"]
+}

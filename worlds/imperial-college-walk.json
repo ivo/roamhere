@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "imperial-college-walk",
+  "checked": "2026-12-22",
+  "name": "Imperial College Walk",
+  "place": "London",
+  "country": ["GB"],
+  "summary": "Imperial College and the museums of South Kensington, by day and by night",
+  "center": {
+    "lat": 51.4988,
+    "lon": -0.1749
+  },
+  "play": "https://imperial-sim-shubhxho.vercel.app/",
+  "makers": [
+    { "name": "shubh gupta", "url": "https://x.com/shubhgupta" }
+  ],
+  "tags": ["walk"]
+}

@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "usc-simulator",
+  "checked": "2026-12-22",
+  "name": "USC Simulator",
+  "place": "Los Angeles",
+  "country": ["US"],
+  "summary": "The campus of the University of Southern California, on foot or on an electric scooter",
+  "center": {
+    "lat": 34.0224,
+    "lon": -118.2851
+  },
+  "play": "https://usc-simulator.fly.dev/",
+  "makers": [
+    { "name": "Brady K", "url": "https://x.com/bradyk541" }
+  ],
+  "tags": ["walk", "multiplayer"]
+}

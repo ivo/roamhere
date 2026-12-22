@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "mizzou-simulator",
+  "checked": "2026-12-22",
+  "name": "Mizzou Simulator",
+  "place": "Columbia, Missouri",
+  "country": ["US"],
+  "summary": "The University of Missouri and the centre of Columbia, in the ink style of a comic",
+  "center": {
+    "lat": 38.9404,
+    "lon": -92.3277
+  },
+  "play": "https://mizzousimulator.com/",
+  "makers": [
+    { "name": "Pierce T.", "url": "https://x.com/PMT_cactus" }
+  ],
+  "tags": ["walk", "bike", "drive", "fly", "multiplayer"]
+}

@@ -1,0 +1,30 @@
+{
+  "roamhere": "0.1",
+  "id": "play-valletta",
+  "checked": "2026-12-22",
+  "name": "Play Valletta",
+  "place": "Valletta",
+  "country": ["MT"],
+  "summary": "Free walk and guided routes",
+  "center": {
+    "lat": 35.899,
+    "lon": 14.5137
+  },
+  "play": "https://playvalletta.com/",
+  "makers": [
+    { "name": "philipmeng", "url": "https://github.com/philipmeng" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk"],
+  "source": {
+    "url": "https://github.com/philipmeng/play-valletta",
+    "licence": "no licence"
+  },
+  "jump": {
+    "spawns": [
+      { "name": "Noon salute", "url": "https://playvalletta.com/?view=salute" },
+      { "name": "Guided walk", "url": "https://playvalletta.com/?walk=grand-tour" }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "georgetown-simulator",
+  "checked": "2026-12-22",
+  "name": "Georgetown Simulator",
+  "place": "Washington",
+  "country": ["US"],
+  "summary": "The campus of Georgetown University with 17 landmarks, on foot or on a scooter",
+  "center": {
+    "lat": 38.9076,
+    "lon": -77.0723
+  },
+  "play": "https://georgetownsimulator.netlify.app/",
+  "makers": [
+    { "name": "larper", "url": "https://x.com/gtown80" }
+  ],
+  "tags": ["walk"]
+}

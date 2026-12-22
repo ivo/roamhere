@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "kuznechnoe",
+  "checked": "2026-12-22",
+  "name": "Kuznechnoe",
+  "place": "Kuznechnoye",
+  "country": ["RU"],
+  "summary": "Walk through the settlement, alone or with a friend",
+  "center": {
+    "lat": 61.1132,
+    "lon": 29.8744
+  },
+  "play": "https://skulitom.github.io/Kuznechnoe/",
+  "makers": [
+    { "name": "skulitom", "url": "https://github.com/skulitom" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "Copernicus DEM"],
+  "tags": ["walk", "multiplayer"],
+  "source": {
+    "url": "https://github.com/skulitom/Kuznechnoe",
+    "licence": "MIT"
+  },
+  "jump": {
+    "template": "https://skulitom.github.io/Kuznechnoe/#walk={lat},{lon},0,0,62",
+    "spawns": [
+      { "name": "Station", "url": "https://skulitom.github.io/Kuznechnoe/#view=station" },
+      { "name": "Stadium", "url": "https://skulitom.github.io/Kuznechnoe/#view=stadium" },
+      { "name": "Forest pond", "url": "https://skulitom.github.io/Kuznechnoe/#view=forest-pond" }
+    ]
+  }
+}

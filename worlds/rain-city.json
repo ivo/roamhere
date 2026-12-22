@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "rain-city",
+  "checked": "2026-12-22",
+  "name": "Rain City",
+  "place": "Vancouver",
+  "country": ["CA"],
+  "summary": "Cars, bikes and walking. Prototype",
+  "center": {
+    "lat": 49.2609,
+    "lon": -123.114
+  },
+  "play": "https://arrypandher.github.io/rain-city-vancouver/",
+  "links": [
+    { "title": "BC + AI", "url": "https://bc-ai.ca/news/vancouver-civic-simulations" }
+  ],
+  "makers": [
+    { "name": "ArryPandher", "url": "https://github.com/ArryPandher" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "bike"],
+  "source": {
+    "url": "https://github.com/ArryPandher/rain-city-vancouver",
+    "licence": "own terms"
+  }
+}

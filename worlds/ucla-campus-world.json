@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "ucla-campus-world",
+  "checked": "2026-12-22",
+  "name": "UCLA Campus World",
+  "place": "Los Angeles",
+  "country": ["US"],
+  "summary": "The campus of UCLA with other players and the stories of its buildings",
+  "center": {
+    "lat": 34.0699,
+    "lon": -118.4438
+  },
+  "play": "https://uclasimulator.com/",
+  "makers": [
+    { "name": "Tyler Xiao", "url": "https://x.com/tylerxdev" }
+  ],
+  "tags": ["walk", "multiplayer", "history"]
+}

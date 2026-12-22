@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "pune-open-city",
+  "checked": "2026-12-22",
+  "name": "Pune Open City",
+  "place": "Pune",
+  "country": ["IN"],
+  "summary": "Central Pune with traffic and monsoon",
+  "center": {
+    "lat": 18.5214,
+    "lon": 73.8545
+  },
+  "play": "https://pune-open-city.vercel.app",
+  "makers": [
+    { "name": "prajwal080501", "url": "https://github.com/prajwal080501" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "Copernicus DEM"],
+  "tags": ["walk", "drive", "missions"],
+  "source": {
+    "url": "https://github.com/prajwal080501/pune-open-city",
+    "licence": "no licence"
+  }
+}

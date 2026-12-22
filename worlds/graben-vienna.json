@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "graben-vienna",
+  "checked": "2026-12-22",
+  "name": "Graben, Vienna",
+  "place": "Vienna",
+  "country": ["AT"],
+  "summary": "A walk on the Graben on an evening in December",
+  "center": {
+    "lat": 48.2089,
+    "lon": 16.3698
+  },
+  "play": "https://vienna.homemade.dev/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/tunctn_/status/2135291554201735374" }
+  ],
+  "makers": [
+    { "name": "tunctn_", "url": "https://x.com/tunctn_" }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": ["Open data of the city"],
+  "tags": ["walk", "multiplayer"]
+}

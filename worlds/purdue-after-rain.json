@@ -1,0 +1,20 @@
+{
+  "roamhere": "0.1",
+  "id": "purdue-after-rain",
+  "checked": "2026-12-22",
+  "name": "Purdue After Rain",
+  "place": "West Lafayette",
+  "country": ["US"],
+  "summary": "The Purdue campus, Chauncey Village and the airport, with snowball fights",
+  "center": {
+    "lat": 40.4237,
+    "lon": -86.9212
+  },
+  "play": "https://rapid-shape-820d.kim3649.workers.dev/",
+  "makers": [
+    {
+      "name": "Joonyeoup Kim"
+    }
+  ],
+  "tags": ["walk", "multiplayer"]
+}

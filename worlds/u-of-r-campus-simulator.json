@@ -1,0 +1,20 @@
+{
+  "roamhere": "0.1",
+  "id": "u-of-r-campus-simulator",
+  "checked": "2026-12-22",
+  "name": "U of R Campus Simulator",
+  "place": "Regina",
+  "country": ["CA"],
+  "summary": "The main campus of the University of Regina through all seasons",
+  "center": {
+    "lat": 50.4157,
+    "lon": -104.5877
+  },
+  "play": "https://www.uofrsimulator.com/",
+  "makers": [
+    {
+      "name": "Nisarg Dolasiya"
+    }
+  ],
+  "tags": ["walk", "fly"]
+}

@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-a-bike-through-new-york",
+  "checked": "2026-12-22",
+  "name": "Ride a bike through New York",
+  "place": "New York",
+  "country": ["US"],
+  "summary": "Land on a bike and ride anywhere in Manhattan",
+  "center": {
+    "lat": 40.758,
+    "lon": -73.9855
+  },
+  "play": "https://bikenyc.netlify.app/",
+  "links": [
+    { "title": "Inven Global", "url": "https://www.invenglobal.com/articles/30341/100-claude-opus-56-agents-rebuild-manhattan-and-you-can-bike-through-it" },
+    { "title": "Codrops", "url": "https://tympanus.net/codrops/discover/ride-a-bike-through-new-york/" }
+  ],
+  "makers": [
+    { "name": "Anmol Tukrel", "url": "https://x.com/anmoltukrel" }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6 †",
+  "tags": ["bike"]
+}

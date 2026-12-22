@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "uchicago-simulator",
+  "checked": "2026-12-22",
+  "name": "UChicago Simulator",
+  "place": "Chicago",
+  "country": ["US"],
+  "summary": "The University of Chicago and Hyde Park, on foot or by bike, with 142 places to find",
+  "center": {
+    "lat": 41.7886,
+    "lon": -87.5987
+  },
+  "play": "https://uchicagosimulator.com/",
+  "makers": [
+    { "name": "tech dude", "url": "https://x.com/techdude42" }
+  ],
+  "tags": ["walk", "bike"]
+}

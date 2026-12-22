@@ -1,0 +1,20 @@
+{
+  "roamhere": "0.1",
+  "id": "queens-simulator",
+  "checked": "2026-12-22",
+  "name": "Queen’s Simulator",
+  "place": "Kingston",
+  "country": ["CA"],
+  "summary": "Queen’s University on foot or by bike, with a tour of nine places",
+  "center": {
+    "lat": 44.2253,
+    "lon": -76.4951
+  },
+  "play": "https://queens-simulator.vercel.app/",
+  "makers": [
+    {
+      "name": "Henrique Sponchiado"
+    }
+  ],
+  "tags": ["walk", "bike", "multiplayer"]
+}

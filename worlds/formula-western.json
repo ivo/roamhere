@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "formula-western",
+  "checked": "2026-12-22",
+  "name": "Formula Western",
+  "place": "London, Ontario",
+  "country": ["CA"],
+  "summary": "Western University from the driver’s seat, in free drive or in a race with friends",
+  "center": {
+    "lat": 43.0096,
+    "lon": -81.2737
+  },
+  "play": "https://fwestern.ca/",
+  "makers": [
+    { "name": "Rohanth Marem", "url": "https://x.com/rohanth" }
+  ],
+  "tags": ["drive", "multiplayer"]
+}

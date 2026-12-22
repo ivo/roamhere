@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "indiranagar-3d",
+  "checked": "2026-12-22",
+  "name": "Indiranagar in 3D",
+  "place": "Bengaluru",
+  "country": [
+    "IN"
+  ],
+  "summary": "The Indiranagar district on foot, with company offices and places to eat",
+  "center": {
+    "lat": 12.9719,
+    "lon": 77.6412
+  },
+  "play": "https://map.blrstartup.club/",
+  "links": [
+    {
+      "title": "The maker on X",
+      "url": "https://x.com/0xaxit/status/2135126324843081748"
+    }
+  ],
+  "makers": [
+    {
+      "name": "axit",
+      "url": "https://x.com/0xaxit"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "ads": "Job offers of companies in the district",
+  "tags": [
+    "walk"
+  ]
+}

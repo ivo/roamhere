@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "drive-thru-mnl",
+  "checked": "2026-12-22",
+  "name": "Drive Thru MNL",
+  "place": "Metro Manila",
+  "country": ["PH"],
+  "summary": "Low-poly driving game",
+  "center": {
+    "lat": 14.5904,
+    "lon": 120.9804
+  },
+  "play": "https://drive-thru-mnl.vercel.app",
+  "makers": [
+    { "name": "ajs0905", "url": "https://github.com/ajs0905" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["drive"],
+  "source": {
+    "url": "https://github.com/ajs0905/drive-thru-mnl",
+    "licence": "MIT"
+  }
+}

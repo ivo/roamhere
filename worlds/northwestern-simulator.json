@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "northwestern-simulator",
+  "checked": "2026-12-22",
+  "name": "Northwestern Simulator",
+  "place": "Evanston",
+  "country": ["US"],
+  "summary": "The campus on Lake Michigan with the weather of today, on foot, by bike or with a jetpack",
+  "center": {
+    "lat": 42.0565,
+    "lon": -87.6753
+  },
+  "play": "https://northwesternsimulator.com/",
+  "makers": [
+    { "name": "Ferdy Salmons", "url": "https://x.com/FerdySalmons" }
+  ],
+  "tags": ["walk", "bike", "fly", "multiplayer"]
+}

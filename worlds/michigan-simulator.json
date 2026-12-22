@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "michigan-simulator",
+  "checked": "2026-12-22",
+  "name": "Michigan Simulator",
+  "place": "Ann Arbor",
+  "country": ["US"],
+  "summary": "Ann Arbor in the snow, from North Campus to the Big House, with a golf course",
+  "center": {
+    "lat": 42.278,
+    "lon": -83.7382
+  },
+  "play": "https://umichsimulator.com/",
+  "makers": [
+    { "name": "Levi Kaplan", "url": "https://x.com/l3vikaplan" }
+  ],
+  "tags": ["walk", "bike"]
+}

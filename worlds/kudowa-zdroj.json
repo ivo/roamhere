@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "kudowa-zdroj",
+  "checked": "2026-12-22",
+  "name": "Kudowa-Zdrój",
+  "place": "Kudowa-Zdrój",
+  "country": ["PL"],
+  "summary": "144 km² around a spa town. The maker built it by voice, through an old Echo Dot",
+  "center": {
+    "lat": 50.442,
+    "lon": 16.2416
+  },
+  "play": "https://kudowa-zdroj.kotrys.dev/?lang=en",
+  "links": [
+    { "title": "The maker's story", "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/" },
+    { "title": "Hacker News", "url": "https://news.ycombinator.com/item?id=50876644" },
+    { "title": "24klodzko", "url": "https://24klodzko.pl/kudowa-zdroj-w-interaktywnej-grze-ciekawy-projekt-mieszkanca-uzdrowiska/" }
+  ],
+  "makers": [
+    {
+      "name": "Bartosz Kotrys"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "GPT-6.2 Astra and Sol, Codex",
+  "tags": ["walk", "drive", "bike", "fly"]
+}

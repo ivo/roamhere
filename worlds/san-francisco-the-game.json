@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "san-francisco-the-game",
+  "checked": "2026-12-22",
+  "name": "San Francisco: The Game",
+  "place": "San Francisco",
+  "country": ["US"],
+  "summary": "Climb buildings and drive cars",
+  "center": {
+    "lat": 37.7879,
+    "lon": -122.4075
+  },
+  "play": "https://sf.thijs.gg/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/cdngdev/status/2091909073038082139" },
+    { "title": "Hacker News", "url": "https://news.ycombinator.com/item?id=49422784" },
+    { "title": "Runtime Wire", "url": "https://runtimewire.com/article/a-stanford-builder-turns-apple-maps-into-a-playable-san-francisco-game" }
+  ],
+  "makers": [
+    {
+      "name": "thijs.gg"
+    }
+  ],
+  "engine": "three.js †",
+  "ai": "Codex †",
+  "tags": ["walk", "drive", "multiplayer"]
+}

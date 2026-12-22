@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "babson-simulator",
+  "checked": "2026-12-22",
+  "name": "Babson Simulator",
+  "place": "Wellesley",
+  "country": ["US"],
+  "summary": "Babson College with a story about a student company, or free roaming with friends",
+  "center": {
+    "lat": 42.298,
+    "lon": -71.265
+  },
+  "play": "https://babsonsim.com/",
+  "makers": [
+    { "name": "Nabeel Ishoof", "url": "https://x.com/nabs_labs" }
+  ],
+  "tags": ["walk", "drive", "missions", "multiplayer"]
+}

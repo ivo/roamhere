@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "helsinki-rides",
+  "checked": "2026-12-22",
+  "name": "Helsinki Rides",
+  "place": "Helsinki",
+  "country": ["FI"],
+  "summary": "Central Helsinki on foot and by car",
+  "center": {
+    "lat": 60.1666,
+    "lon": 24.9435
+  },
+  "play": "https://mattitynka.github.io/Helsinki-rides/",
+  "makers": [
+    { "name": "MattiTynka", "url": "https://github.com/MattiTynka" }
+  ],
+  "engine": "three.js",
+  "tags": ["walk", "drive", "fly"],
+  "source": {
+    "url": "https://github.com/MattiTynka/Helsinki-rides",
+    "licence": "own terms",
+    "contributing": true
+  }
+}

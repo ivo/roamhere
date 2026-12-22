@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "lublin-3d-drive",
+  "checked": "2026-12-22",
+  "name": "Lublin 3D Drive",
+  "place": "Lublin",
+  "country": ["PL"],
+  "summary": "Driving on photorealistic map tiles",
+  "center": {
+    "lat": 51.2506,
+    "lon": 22.5701
+  },
+  "play": "https://lublin-drive-game.vercel.app",
+  "makers": [
+    { "name": "kamil2143", "url": "https://github.com/kamil2143" }
+  ],
+  "engine": "CesiumJS",
+  "ai": "Claude Code, Opus 5.5",
+  "data": ["OpenStreetMap"],
+  "tags": ["drive", "missions"],
+  "source": {
+    "url": "https://github.com/kamil2143/lublin-drive-game",
+    "licence": "no licence"
+  }
+}

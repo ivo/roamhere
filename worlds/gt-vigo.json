@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "gt-vigo",
+  "checked": "2026-12-22",
+  "name": "GT Vigo",
+  "place": "Vigo",
+  "country": ["ES"],
+  "summary": "City and estuary with ships, ferries and missions",
+  "center": {
+    "lat": 42.1986,
+    "lon": -8.728
+  },
+  "play": "https://ccp85.github.io/gt-vigo/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/ccastroperez/status/2132170528207303104" }
+  ],
+  "makers": [
+    { "name": "ccp85", "url": "https://github.com/ccp85" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "Overture Maps", "IGN"],
+  "tags": ["walk", "drive", "bike", "fly", "boat", "missions"],
+  "source": {
+    "url": "https://github.com/ccp85/gt-vigo",
+    "licence": "no licence"
+  }
+}

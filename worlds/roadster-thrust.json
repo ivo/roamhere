@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "roadster-thrust",
+  "checked": "2026-12-22",
+  "name": "Roadster Thrust",
+  "place": "Madrid",
+  "country": ["ES"],
+  "summary": "Stunt driving on the Gran Vía, in one HTML file",
+  "center": {
+    "lat": 40.4168,
+    "lon": -3.7035
+  },
+  "play": "https://josemingorance.github.io/roadster-thrust/",
+  "makers": [
+    { "name": "josemingorance", "url": "https://github.com/josemingorance" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["drive", "fly", "missions"],
+  "source": {
+    "url": "https://github.com/josemingorance/roadster-thrust",
+    "licence": "own terms"
+  }
+}

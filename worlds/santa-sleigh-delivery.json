@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "santa-sleigh-delivery",
+  "checked": "2026-12-22",
+  "name": "Santa Sleigh Delivery",
+  "place": "Winnipeg",
+  "country": ["CA"],
+  "summary": "Winter delivery game, on the road and in the air",
+  "center": {
+    "lat": 49.8955,
+    "lon": -97.1385
+  },
+  "play": "https://harpreetsahota204.github.io/xmas_game/",
+  "makers": [
+    { "name": "harpreetsahota204", "url": "https://github.com/harpreetsahota204" }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Code",
+  "data": ["OpenStreetMap"],
+  "tags": ["drive", "fly", "missions"],
+  "source": {
+    "url": "https://github.com/harpreetsahota204/xmas_game",
+    "licence": "own terms"
+  }
+}

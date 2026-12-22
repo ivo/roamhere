@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-udaipur",
+  "checked": "2026-12-22",
+  "name": "GTA Udaipur",
+  "place": "Udaipur",
+  "country": ["IN"],
+  "summary": "The whole city at full size",
+  "center": {
+    "lat": 24.5787,
+    "lon": 73.6863
+  },
+  "play": "https://gta-udaipur-amber.vercel.app",
+  "makers": [
+    { "name": "ejekanshjain", "url": "https://github.com/ejekanshjain" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk"],
+  "source": {
+    "url": "https://github.com/ejekanshjain/gta-udaipur",
+    "licence": "no licence"
+  }
+}

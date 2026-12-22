@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "purdue-simulator-by-siddharth",
+  "checked": "2026-12-22",
+  "name": "Purdue Simulator",
+  "place": "West Lafayette",
+  "country": ["US"],
+  "summary": "The Purdue campus with a phone, missions and secret places",
+  "center": {
+    "lat": 40.4237,
+    "lon": -86.9212
+  },
+  "play": "https://purdue-sim.siddharthdbobba.workers.dev/",
+  "makers": [
+    { "name": "@siddharthdbobba", "url": "https://x.com/siddharthdbobba" }
+  ],
+  "tags": ["walk", "drive", "missions"]
+}

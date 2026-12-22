@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "boston-university-simulator",
+  "checked": "2026-12-22",
+  "name": "Boston University Simulator",
+  "place": "Boston",
+  "country": ["US"],
+  "summary": "The Charles River Campus through all seasons, from dawn to night",
+  "center": {
+    "lat": 42.3505,
+    "lon": -71.1054
+  },
+  "play": "https://bostonu.vercel.app/",
+  "makers": [
+    { "name": "Allegra Hoddie", "url": "https://x.com/alle_gr_a" }
+  ],
+  "tags": ["walk"]
+}

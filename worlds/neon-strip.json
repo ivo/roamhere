@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "neon-strip",
+  "checked": "2026-12-22",
+  "name": "Neon Strip",
+  "place": "Las Vegas",
+  "country": ["US"],
+  "summary": "One block of the Strip around the lake, on foot and by car",
+  "center": {
+    "lat": 36.1126,
+    "lon": -115.174
+  },
+  "play": "https://raxdev-apps.github.io/neonstrip/",
+  "makers": [
+    { "name": "raxdev-apps", "url": "https://github.com/raxdev-apps" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "missions"],
+  "source": {
+    "url": "https://github.com/raxdev-apps/neonstrip"
+  }
+}

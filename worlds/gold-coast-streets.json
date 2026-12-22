@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "gold-coast-streets",
+  "checked": "2026-12-22",
+  "name": "Gold Coast Streets",
+  "place": "Gold Coast",
+  "country": ["AU"],
+  "summary": "Surfers Paradise in detail, plus the wider coast",
+  "center": {
+    "lat": -28.0024,
+    "lon": 153.4146
+  },
+  "play": "https://sw573bfk-beep.github.io/gold-coast-streets/",
+  "makers": [
+    { "name": "sw573bfk-beep", "url": "https://github.com/sw573bfk-beep" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "fly", "multiplayer"],
+  "source": {
+    "url": "https://github.com/sw573bfk-beep/gold-coast-streets",
+    "licence": "no licence"
+  }
+}

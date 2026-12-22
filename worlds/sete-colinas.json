@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "sete-colinas",
+  "checked": "2026-12-22",
+  "name": "Sete Colinas",
+  "place": "Lisbon",
+  "country": ["PT"],
+  "summary": "Full-size Lisbon by car and on foot, with live Portuguese radio. The first visit loads about 300 MB",
+  "center": {
+    "lat": 38.7078,
+    "lon": -9.1366
+  },
+  "play": "https://gtalisbon.vercel.app/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/goncalo_canhoto/status/2127895970377601367" },
+    { "title": "SAPO Tek", "url": "https://tek.sapo.pt/extras/site-do-dia/artigos/sete-colinas-ja-pode-conduzir-por-lisboa-num-gta-a-partir-do-browser/" },
+    { "title": "Pplware", "url": "https://pplware.sapo.pt/jogos/programador-portugues-transforma-lisboa-num-gta-que-se-joga-no-browser/" }
+  ],
+  "makers": [
+    { "name": "Gonçalo Canhoto", "url": "https://x.com/goncalo_canhoto" }
+  ],
+  "engine": "three.js †",
+  "ai": "Claude Fable and Opus, Gemini 4 Neon †",
+  "tags": ["walk", "drive", "bike", "transit"]
+}

@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "skim-cp",
+  "checked": "2026-12-22",
+  "name": "Skim CP",
+  "place": "New Delhi",
+  "country": ["IN"],
+  "summary": "Wingsuit flights and walks at Connaught Place",
+  "center": {
+    "lat": 28.6139,
+    "lon": 77.209
+  },
+  "play": "https://skimcp.aaveg.dev/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/its_Aaveg/status/2134227241085313166" }
+  ],
+  "makers": [
+    { "name": "Aaveg Gupta", "url": "https://x.com/its_aaveg" }
+  ],
+  "ai": "Astra 6.3",
+  "tags": ["walk", "fly", "missions"]
+}

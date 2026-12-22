@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "carleton-university-simulator",
+  "checked": "2026-12-22",
+  "name": "Carleton Campus Simulator",
+  "place": "Ottawa",
+  "country": ["CA"],
+  "summary": "The campus of Carleton University, with buildings that you can enter",
+  "center": {
+    "lat": 45.3876,
+    "lon": -75.696
+  },
+  "play": "https://carleton-campus-simulator.vercel.app/",
+  "makers": [
+    { "name": "Riyan Ahmed", "url": "https://x.com/riyanahhmed" }
+  ],
+  "tags": ["walk"]
+}

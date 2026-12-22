@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "street-stories-kochi",
+  "checked": "2026-12-22",
+  "name": "Street Stories: Kochi",
+  "place": "Kochi",
+  "country": ["IN"],
+  "summary": "Fort Kochi and Mattancherry on foot, on the last day of the year",
+  "center": {
+    "lat": 9.9658,
+    "lon": 76.2421
+  },
+  "play": "https://vvidyanand.github.io/street-stories/",
+  "makers": [
+    { "name": "Vidyanand Vijayakumar", "url": "https://github.com/vvidyanand" }
+  ],
+  "engine": "three.js",
+  "ai": "Claude",
+  "data": ["OpenStreetMap", "Microsoft Building Footprints"],
+  "tags": ["walk", "missions"],
+  "source": {
+    "url": "https://github.com/vvidyanand/street-stories"
+  }
+}

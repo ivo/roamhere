@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "street-level-revere",
+  "checked": "2026-12-22",
+  "name": "Street Level",
+  "place": "Revere, Massachusetts",
+  "country": ["US"],
+  "summary": "The coast and 3,931 real buildings by car",
+  "center": {
+    "lat": 42.4084,
+    "lon": -71.012
+  },
+  "play": "https://ergiismahili.github.io/revere-street-drive/",
+  "makers": [
+    { "name": "ErgiIsmahili", "url": "https://github.com/ErgiIsmahili" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "MassGIS"],
+  "tags": ["walk", "drive", "missions"],
+  "source": {
+    "url": "https://github.com/ErgiIsmahili/revere-street-drive"
+  }
+}

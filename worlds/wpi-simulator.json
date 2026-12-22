@@ -1,0 +1,20 @@
+{
+  "roamhere": "0.1",
+  "id": "wpi-simulator",
+  "checked": "2026-12-22",
+  "name": "WPI Simulator",
+  "place": "Worcester",
+  "country": ["US"],
+  "summary": "A quiet autumn walk around Boynton Hill, on foot or by bike",
+  "center": {
+    "lat": 42.2746,
+    "lon": -71.8063
+  },
+  "play": "https://wpisimulator.netlify.app/",
+  "makers": [
+    {
+      "name": "Doanh Phung"
+    }
+  ],
+  "tags": ["walk", "bike", "multiplayer"]
+}

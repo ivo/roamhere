@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "paseo-providencia",
+  "checked": "2026-12-22",
+  "name": "Paseo Providencia",
+  "place": "Santiago",
+  "country": ["CL"],
+  "summary": "The district of Providencia in a VW Beetle, with jobs and night races",
+  "center": {
+    "lat": -33.4265,
+    "lon": -70.617
+  },
+  "play": "https://providencia.pedro-bahamondes.com/",
+  "makers": [
+    { "name": "pibahamondesw", "url": "https://github.com/pibahamondesw" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "Copernicus DEM"],
+  "tags": ["drive", "missions"],
+  "source": {
+    "url": "https://github.com/pibahamondesw/paseo-providencia",
+    "licence": "MIT"
+  }
+}

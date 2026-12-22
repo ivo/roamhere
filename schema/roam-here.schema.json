@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "roam-here.json",
+  "description": "One file per world: where it is, what it covers, and how to jump into it.",
+  "type": "object",
+  "required": ["roamhere", "id", "name", "place", "country", "summary", "center", "play"],
+  "additionalProperties": false,
+  "properties": {
+    "roamhere": { "const": "0.1", "description": "Version of this format." },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "checked": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Only in the list, not in your own file: the day when we played the world and took the picture." },
+    "name": { "$ref": "#/$defs/text" },
+    "place": { "$ref": "#/$defs/text" },
+    "country": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[A-Z]{2}$" } },
+    "summary": { "$ref": "#/$defs/text" },
+    "center": { "$ref": "#/$defs/point" },
+    "play": { "$ref": "#/$defs/url" },
+    "manifest": { "$ref": "#/$defs/url", "description": "Address of the copy that the project itself hosts." },
+    "links": {
+      "type": "array", "minItems": 1, "maxItems": 3, "description": "The announcement, the story behind the world and press reports. The best one is first.",
+      "items": {
+        "type": "object", "required": ["title", "url"], "additionalProperties": false,
+        "properties": { "title": { "$ref": "#/$defs/text" }, "url": { "$ref": "#/$defs/url" } }
+      }
+    },
+    "makers": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["name"], "additionalProperties": false,
+        "properties": { "name": { "$ref": "#/$defs/text" }, "url": { "$ref": "#/$defs/url" } }
+      }
+    },
+    "engine": { "$ref": "#/$defs/text" },
+    "ai": { "$ref": "#/$defs/text", "description": "Tool and model, as the maker states them." },
+    "platforms": { "type": "array", "minItems": 1, "items": { "enum": ["web", "desktop", "windows", "macos", "linux", "android", "ios", "editor"] }, "description": "Leave it out for a world that runs in the browser. editor: you must open the project in its engine." },
+    "account": { "$ref": "#/$defs/text", "description": "Leave it out for a world that anybody can enter without signing in. A player name, an optional account or a quick start as a guest is fine. Otherwise say what it needs." },
+    "costs": { "$ref": "#/$defs/text", "description": "Leave it out for a free world. Otherwise say what costs money." },
+    "ads": { "$ref": "#/$defs/text", "description": "Leave it out for a world without advertising. Otherwise say who advertises, or how. The website shows a label." },
+    "data": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/text" }, "description": "Sources of the map, terrain and building data." },
+    "tags": { "type": "array", "uniqueItems": true, "items": { "enum": ["walk", "drive", "bike", "fly", "boat", "transit", "multiplayer", "missions", "history"] }, "description": "What a player can do. transit: ride or drive a bus, a tram or a train. missions: jobs, races, quests or a story. history: the town in a past time." },
+    "released": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "First public day." },
+    "updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Day of the last release." },
+    "news": { "$ref": "#/$defs/url", "description": "Page with release notes." },
+    "source": {
+      "type": "object", "required": ["url"], "additionalProperties": false,
+      "properties": { "url": { "$ref": "#/$defs/url" }, "licence": { "$ref": "#/$defs/text" }, "contributing": { "type": "boolean" } }
+    },
+    "coverage": {
+      "type": "object", "required": ["basis", "geometry"], "additionalProperties": false,
+      "properties": {
+        "basis": { "enum": ["project", "stated"], "description": "project: the exact built area, from the project's own data. stated: the maker says that the whole town or region is covered, and the outline is the administrative border." },
+        "geometry": {
+          "type": "object", "required": ["type", "coordinates"],
+          "properties": { "type": { "enum": ["Polygon", "MultiPolygon"] }, "coordinates": { "type": "array" } }
+        }
+      }
+    },
+    "jump": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "protocol": { "const": "town-portals/1", "description": "This world follows the Town Portals protocol: a player who arrives starts in the world and can go back." },
+        "template": { "$ref": "#/$defs/url", "description": "Address with {lat} and {lon}. Optional: {heading}, {by}, {name}." },
+        "spawns": {
+          "type": "array",
+          "items": {
+            "type": "object", "required": ["name", "url"], "additionalProperties": false,
+            "properties": { "name": { "$ref": "#/$defs/text" }, "url": { "$ref": "#/$defs/url" }, "at": { "$ref": "#/$defs/point" } }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "url": { "type": "string", "pattern": "^https://[^\\s<>()\"]+$" },
+    "text": { "type": "string", "minLength": 1, "maxLength": 160, "pattern": "^[^<>\\[\\]\\n]*$" },
+    "point": {
+      "type": "object", "required": ["lat", "lon"], "additionalProperties": false,
+      "properties": { "lat": { "type": "number", "minimum": -90, "maximum": 90 }, "lon": { "type": "number", "minimum": -180, "maximum": 180 } }
+    }
+  }
+}

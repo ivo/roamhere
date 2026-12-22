@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "baden-baden-historical-tour",
+  "checked": "2026-12-22",
+  "name": "Historical City Tour",
+  "place": "Baden-Baden",
+  "country": ["DE"],
+  "summary": "The spa town in 1821, 1848, 1869 and 1879, on foot or in flight",
+  "center": {
+    "lat": 48.7606,
+    "lon": 8.2398
+  },
+  "play": "https://verlagkawerau.de/historical-city-tour/",
+  "makers": [
+    {
+      "name": "Lukas Kawerau"
+    }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "LGL Baden-Württemberg"],
+  "tags": ["walk", "fly", "missions", "history"]
+}

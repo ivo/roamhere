@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "naon-city",
+  "checked": "2026-12-22",
+  "name": "Naon City",
+  "place": "Pordenone",
+  "country": ["IT"],
+  "summary": "The whole town, street by street, on foot, by car or by Vespa",
+  "center": {
+    "lat": 45.956,
+    "lon": 12.6608
+  },
+  "play": "https://www.naon.city/",
+  "links": [
+    { "title": "Luigi Donadel", "url": "https://www.luigidonadel.com/naoncity" }
+  ],
+  "makers": [
+    { "name": "Luigi Donadel", "url": "https://www.luigidonadel.com/naoncity" }
+  ],
+  "ads": "Local firms can become sponsors and appear in the game",
+  "data": ["OpenStreetMap", "Regione FVG"],
+  "tags": ["walk", "drive", "missions"],
+  "released": "2026-11-02"
+}

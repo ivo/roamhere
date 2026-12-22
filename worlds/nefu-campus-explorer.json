@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "nefu-campus-explorer",
+  "checked": "2026-12-22",
+  "name": "NEFU Campus Explorer",
+  "place": "Harbin",
+  "country": ["CN"],
+  "summary": "The campus of Northeast Forestry University on foot, with interiors",
+  "center": {
+    "lat": 45.7216,
+    "lon": 126.6331
+  },
+  "play": "https://mwth666.github.io/nefu-campus-explorer/",
+  "makers": [
+    { "name": "mwth666", "url": "https://github.com/mwth666" }
+  ],
+  "data": ["OpenStreetMap"],
+  "tags": ["walk"],
+  "source": {
+    "url": "https://github.com/mwth666/nefu-campus-explorer",
+    "licence": "MIT"
+  }
+}

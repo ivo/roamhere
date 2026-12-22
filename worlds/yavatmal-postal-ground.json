@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "yavatmal-postal-ground",
+  "checked": "2026-12-22",
+  "name": "Yavatmal: Postal Ground",
+  "place": "Yavatmal",
+  "country": ["IN"],
+  "summary": "A sunset loop by car, by motorbike and on foot",
+  "center": {
+    "lat": 20.3888,
+    "lon": 78.1204
+  },
+  "play": "https://ajzz1234.github.io/yavatmal-postal-ground/",
+  "makers": [
+    { "name": "ajzz1234", "url": "https://github.com/ajzz1234" }
+  ],
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "bike"],
+  "source": {
+    "url": "https://github.com/ajzz1234/yavatmal-postal-ground",
+    "licence": "MIT"
+  }
+}

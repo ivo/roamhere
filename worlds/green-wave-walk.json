@@ -1,0 +1,20 @@
+{
+  "roamhere": "0.1",
+  "id": "green-wave-walk",
+  "checked": "2026-12-22",
+  "name": "Green Wave Walk",
+  "place": "New Orleans",
+  "country": ["US"],
+  "summary": "The uptown campus of Tulane University, with a Mardi Gras parade on St. Charles Avenue",
+  "center": {
+    "lat": 29.9407,
+    "lon": -90.1203
+  },
+  "play": "https://green-wave-walk.vercel.app/",
+  "makers": [
+    {
+      "name": "Khaled Bader"
+    }
+  ],
+  "tags": ["walk"]
+}

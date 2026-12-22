@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "uottawa-simulator",
+  "checked": "2026-12-22",
+  "name": "uOttawa Simulator",
+  "place": "Ottawa",
+  "country": ["CA"],
+  "summary": "The campus of the University of Ottawa on foot or by bike, with a game of tag",
+  "center": {
+    "lat": 45.4231,
+    "lon": -75.6831
+  },
+  "play": "https://uosimulator.beninobel.com/",
+  "makers": [
+    { "name": "Beni Inganji", "url": "https://x.com/nobel_beni" }
+  ],
+  "tags": ["walk", "bike", "multiplayer"]
+}

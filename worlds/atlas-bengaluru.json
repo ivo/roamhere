@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "atlas-bengaluru",
+  "checked": "2026-12-22",
+  "name": "Atlas",
+  "place": "Bengaluru",
+  "country": ["IN"],
+  "summary": "The city and its outskirts on foot, in flight and by auto rickshaw",
+  "center": {
+    "lat": 12.9116,
+    "lon": 77.6389
+  },
+  "play": "https://atlas.subhajithait.com/",
+  "makers": [
+    { "name": "subho004", "url": "https://github.com/subho004" }
+  ],
+  "engine": "CesiumJS",
+  "tags": ["walk", "drive", "fly", "missions"],
+  "source": {
+    "url": "https://github.com/subho004/atlas",
+    "licence": "own terms"
+  }
+}

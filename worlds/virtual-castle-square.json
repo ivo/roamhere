@@ -1,0 +1,26 @@
+{
+  "roamhere": "0.1",
+  "id": "virtual-castle-square",
+  "checked": "2026-12-22",
+  "name": "Virtual Castle Square",
+  "place": "Warsaw",
+  "country": ["PL"],
+  "summary": "Castle Square on a winter evening, on foot, with a story and shared walks",
+  "center": {
+    "lat": 52.2477,
+    "lon": 21.0137
+  },
+  "play": "https://warsaw.pawelwrzosek.com/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/wzs/status/2134451723922194693" }
+  ],
+  "makers": [
+    { "name": "Paweł Wrzosek", "url": "https://x.com/wzs" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "multiplayer", "missions"],
+  "jump": {
+    "protocol": "town-portals/1"
+  }
+}

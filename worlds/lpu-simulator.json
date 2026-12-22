@@ -1,0 +1,20 @@
+{
+  "roamhere": "0.1",
+  "id": "lpu-simulator",
+  "checked": "2026-12-22",
+  "name": "LPU Simulator",
+  "place": "Phagwara",
+  "country": ["IN"],
+  "summary": "Lovely Professional University on foot, by bike or in a cart",
+  "center": {
+    "lat": 31.2554,
+    "lon": 75.7058
+  },
+  "play": "https://lpusimulator.vercel.app/",
+  "makers": [
+    {
+      "name": "Arhaan Khan"
+    }
+  ],
+  "tags": ["walk", "bike", "drive"]
+}

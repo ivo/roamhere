@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "lsu-campus-walk",
+  "checked": "2026-12-22",
+  "name": "Campus Walk",
+  "place": "Baton Rouge",
+  "country": ["US"],
+  "summary": "The main campus of LSU on foot, by scooter or by bike, with the real walking times",
+  "center": {
+    "lat": 30.4133,
+    "lon": -91.18
+  },
+  "play": "https://lsusimulator.com/",
+  "makers": [
+    { "name": "Franz Escuzar", "url": "https://x.com/franzescuzar" }
+  ],
+  "tags": ["walk", "bike"]
+}

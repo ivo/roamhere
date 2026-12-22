@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "coo",
+  "checked": "2026-12-22",
+  "name": "COO",
+  "place": "Toronto",
+  "country": ["CA"],
+  "summary": "Play a pigeon over downtown Toronto",
+  "center": {
+    "lat": 43.6535,
+    "lon": -79.3839
+  },
+  "play": "https://coo.mx/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/yegor/status/2119569510810177766" },
+    { "title": "Gizmodo", "url": "https://gizmodo.com/new-browser-game-coo-reimagines-grand-theft-auto-from-the-pov-of-a-canadian-spy-pigeon-2000837873" },
+    { "title": "Dexerto", "url": "https://www.dexerto.com/gaming/free-pigeon-gta-game-lets-you-terrorize-toronto-on-a-massive-map-bigger-than-gta-5-3426952/" }
+  ],
+  "makers": [
+    { "name": "Yegor Sak", "url": "https://x.com/yegor" }
+  ],
+  "ai": "Claude Fable 5.2 †",
+  "ads": "The game promotes a paid VPN plan from the maker's company Windscribe",
+  "tags": ["walk", "drive", "fly", "multiplayer", "missions"]
+}

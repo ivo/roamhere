@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-tourer-insular-peninsula",
+  "checked": "2026-12-22",
+  "name": "Grand Tourer: Insular Peninsula",
+  "place": "Manly Vale, Sydney",
+  "country": ["AU"],
+  "summary": "Split-screen driving for up to four players on the streets of the suburb",
+  "center": {
+    "lat": -33.7847,
+    "lon": 151.2634
+  },
+  "play": "https://peterkneale.github.io/insular-peninsula/",
+  "makers": [
+    { "name": "Peter Kneale", "url": "https://github.com/PeterKneale" }
+  ],
+  "engine": "three.js",
+  "ai": "Claude",
+  "data": ["OpenStreetMap", "Overture Maps", "NSW Spatial Services LiDAR"],
+  "tags": ["drive", "multiplayer", "missions"],
+  "source": {
+    "url": "https://github.com/PeterKneale/insular-peninsula"
+  }
+}

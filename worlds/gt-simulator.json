@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "gt-simulator",
+  "checked": "2026-12-22",
+  "name": "GT Simulator",
+  "place": "Atlanta",
+  "country": ["US"],
+  "summary": "Georgia Tech at full scale, on foot or in the Ramblin’ Wreck",
+  "center": {
+    "lat": 33.7756,
+    "lon": -84.3963
+  },
+  "play": "https://ramblin-ten.vercel.app/",
+  "makers": [
+    { "name": "Aniketh Cheluva", "url": "https://x.com/anikethcheluva" }
+  ],
+  "tags": ["walk", "drive", "multiplayer"]
+}

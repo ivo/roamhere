@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "brushy-creek-adventures",
+  "checked": "2026-12-22",
+  "name": "Brushy Creek Adventures",
+  "place": "Brushy Creek",
+  "country": ["US"],
+  "summary": "A gentle walk for children, alone or together",
+  "center": {
+    "lat": 30.5089,
+    "lon": -97.7398
+  },
+  "play": "https://orzelig.github.io/brushy-creek-adventures/",
+  "makers": [
+    { "name": "orzelig", "url": "https://github.com/orzelig" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "multiplayer"],
+  "source": {
+    "url": "https://github.com/orzelig/brushy-creek-adventures",
+    "licence": "MIT",
+    "contributing": true
+  }
+}

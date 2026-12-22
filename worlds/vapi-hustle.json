@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "vapi-hustle",
+  "checked": "2026-12-22",
+  "name": "Vapi Hustle",
+  "place": "Vapi and Daman",
+  "country": ["IN"],
+  "summary": "About 200 km² of real streets",
+  "center": {
+    "lat": 20.3735,
+    "lon": 72.9084
+  },
+  "play": "https://vapi-hustle.vercel.app",
+  "makers": [
+    { "name": "EklavyaGoyal17", "url": "https://github.com/EklavyaGoyal17" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "Overture Maps"],
+  "tags": ["walk", "missions"],
+  "source": {
+    "url": "https://github.com/EklavyaGoyal17/Vapi-Hustle",
+    "licence": "no licence"
+  }
+}

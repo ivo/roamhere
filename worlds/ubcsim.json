@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "ubcsim",
+  "checked": "2026-12-22",
+  "name": "UBC Simulator",
+  "place": "Vancouver",
+  "country": ["CA"],
+  "summary": "The Point Grey campus with friends. You can also fish",
+  "center": {
+    "lat": 49.2606,
+    "lon": -123.246
+  },
+  "play": "https://ubcsim.ca/",
+  "makers": [
+    { "name": "Andrew", "url": "https://x.com/andrwhcom" }
+  ],
+  "tags": ["walk", "bike", "multiplayer"]
+}

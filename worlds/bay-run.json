@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "bay-run",
+  "checked": "2026-12-22",
+  "name": "Bay Run",
+  "place": "San Francisco",
+  "country": ["US"],
+  "summary": "Explore on foot or by car",
+  "center": {
+    "lat": 37.7879,
+    "lon": -122.4075
+  },
+  "play": "https://bay-run-sf-066949-8872ed2b7c4e.herokuapp.com/",
+  "links": [
+    { "title": "Astra Games", "url": "https://astra-games.ycombinator.com/g/bay-run-san-francisco-ek" }
+  ],
+  "makers": [
+    {
+      "name": "Anush Dsouza"
+    }
+  ],
+  "ai": "Astra †",
+  "tags": ["walk", "drive"]
+}

@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "bonn-drive",
+  "checked": "2026-12-22",
+  "name": "Bonn Drive",
+  "place": "Bonn",
+  "country": ["DE"],
+  "summary": "Jobs, races and police chases in the real Bonn, in the look of 1986",
+  "center": {
+    "lat": 50.7353,
+    "lon": 7.1025
+  },
+  "play": "https://www.bonndrive.de/",
+  "links": [
+    { "title": "Video by the maker", "url": "https://www.youtube.com/watch?v=kfJDCxlubmI" },
+    { "title": "How it was made", "url": "https://www.bonndrive.de/impressum/#ki" }
+  ],
+  "makers": [
+    {
+      "name": "Bonn Drive"
+    }
+  ],
+  "tags": ["drive", "missions"]
+}

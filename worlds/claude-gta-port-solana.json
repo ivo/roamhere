@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "claude-gta-port-solana",
+  "checked": "2026-12-22",
+  "name": "Claude GTA (Port Solana)",
+  "place": "Miami",
+  "country": ["US"],
+  "summary": "Real-scale Miami, built by parallel agents",
+  "center": {
+    "lat": 25.7742,
+    "lon": -80.1936
+  },
+  "play": "https://silasedel.github.io/gta/",
+  "makers": [
+    { "name": "silasedel", "url": "https://github.com/silasedel" }
+  ],
+  "ai": "Claude Code",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "missions"],
+  "source": {
+    "url": "https://github.com/silasedel/gta",
+    "licence": "no licence"
+  }
+}

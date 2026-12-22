@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-theft-goteborg",
+  "checked": "2026-12-22",
+  "name": "Grand Theft Göteborg",
+  "place": "Gothenburg",
+  "country": ["SE"],
+  "summary": "Small city game with trams and water",
+  "center": {
+    "lat": 57.7072,
+    "lon": 11.967
+  },
+  "play": "https://mattias800.github.io/minigta/",
+  "makers": [
+    { "name": "mattias800", "url": "https://github.com/mattias800" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "AWS Terrain Tiles"],
+  "tags": ["walk", "drive"],
+  "source": {
+    "url": "https://github.com/mattias800/minigta",
+    "licence": "own terms"
+  },
+  "jump": {
+    "template": "https://mattias800.github.io/minigta/?lat={lat}&lon={lon}&name={name}"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "roamhere": "0.1",
+  "id": "adliswil",
+  "checked": "2026-12-22",
+  "name": "Adliswil",
+  "place": "Adliswil",
+  "country": ["CH"],
+  "summary": "A quiet walk through the town and the Sihl valley",
+  "center": {
+    "lat": 47.3119,
+    "lon": 8.5246
+  },
+  "play": "https://adliswil.rogatty.ch/",
+  "data": ["swisstopo", "OpenStreetMap", "GIS-ZH"],
+  "tags": ["walk", "multiplayer", "missions"]
+}

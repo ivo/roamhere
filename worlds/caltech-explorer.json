@@ -1,0 +1,26 @@
+{
+  "roamhere": "0.1",
+  "id": "caltech-explorer",
+  "checked": "2026-12-22",
+  "name": "Caltech Explorer",
+  "place": "Pasadena, California",
+  "country": ["US"],
+  "summary": "Walk, cycle, drive or fly over the Caltech campus as a beaver",
+  "center": {
+    "lat": 34.1377,
+    "lon": -118.1253
+  },
+  "play": "https://robertboy18.github.io/caltech-explorer/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/AriStrakovsky/status/2134411687650619722" }
+  ],
+  "makers": [
+    { "name": "Robertboy18", "url": "https://github.com/Robertboy18" }
+  ],
+  "ai": "GPT-6.3 Astra",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "bike", "fly"],
+  "source": {
+    "url": "https://github.com/Robertboy18/caltech-explorer"
+  }
+}

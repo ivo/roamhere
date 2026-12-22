@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "pku-simulator",
+  "checked": "2026-12-22",
+  "name": "PKU Simulator 燕园情",
+  "place": "Beijing",
+  "country": ["CN"],
+  "summary": "The campus of Peking University around Weiming Lake, made by students and former students",
+  "center": {
+    "lat": 39.9928,
+    "lon": 116.3055
+  },
+  "play": "https://pkusimulator.com/",
+  "makers": [
+    { "name": "Pin Chen", "url": "https://x.com/pinchenchong" }
+  ],
+  "tags": ["walk", "bike", "multiplayer"]
+}

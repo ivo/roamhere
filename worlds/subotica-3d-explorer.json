@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "subotica-3d-explorer",
+  "checked": "2026-12-22",
+  "name": "Subotica 3D Explorer",
+  "place": "Subotica",
+  "country": ["RS"],
+  "summary": "The square around City Hall on foot, refined from field photos",
+  "center": {
+    "lat": 46.1005,
+    "lon": 19.6651
+  },
+  "play": "https://subotica.pavliukov.com/",
+  "makers": [
+    { "name": "apavliukov", "url": "https://github.com/apavliukov" }
+  ],
+  "engine": "three.js",
+  "ai": "Codex (GPT-6.3 Astra), Claude Code",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk"],
+  "source": {
+    "url": "https://github.com/apavliukov/subotica-3d-explorer",
+    "licence": "MIT"
+  }
+}

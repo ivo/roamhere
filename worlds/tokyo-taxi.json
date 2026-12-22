@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "tokyo-taxi",
+  "checked": "2026-12-22",
+  "name": "Tokyo Taxi",
+  "place": "Tokyo",
+  "country": ["JP"],
+  "summary": "Taxi shifts or free roam on surveyed city data",
+  "center": {
+    "lat": 35.6769,
+    "lon": 139.7639
+  },
+  "play": "https://work.sano.shop/minigame/tokyotaxi",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/yummysubzero/status/2119435542148550717" }
+  ],
+  "makers": [
+    {
+      "name": "sano.shop"
+    }
+  ],
+  "ads": "Pop-ups with offers from Rakuten",
+  "tags": ["drive", "missions"]
+}

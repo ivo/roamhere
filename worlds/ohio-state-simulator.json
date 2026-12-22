@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "ohio-state-simulator",
+  "checked": "2026-12-22",
+  "name": "Ohio State Simulator",
+  "place": "Columbus",
+  "country": ["US"],
+  "summary": "The Oval, the Long Walk and the stadium, on foot, by bike or with a jetpack",
+  "center": {
+    "lat": 40.0067,
+    "lon": -83.0305
+  },
+  "play": "https://ohiostatesimulator.vercel.app/",
+  "makers": [
+    { "name": "Alex", "url": "https://x.com/casx718" }
+  ],
+  "tags": ["walk", "bike", "fly", "multiplayer"]
+}

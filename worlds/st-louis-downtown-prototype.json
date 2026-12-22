@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "st-louis-downtown-prototype",
+  "checked": "2026-12-22",
+  "name": "Downtown St. Louis",
+  "place": "St. Louis",
+  "country": ["US"],
+  "summary": "Downtown by car and on foot, with missions and weapons. A prototype",
+  "center": {
+    "lat": 38.627,
+    "lon": -90.187
+  },
+  "play": "https://earlsimms.github.io/stl-downtown-prototype/",
+  "makers": [
+    { "name": "earlsimms", "url": "https://github.com/earlsimms" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "missions"],
+  "source": {
+    "url": "https://github.com/earlsimms/stl-downtown-prototype"
+  }
+}

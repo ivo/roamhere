@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "chicago-streets",
+  "checked": "2026-12-22",
+  "name": "Chicago Streets",
+  "place": "Chicago",
+  "country": ["US"],
+  "summary": "Downtown as a toy diorama",
+  "center": {
+    "lat": 41.8756,
+    "lon": -87.6244
+  },
+  "play": "https://nickjturner.github.io/ChicagoStreets/",
+  "makers": [
+    { "name": "nickjturner", "url": "https://github.com/nickjturner" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "USGS"],
+  "tags": ["drive"],
+  "source": {
+    "url": "https://github.com/nickjturner/ChicagoStreets",
+    "licence": "no licence"
+  }
+}

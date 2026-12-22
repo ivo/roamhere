@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "real-world-new-york-city",
+  "checked": "2026-12-22",
+  "name": "Real World: New York City",
+  "place": "New York",
+  "country": ["US"],
+  "summary": "All five boroughs on foot, by car, by subway and by bus",
+  "center": {
+    "lat": 40.758,
+    "lon": -73.9855
+  },
+  "play": "https://real-world-new-york-city.onrender.com/",
+  "makers": [
+    { "name": "emaxsaun", "url": "https://github.com/emaxsaun" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "Overture Maps", "NYC Open Data", "MTA"],
+  "tags": ["walk", "drive", "transit", "missions"],
+  "source": {
+    "url": "https://github.com/emaxsaun/real-world-new-york-city"
+  }
+}

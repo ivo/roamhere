@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "crosstown",
+  "checked": "2026-12-22",
+  "name": "Crosstown",
+  "place": "New York",
+  "country": ["US"],
+  "summary": "Manhattan around the Flatiron. Early preview",
+  "center": {
+    "lat": 40.758,
+    "lon": -73.9855
+  },
+  "play": "https://nyc.somethingbig.ai/",
+  "links": [
+    { "title": "The first preview on X", "url": "https://x.com/mattshumer_/status/2095187868746383758" },
+    { "title": "Clipcade", "url": "https://clipcade.com/blog/crosstown-manhattan-browser-world/" }
+  ],
+  "makers": [
+    { "name": "Matt Shumer", "url": "https://x.com/mattshumer_" }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Fable 5.2 †",
+  "tags": ["walk", "drive", "fly", "missions"]
+}

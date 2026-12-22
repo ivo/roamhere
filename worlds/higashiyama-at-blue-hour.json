@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "higashiyama-at-blue-hour",
+  "checked": "2026-12-22",
+  "name": "Higashiyama at Blue Hour",
+  "place": "Kyoto",
+  "country": ["JP"],
+  "summary": "A walk after the rain, up to Kiyomizu-dera",
+  "center": {
+    "lat": 35.0116,
+    "lon": 135.7681
+  },
+  "play": "https://alive-einstein.github.io/higashiyama-blue-hour/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/alive_einstein/status/2133567918260863244" }
+  ],
+  "makers": [
+    { "name": "Alive Einstein", "url": "https://x.com/alive_einstein" }
+  ],
+  "engine": "three.js",
+  "ai": "GPT-6.3 Astra †",
+  "tags": ["walk"]
+}

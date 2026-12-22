@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "the-swamp",
+  "checked": "2026-12-22",
+  "name": "The Swamp",
+  "place": "Gainesville",
+  "country": ["US"],
+  "summary": "A day at the University of Florida, on foot or on a moped, with a ball to throw on the plaza",
+  "center": {
+    "lat": 29.6436,
+    "lon": -82.3549
+  },
+  "play": "https://ufsimulator.com/",
+  "makers": [
+    { "name": "Omer Aviram", "url": "https://x.com/omeraviramm" }
+  ],
+  "tags": ["walk", "multiplayer"]
+}

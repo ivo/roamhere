@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "messenger-hometown-edition",
+  "checked": "2026-12-22",
+  "name": "Messenger: Hometown Edition",
+  "place": "Chengalai",
+  "country": ["IN"],
+  "summary": "Delivery quests in a village in Kerala",
+  "center": {
+    "lat": 12.0632,
+    "lon": 75.4552
+  },
+  "play": "https://akashrajeev.github.io/messenger-hometown/",
+  "makers": [
+    { "name": "akashrajeev", "url": "https://github.com/akashrajeev" }
+  ],
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "missions"],
+  "source": {
+    "url": "https://github.com/akashrajeev/messenger-hometown",
+    "licence": "no licence"
+  }
+}

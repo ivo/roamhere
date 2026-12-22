@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "terminal-velocity",
+  "checked": "2026-12-22",
+  "name": "Terminal Velocity",
+  "place": "Stockholm",
+  "country": ["SE"],
+  "summary": "Driving and walking in a generated Stockholm",
+  "center": {
+    "lat": 59.3251,
+    "lon": 18.0711
+  },
+  "play": "https://terminalvelocity-kappa.vercel.app",
+  "makers": [
+    { "name": "12ants", "url": "https://github.com/12ants" }
+  ],
+  "engine": "three.js",
+  "ai": "AI assistance, model not stated",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "fly", "transit", "multiplayer"],
+  "source": {
+    "url": "https://github.com/12ants/terminalvelocity",
+    "licence": "no licence"
+  }
+}

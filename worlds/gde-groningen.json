@@ -1,0 +1,29 @@
+{
+  "roamhere": "0.1",
+  "id": "gde-groningen",
+  "checked": "2026-12-22",
+  "name": "GDE Groningen",
+  "place": "Groningen",
+  "country": ["NL"],
+  "summary": "Low-poly open-world crime comedy. 18+",
+  "center": {
+    "lat": 53.2191,
+    "lon": 6.568
+  },
+  "play": "https://natuspella.github.io/GDE-Groningen/",
+  "links": [
+    { "title": "OOG Groningen", "url": "https://www.oogtv.nl/2026/11/groningen-heeft-zijn-eigen-gta-racen-door-de-binnenstad-tot-het-stelen-van-de-gouden-eierbal/" },
+    { "title": "Nieuwskoerier", "url": "https://www.nieuwskoerier.nl/artikel/d1d1d02a09b1-lokale-gta-varianten-van-groningen-en-rijswijk-gebouwd-met-eigen-games/" }
+  ],
+  "makers": [
+    { "name": "NatusPella", "url": "https://github.com/NatusPella" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "multiplayer", "missions"],
+  "source": {
+    "url": "https://github.com/NatusPella/GDE-Groningen",
+    "licence": "GPL-3.0",
+    "contributing": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "hokie-simulator",
+  "checked": "2026-12-22",
+  "name": "Hokie Simulator",
+  "place": "Blacksburg",
+  "country": ["US"],
+  "summary": "Virginia Tech and Blacksburg on foot, by bike or on a scooter, with other players",
+  "center": {
+    "lat": 37.2284,
+    "lon": -80.4234
+  },
+  "play": "https://hokiesimulator.com/",
+  "makers": [
+    { "name": "nikhil Jivan", "url": "https://x.com/nikhiljivan_" }
+  ],
+  "tags": ["walk", "bike", "multiplayer"]
+}

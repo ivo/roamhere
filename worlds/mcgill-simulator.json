@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "mcgill-simulator",
+  "checked": "2026-12-22",
+  "name": "McGill Simulator",
+  "place": "Montréal",
+  "country": ["CA"],
+  "summary": "A winter evening at McGill University, with snowball fights and 88 places to find",
+  "center": {
+    "lat": 45.5048,
+    "lon": -73.5772
+  },
+  "play": "https://mcgillsimulator.com/",
+  "makers": [
+    { "name": "@autobrik", "url": "https://x.com/autobrik" }
+  ],
+  "tags": ["walk", "bike", "fly", "multiplayer"]
+}

@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "trudering-open-world",
+  "checked": "2026-12-22",
+  "name": "Trudering open world",
+  "place": "Munich-Trudering",
+  "country": ["DE"],
+  "summary": "A Munich district with surveyed buildings and trees",
+  "center": {
+    "lat": 48.1232,
+    "lon": 11.6641
+  },
+  "play": "https://marcelpetrick.github.io/trudering-open-world/",
+  "makers": [
+    { "name": "marcelpetrick", "url": "https://github.com/marcelpetrick" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "Bayerische Vermessungsverwaltung"],
+  "tags": ["walk", "drive", "fly"],
+  "source": {
+    "url": "https://github.com/marcelpetrick/trudering-open-world",
+    "licence": "GPL-3.0"
+  }
+}

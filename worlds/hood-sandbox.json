@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "hood-sandbox",
+  "checked": "2026-12-22",
+  "name": "Hood Sandbox",
+  "place": "Atlanta",
+  "country": ["US"],
+  "summary": "Metro Atlanta on foot and by car",
+  "center": {
+    "lat": 33.7545,
+    "lon": -84.3898
+  },
+  "play": "https://hood-sandbox.adam-021.workers.dev",
+  "makers": [
+    { "name": "scootsmagoo", "url": "https://github.com/scootsmagoo" }
+  ],
+  "engine": "three.js",
+  "ai": "AI agents, model not stated",
+  "data": ["OpenStreetMap", "Overture Maps", "USGS"],
+  "tags": ["walk", "drive"],
+  "source": {
+    "url": "https://github.com/scootsmagoo/hood-sandbox",
+    "licence": "MIT"
+  }
+}

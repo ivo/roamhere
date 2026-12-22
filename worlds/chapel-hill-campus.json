@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "chapel-hill-campus",
+  "checked": "2026-12-22",
+  "name": "Chapel Hill",
+  "place": "Chapel Hill",
+  "country": ["US"],
+  "summary": "From Franklin Street to South Campus on foot, by bike or by car, with a campus hunt",
+  "center": {
+    "lat": 35.9049,
+    "lon": -79.0469
+  },
+  "play": "https://yusufkusibati.com/uncsimulator/",
+  "makers": [
+    { "name": "Yusuf Kusibati", "url": "https://x.com/yusufkusibati" }
+  ],
+  "tags": ["walk", "bike", "drive", "multiplayer"]
+}

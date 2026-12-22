@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "stin-nad-starym-mestem",
+  "checked": "2026-12-22",
+  "name": "Stín nad Starým Městem",
+  "place": "Prague",
+  "country": ["CZ"],
+  "summary": "Tailing game in a replica of central Prague. Demo, also on phones",
+  "center": {
+    "lat": 50.0875,
+    "lon": 14.4213
+  },
+  "play": "https://pavelvedral1994-crypto.github.io/praha-hra-web/",
+  "makers": [
+    { "name": "pavelvedral1994-crypto", "url": "https://github.com/pavelvedral1994-crypto" }
+  ],
+  "tags": ["multiplayer", "missions"],
+  "source": {
+    "url": "https://github.com/pavelvedral1994-crypto/praha-hra-web",
+    "licence": "own terms"
+  }
+}

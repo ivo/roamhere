@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "shibuya-afterglow",
+  "checked": "2026-12-22",
+  "name": "Shibuya Afterglow",
+  "place": "Tokyo",
+  "country": ["JP"],
+  "summary": "Night drive in Shibuya",
+  "center": {
+    "lat": 35.6769,
+    "lon": 139.7639
+  },
+  "play": "https://sites.uravation.com/shibuya-afterglow/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/SuguruKun_ai/status/2131953259095204072" }
+  ],
+  "makers": [
+    { "name": "SuguruKun_ai", "url": "https://x.com/SuguruKun_ai" }
+  ],
+  "ai": "GPT-6.3 Astra †",
+  "tags": ["walk", "drive"]
+}

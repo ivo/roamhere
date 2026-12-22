@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "afterglow",
+  "checked": "2026-12-22",
+  "name": "Afterglow",
+  "place": "Mumbai",
+  "country": ["IN"],
+  "summary": "Drive along the waterfront at sunset",
+  "center": {
+    "lat": 19.055,
+    "lon": 72.8692
+  },
+  "play": "https://yashasvi0427.github.io/afterglow-mumbai/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/yaashasviii/status/2132765665249603808" }
+  ],
+  "makers": [
+    { "name": "Yashasvi Singh", "url": "https://x.com/yaashasviii" }
+  ],
+  "ai": "GPT-6.3 Astra †",
+  "tags": ["drive", "bike"]
+}

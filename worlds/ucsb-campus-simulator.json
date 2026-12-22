@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "ucsb-campus-simulator",
+  "checked": "2026-12-22",
+  "name": "UCSB Campus Simulator",
+  "place": "Santa Barbara",
+  "country": ["US"],
+  "summary": "The campus of UC Santa Barbara on the coast, built from public data",
+  "center": {
+    "lat": 34.414,
+    "lon": -119.8489
+  },
+  "play": "https://ucsb-simulator.netlify.app/",
+  "makers": [
+    { "name": "Joe Sabado", "url": "https://x.com/JoeSabado" }
+  ],
+  "tags": ["walk", "bike", "fly"]
+}

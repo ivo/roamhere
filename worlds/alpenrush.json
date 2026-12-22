@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "alpenrush",
+  "checked": "2026-12-22",
+  "name": "Alpenrush",
+  "place": "St. Gallen",
+  "country": ["CH"],
+  "summary": "Old town on foot or by car",
+  "center": {
+    "lat": 47.4256,
+    "lon": 9.3762
+  },
+  "play": "https://agoeldi.com/alpenrush/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/agoeldi/status/2131809366533865654" },
+    { "title": "St. Gallen24", "url": "https://stgallen24.ch/articles/425536-jetzt-gibt-s-gta-auch-fuer-st-gallen" }
+  ],
+  "makers": [
+    { "name": "Andreas Goeldi", "url": "https://x.com/agoeldi" }
+  ],
+  "ai": "GPT-6.3 Astra",
+  "tags": ["walk", "drive", "missions"]
+}

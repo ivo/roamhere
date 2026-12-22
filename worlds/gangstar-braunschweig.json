@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "gangstar-braunschweig",
+  "checked": "2026-12-22",
+  "name": "Gangstar Braunschweig",
+  "place": "Braunschweig",
+  "country": ["DE"],
+  "summary": "The Oker island by car and on foot, with lions to find",
+  "center": {
+    "lat": 52.2647,
+    "lon": 10.5237
+  },
+  "play": "https://konpfi.github.io/gangstar-braunschweig/",
+  "makers": [
+    { "name": "konpfi", "url": "https://github.com/konpfi" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "LGLN"],
+  "tags": ["walk", "drive", "missions"],
+  "source": {
+    "url": "https://github.com/konpfi/gangstar-braunschweig"
+  }
+}

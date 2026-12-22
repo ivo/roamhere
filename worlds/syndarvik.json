@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "syndarvik",
+  "checked": "2026-12-22",
+  "name": "Sýndarvík",
+  "place": "Reykjavík",
+  "country": ["IS"],
+  "summary": "The capital area by car, boat, plane and helicopter, and on foot",
+  "center": {
+    "lat": 64.1466,
+    "lon": -21.9426
+  },
+  "play": "https://syndarvik.is/index.html?lang=en",
+  "links": [
+    { "title": "The maker on Hacker News", "url": "https://news.ycombinator.com/item?id=50952293" }
+  ],
+  "makers": [
+    { "name": "hauxir", "url": "https://news.ycombinator.com/user?id=hauxir" }
+  ],
+  "tags": ["walk", "drive", "fly", "boat", "multiplayer"],
+  "released": "2026-12-18"
+}

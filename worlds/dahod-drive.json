@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "dahod-drive",
+  "checked": "2026-12-22",
+  "name": "Dahod Drive",
+  "place": "Dahod",
+  "country": ["IN"],
+  "summary": "Drive through the town with a map, route guidance and weather",
+  "center": {
+    "lat": 22.8367,
+    "lon": 74.2556
+  },
+  "play": "https://drivemycity.vercel.app/",
+  "makers": [
+    { "name": "Dhruv2430", "url": "https://github.com/Dhruv2430" }
+  ],
+  "data": ["OpenStreetMap"],
+  "tags": ["drive"],
+  "source": {
+    "url": "https://github.com/Dhruv2430/driveMyCity"
+  }
+}

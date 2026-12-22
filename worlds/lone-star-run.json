@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "lone-star-run",
+  "checked": "2026-12-22",
+  "name": "Lone Star Run",
+  "place": "Austin",
+  "country": ["US"],
+  "summary": "Downtown on foot and by car, with missions",
+  "center": {
+    "lat": 30.2649,
+    "lon": -97.7474
+  },
+  "play": "https://lone-star-run.vercel.app",
+  "makers": [
+    { "name": "rayha-m", "url": "https://github.com/rayha-m" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "missions"],
+  "source": {
+    "url": "https://github.com/rayha-m/lone-star-run",
+    "licence": "MIT"
+  }
+}

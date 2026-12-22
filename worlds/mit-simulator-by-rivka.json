@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "mit-simulator-by-rivka",
+  "checked": "2026-12-22",
+  "name": "MIT Simulator",
+  "place": "Cambridge",
+  "country": ["US"],
+  "summary": "The campus around Killian Court, with activities and walls that you can climb",
+  "center": {
+    "lat": 42.3601,
+    "lon": -71.0942
+  },
+  "play": "https://rivka.me/mitsimulator/",
+  "makers": [
+    { "name": "Rivka Lipkovitz", "url": "https://x.com/rivkalipko" }
+  ],
+  "tags": ["walk"]
+}

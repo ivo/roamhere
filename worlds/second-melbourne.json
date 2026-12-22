@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "second-melbourne",
+  "checked": "2026-12-22",
+  "name": "Second Melbourne",
+  "place": "Melbourne",
+  "country": ["AU"],
+  "summary": "Walk, drive, take the tram or fly over the city",
+  "center": {
+    "lat": -37.8136,
+    "lon": 144.9631
+  },
+  "play": "https://second.melbourne/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/bryceadams/status/2134554577047618034" },
+    { "title": "Press Start", "url": "https://press-start.com.au/news/2026/12/21/someone-created-a-totally-free-playable-melbourne-city-browser-game-that-gives-serious-gta-vibes/" },
+    { "title": "Codrops", "url": "https://tympanus.net/codrops/discover/second-melbourne/" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "Vicmap", "City of Melbourne", "GlobalBuildingAtlas"],
+  "tags": ["walk", "drive", "fly", "transit"]
+}

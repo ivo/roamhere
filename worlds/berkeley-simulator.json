@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "berkeley-simulator",
+  "checked": "2026-12-22",
+  "name": "Berkeley Simulator",
+  "place": "Berkeley",
+  "country": ["US"],
+  "summary": "The campus and the city around it, with a lift up the Campanile and a hike to the Big C",
+  "center": {
+    "lat": 37.8719,
+    "lon": -122.2585
+  },
+  "play": "https://berkeley-simulator.pages.dev/",
+  "makers": [
+    { "name": "@rikh1l", "url": "https://x.com/rikh1l" }
+  ],
+  "tags": ["walk"]
+}

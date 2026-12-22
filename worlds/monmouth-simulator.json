@@ -1,0 +1,20 @@
+{
+  "roamhere": "0.1",
+  "id": "monmouth-simulator",
+  "checked": "2026-12-22",
+  "name": "Monmouth Simulator",
+  "place": "West Long Branch",
+  "country": ["US"],
+  "summary": "Monmouth University at full scale, with squirrels to feed and a way to the beach",
+  "center": {
+    "lat": 40.2795,
+    "lon": -74.0057
+  },
+  "play": "https://monmouthsimulator.com/",
+  "makers": [
+    {
+      "name": "Danny Crawford"
+    }
+  ],
+  "tags": ["walk", "bike", "multiplayer", "missions"]
+}

@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "pilani-simulator",
+  "checked": "2026-12-22",
+  "name": "Pilani Simulator",
+  "place": "Pilani",
+  "country": ["IN"],
+  "summary": "The BITS campus at full scale, on foot or by bike, with 109 places to find",
+  "center": {
+    "lat": 28.364,
+    "lon": 75.587
+  },
+  "play": "https://pilani.space/",
+  "makers": [
+    { "name": "sarthak", "url": "https://x.com/_sarthak4" }
+  ],
+  "tags": ["walk", "bike"]
+}

@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "cornell-simulator",
+  "checked": "2026-12-22",
+  "name": "Cornell Simulator",
+  "place": "Ithaca",
+  "country": ["US"],
+  "summary": "The Cornell campus with McGraw Tower, the gorges and a tray for the snowy slope",
+  "center": {
+    "lat": 42.4534,
+    "lon": -76.4735
+  },
+  "play": "https://cornellsimulator.vercel.app/",
+  "makers": [
+    { "name": "Jason Pitchford", "url": "https://x.com/DevoidSloth" }
+  ],
+  "tags": ["walk", "bike"]
+}

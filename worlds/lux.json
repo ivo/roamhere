@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "lux",
+  "checked": "2026-12-22",
+  "name": "LUX",
+  "place": "Luxembourg City",
+  "country": ["LU"],
+  "summary": "The city with its gorges and staircases",
+  "center": {
+    "lat": 49.6098,
+    "lon": 6.1352
+  },
+  "play": "https://city.donmutti.com",
+  "makers": [
+    { "name": "donmutti", "url": "https://github.com/donmutti" }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Code",
+  "data": ["OpenStreetMap"],
+  "tags": ["drive", "missions"],
+  "source": {
+    "url": "https://github.com/donmutti/city",
+    "licence": "no licence"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "rhyflitzer",
+  "checked": "2026-12-22",
+  "name": "Rhyflitzer",
+  "place": "Hochrhein (Bad Säckingen, Stein)",
+  "country": ["DE", "CH"],
+  "summary": "Arcade racer through towns on both banks of the Rhine",
+  "center": {
+    "lat": 47.553,
+    "lon": 7.9489
+  },
+  "play": "https://rhyflitzer.ch",
+  "links": [
+    { "title": "The maker in the three.js forum", "url": "https://discourse.threejs.org/t/rhyflitzer-map-madness-open-world-arcade-racer-on-real-swiss-towns-three-js-buildless/96708" },
+    { "title": "Videos by the maker", "url": "https://www.youtube.com/playlist?list=PLZK1QeqP1C2E" }
+  ],
+  "makers": [
+    { "name": "freaxnx01", "url": "https://github.com/freaxnx01" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "swisstopo", "LGL Baden-Württemberg"],
+  "tags": ["walk", "drive", "multiplayer", "missions", "history"],
+  "source": {
+    "url": "https://github.com/freaxnx01/game-rhyflitzer",
+    "licence": "MIT"
+  },
+  "jump": {
+    "spawns": [
+      { "name": "Ehrendingen", "url": "https://rhyflitzer.ch/?region=ehrendingen" }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "uw-madison-simulator",
+  "checked": "2026-12-22",
+  "name": "UW–Madison Simulator",
+  "place": "Madison",
+  "country": ["US"],
+  "summary": "The University of Wisconsin in the snow, on foot, by bike or with a jetpack",
+  "center": {
+    "lat": 43.0766,
+    "lon": -89.4125
+  },
+  "play": "https://uwmadisonsimulator.com/",
+  "makers": [
+    { "name": "Caden", "url": "https://x.com/caden_mcmann" }
+  ],
+  "tags": ["walk", "bike", "fly"]
+}

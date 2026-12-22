@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "jadavpur-university",
+  "checked": "2026-12-22",
+  "name": "Jadavpur University",
+  "place": "Kolkata",
+  "country": ["IN"],
+  "summary": "The campus on foot or by bike, with table tennis in the union room",
+  "center": {
+    "lat": 22.4989,
+    "lon": 88.3714
+  },
+  "play": "https://campus-sim-ju.pages.dev/",
+  "makers": [
+    { "name": "Uttaran Bera", "url": "https://x.com/Ubmanutd7" }
+  ],
+  "tags": ["walk", "bike"]
+}

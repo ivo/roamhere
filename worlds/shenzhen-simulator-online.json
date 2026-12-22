@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "shenzhen-simulator-online",
+  "checked": "2026-12-22",
+  "name": "Shenzhen Simulator Online",
+  "place": "Shenzhen",
+  "country": [
+    "CN"
+  ],
+  "summary": "City life with other players in Nanshan and Futian. Press “Quick sign-in”, then “Skip”",
+  "center": {
+    "lat": 22.5446,
+    "lon": 114.0545
+  },
+  "play": "https://shenzhen.seanyxie.com/",
+  "makers": [
+    {
+      "name": "Joey (江清风一兮)"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "multiplayer",
+    "missions"
+  ],
+  "links": [
+    {
+      "title": "The maker on X",
+      "url": "https://x.com/walkera08483884/status/2134282034633941440"
+    }
+  ]
+}

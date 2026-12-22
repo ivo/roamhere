@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "aland-sandbox",
+  "checked": "2026-12-22",
+  "name": "Åland Sandbox",
+  "place": "Mariehamn",
+  "country": ["FI"],
+  "summary": "Mariehamn, Sviby and the archipelago by car, by scooter and on foot",
+  "center": {
+    "lat": 60.0973,
+    "lon": 19.9348
+  },
+  "play": "https://alandsim.vercel.app/",
+  "makers": [
+    { "name": "robiot", "url": "https://github.com/robiot" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "National Land Survey of Finland"],
+  "tags": ["walk", "drive"],
+  "source": {
+    "url": "https://github.com/robiot/aland-simulator"
+  }
+}

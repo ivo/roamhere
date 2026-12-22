@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "virtual-waterloo",
+  "checked": "2026-12-22",
+  "name": "Virtual Waterloo",
+  "place": "Waterloo",
+  "country": ["CA"],
+  "summary": "The University of Waterloo with geese, a phone and other players",
+  "center": {
+    "lat": 43.4723,
+    "lon": -80.5449
+  },
+  "play": "https://waterloo.hanzpo.com/",
+  "makers": [
+    { "name": "hanz", "url": "https://x.com/hanznathanpo" }
+  ],
+  "tags": ["walk", "multiplayer"]
+}

@@ -1,0 +1,31 @@
+{
+  "roamhere": "0.1",
+  "id": "rive-37-gt",
+  "checked": "2026-12-22",
+  "name": "RIVE 37 GT",
+  "place": "Langeais",
+  "country": ["FR"],
+  "summary": "Drive through a town in the Loire Valley",
+  "center": {
+    "lat": 47.3239,
+    "lon": 0.4073
+  },
+  "play": "https://cdlm-driver.vercel.app/",
+  "makers": [
+    { "name": "xLillium", "url": "https://github.com/xLillium" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "IGN"],
+  "tags": ["drive"],
+  "source": {
+    "url": "https://github.com/xLillium/cdlm-driver",
+    "licence": "no licence"
+  },
+  "jump": {
+    "spawns": [
+      { "name": "Bridge", "url": "https://cdlm-driver.vercel.app/?place=bridge" },
+      { "name": "Crossroads", "url": "https://cdlm-driver.vercel.app/?place=carrefour" },
+      { "name": "Gambetta", "url": "https://cdlm-driver.vercel.app/?place=gambetta" }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "mit-simulator",
+  "checked": "2026-12-22",
+  "name": "MIT Simulator",
+  "place": "Cambridge",
+  "country": ["US"],
+  "summary": "The campus at full scale, with the Infinite Corridor, the Great Dome and the Harvard Bridge",
+  "center": {
+    "lat": 42.3601,
+    "lon": -71.0942
+  },
+  "play": "https://mitsimulator.vercel.app/",
+  "makers": [
+    { "name": "Ayden Soderblom", "url": "https://x.com/AydenSoderblom" }
+  ],
+  "tags": ["walk"]
+}

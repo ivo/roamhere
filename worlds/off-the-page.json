@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "off-the-page",
+  "checked": "2026-12-22",
+  "name": "Off the Page",
+  "place": "Vancouver",
+  "country": [
+    "CA"
+  ],
+  "summary": "Skating tricks through downtown, or explore it on foot and in the air. Keeps up to 2 GB on your device",
+  "center": {
+    "lat": 49.2839,
+    "lon": -123.1088
+  },
+  "play": "https://danluu.com/game/vancouver/",
+  "links": [
+    {
+      "title": "The maker on X",
+      "url": "https://x.com/danluu/status/2135251978267840560"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Dan Luu",
+      "url": "https://x.com/danluu"
+    }
+  ],
+  "data": [
+    "City of Vancouver",
+    "Government of Canada",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

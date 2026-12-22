@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "worldhood",
+  "checked": "2026-12-22",
+  "name": "worldhood",
+  "place": "Helsinki and Tampere",
+  "country": ["FI"],
+  "summary": "Helsinki, Espoo and Tampere by car, bicycle and e-scooter, with a guide to add your own city",
+  "center": {
+    "lat": 60.168,
+    "lon": 24.952
+  },
+  "play": "https://worldhood.org/",
+  "links": [
+    { "title": "How it started", "url": "https://worldhood.org/about/" }
+  ],
+  "makers": [
+    { "name": "Lasse Saari", "url": "https://www.linkedin.com/in/lassesaari/" }
+  ],
+  "engine": "three.js",
+  "tags": ["walk", "drive", "bike"],
+  "source": {
+    "url": "https://github.com/worldhood/worldhood",
+    "licence": "MIT",
+    "contributing": true
+  }
+}

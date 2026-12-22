@@ -1,0 +1,30 @@
+{
+  "roamhere": "0.1",
+  "id": "svrljig-auto-theft",
+  "checked": "2026-12-22",
+  "name": "Svrljig Auto Theft",
+  "place": "Svrljig",
+  "country": ["RS"],
+  "summary": "The whole town, street by street, with missions",
+  "center": {
+    "lat": 43.414,
+    "lon": 22.123
+  },
+  "play": "https://svrljig-auto-theft.comanjoni.workers.dev/",
+  "links": [
+    { "title": "Kurir", "url": "https://www.kurir.rs/vesti/srbija/10177479/svrljig-auto-theft-aleksandar-napravio-gta-igricu-u-rodnom-svrljigu" },
+    { "title": "The maker on Hacker News", "url": "https://news.ycombinator.com/item?id=50728532" }
+  ],
+  "makers": [
+    { "name": "comanjoni", "url": "https://github.com/comanjoni" }
+  ],
+  "engine": "three.js",
+  "ai": "AI agents, model not stated",
+  "data": ["OpenStreetMap", "Copernicus DEM"],
+  "tags": ["drive", "missions"],
+  "source": {
+    "url": "https://github.com/comanjoni/svrljig-auto-theft",
+    "licence": "MIT",
+    "contributing": true
+  }
+}

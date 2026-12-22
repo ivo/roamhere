@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "penn-simulator",
+  "checked": "2026-12-22",
+  "name": "Penn Simulator",
+  "place": "Philadelphia",
+  "country": ["US"],
+  "summary": "The whole campus of the University of Pennsylvania at full scale, in the look of a PlayStation 2",
+  "center": {
+    "lat": 39.9522,
+    "lon": -75.1932
+  },
+  "play": "https://upennsim.com/",
+  "makers": [
+    { "name": "Vedh Ramesh", "url": "https://x.com/vedhramesh" }
+  ],
+  "tags": ["walk"]
+}

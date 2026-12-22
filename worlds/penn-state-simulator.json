@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "penn-state-simulator",
+  "checked": "2026-12-22",
+  "name": "Penn State Simulator",
+  "place": "State College",
+  "country": ["US"],
+  "summary": "University campus on foot and by bike",
+  "center": {
+    "lat": 40.7945,
+    "lon": -77.8616
+  },
+  "play": "https://penn-state-simulator.vercel.app/",
+  "links": [
+    { "title": "The maker on X", "url": "https://x.com/sreenidhb/status/2131190268426621103" }
+  ],
+  "makers": [
+    {
+      "name": "@sreenidhb"
+    }
+  ],
+  "tags": ["walk", "bike"]
+}

@@ -1,0 +1,30 @@
+{
+  "roamhere": "0.1",
+  "id": "curvelo-3d",
+  "checked": "2026-12-22",
+  "name": "Curvelo 3D",
+  "place": "Curvelo",
+  "country": ["BR"],
+  "summary": "Walk through the historic centre",
+  "center": {
+    "lat": -18.7541,
+    "lon": -44.5238
+  },
+  "play": "https://dmoliveira.github.io/curvelo-3d-minas-gerais-brasil/",
+  "makers": [
+    { "name": "dmoliveira", "url": "https://github.com/dmoliveira" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "USGS", "AWS Terrain Tiles"],
+  "tags": ["walk"],
+  "source": {
+    "url": "https://github.com/dmoliveira/curvelo-3d-minas-gerais-brasil",
+    "licence": "no licence"
+  },
+  "jump": {
+    "spawns": [
+      { "name": "Basilica ramp", "url": "https://dmoliveira.github.io/curvelo-3d-minas-gerais-brasil/?vista=basilica-rampa-da-rua-uberaba" },
+      { "name": "Avenida JK crossing", "url": "https://dmoliveira.github.io/curvelo-3d-minas-gerais-brasil/?vista=travessia-da-avenida-jk" }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "roamhere": "0.1",
+  "id": "ucsd-simulator",
+  "checked": "2026-12-22",
+  "name": "UCSD Simulator",
+  "place": "San Diego",
+  "country": ["US"],
+  "summary": "The campus of UC San Diego in the style of an old GTA, with errands and a jetpack",
+  "center": {
+    "lat": 32.8801,
+    "lon": -117.234
+  },
+  "play": "https://www.ucsdsimulator.com/",
+  "makers": [
+    { "name": "Brian Liu", "url": "https://x.com/brianzliu" }
+  ],
+  "tags": ["walk", "fly", "missions"]
+}

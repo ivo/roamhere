@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-theft-sochi",
+  "checked": "2026-12-22",
+  "name": "Grand Theft Sochi",
+  "place": "Sochi",
+  "country": ["RU"],
+  "summary": "Coastal strip of Greater Sochi",
+  "center": {
+    "lat": 43.5855,
+    "lon": 39.7231
+  },
+  "play": "https://zmlsaggg.github.io/gtasochi/",
+  "makers": [
+    { "name": "zmlsaggg", "url": "https://github.com/zmlsaggg" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "AWS Terrain Tiles"],
+  "tags": ["walk", "drive", "missions"],
+  "source": {
+    "url": "https://github.com/zmlsaggg/gtasochi",
+    "licence": "own terms"
+  }
+}
