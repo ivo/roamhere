@@ -1,0 +1,14 @@
+{
+  "roamhere": "0.1",
+  "id": "chandni-chowk",
+  "checked": "2026-12-23",
+  "name": "Cycling through Chandni Chowk",
+  "place": "Chandni Chowk, Delhi",
+  "country": ["IN"],
+  "summary": "Ride through Old Delhi as day turns to night and ring your bell to get past a cow",
+  "center": { "lat": 28.65124, "lon": 77.22912 },
+  "play": "https://claude.ai/artifact/F83rhFHoZC4Ley8QqRsowg",
+  "makers": [{ "name": "Build Fast with AI", "url": "https://x.com/BuildFastWithAI" }],
+  "tags": ["bike"],
+  "links": [{ "title": "Build Fast with AI on X", "url": "https://x.com/BuildFastWithAI/status/2135337837365219406" }]
+}
