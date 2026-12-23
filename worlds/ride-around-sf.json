@@ -1,0 +1,17 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-around-sf",
+  "checked": "2026-12-23",
+  "name": "Ride Around SF",
+  "place": "San Francisco",
+  "country": ["US"],
+  "summary": "Ride an electric scooter down Lombard Street or hop off and explore San Francisco on foot",
+  "center": { "lat": 37.8021, "lon": -122.4195 },
+  "play": "https://ridearoundsf.com/",
+  "makers": [{ "name": "Asadbek Noyibjonov", "url": "https://x.com/asadbek" }],
+  "links": [{ "title": "Asadbek Noyibjonov on X", "url": "https://x.com/asadbek/status/2135543819357819005" }],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": ["OpenStreetMap", "DataSF", "Mapzen", "USGS 3DEP"],
+  "tags": ["drive", "walk"]
+}
