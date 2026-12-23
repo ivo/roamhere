@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "jakarta-pusat-drive",
+  "checked": "2026-12-23",
+  "name": "Jakarta Pusat Drive",
+  "place": "Jakarta",
+  "country": [
+    "ID"
+  ],
+  "summary": "Pick a scooter, family car or bus and weave through traffic on the streets of Central Jakarta",
+  "center": {
+    "lat": -6.1872,
+    "lon": 106.8235
+  },
+  "play": "https://jakarta-pusat-drive.vercel.app/",
+  "makers": [
+    {
+      "name": "Risang Pradipta",
+      "url": "https://x.com/rsngprad"
+    }
+  ],
+  "links": [
+    {
+      "title": "Risang Pradipta on X",
+      "url": "https://x.com/rsngprad/status/2135526312873980234"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive"
+  ]
+}

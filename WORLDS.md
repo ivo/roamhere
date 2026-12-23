@@ -86,6 +86,7 @@
 | Ho Chi Minh City, VN | **[Ba Son 3D](https://vinhwin1810.github.io/ba-son-world/)**. Two kilometres around Ba Son Bridge, on foot or in flight. | [vinhwin1810](https://github.com/vinhwin1810) | not stated |  | [no licence](https://github.com/vinhwin1810/ba-son-world) |
 | Islamabad, PK | **[Islamabad Open World](https://anoushahwasif.github.io/islamabad-open-world/)**. Driving and exploration, also on phones. | [AnoushahWasif](https://github.com/AnoushahWasif) | three.js |  | [MIT](https://github.com/AnoushahWasif/islamabad-open-world) |
 | Istanbul, TR | **[Boğaziçi Simulator](https://bogazicisimulator.netlify.app/)**. The South Campus above the Bosphorus from 1891 to today. You can also be a cat. | Boğaziçi Memories | not stated |  | not public |
+| Jakarta, ID | **[Jakarta Pusat Drive](https://jakarta-pusat-drive.vercel.app/)**. Pick a scooter, family car or bus and weave through traffic on the streets of Central Jakarta. Read more: [Risang Pradipta on X](https://x.com/rsngprad/status/2135526312873980234). | [Risang Pradipta](https://x.com/rsngprad) | three.js |  | not public |
 | Khokana, NP | **[Khokana Village Atlas](https://khokana.live/)**. The historic centre on foot, with a temple and an oil workshop. | [Prensu](https://github.com/Prensu) | three.js |  | [no licence](https://github.com/Prensu/Khokana-3d-Atlas) |
 | Kochi, IN | **[Street Stories: Kochi](https://vvidyanand.github.io/street-stories/)**. Fort Kochi and Mattancherry on foot, on the last day of the year. | [Vidyanand Vijayakumar](https://github.com/vvidyanand) | three.js | Claude | [no licence](https://github.com/vvidyanand/street-stories) |
 | Kolkata, IN | **[Jadavpur University](https://campus-sim-ju.pages.dev/)**. The campus on foot or by bike, with table tennis in the union room. | [Uttaran Bera](https://x.com/Ubmanutd7) | not stated |  | not public |
@@ -97,6 +98,7 @@
 | Metro Manila, PH | **[Drive Thru MNL](https://drive-thru-mnl.vercel.app)**. Low-poly driving game. | [ajs0905](https://github.com/ajs0905) | three.js |  | [MIT](https://github.com/ajs0905/drive-thru-mnl) |
 | Mumbai, IN | **[Afterglow](https://yashasvi0427.github.io/afterglow-mumbai/)**. Drive along the waterfront at sunset. Read more: [The maker on X](https://x.com/yaashasviii/status/2132765665249603808). | [Yashasvi Singh](https://x.com/yaashasviii) | not stated | GPT-6.3 Astra † | not public |
 | Mumbai, IN | **[Pocket Mumbai](https://pocketmumbai.online/)**. Miniature city with local trains and buses. Read more: [The maker on X](https://x.com/thirdmanx/status/2132116724791279623). **Ads:** The page has a Google AdSense account. | [Third Man](https://x.com/thirdmanx) | not stated | GPT-6.3 Astra † | not public |
+| Mumbai, IN | **[Sheru: Mumbai Street Dog](https://claude.ai/artifact/7TpzG6sjQ96hK4vDnHem9k)**. Explore 29 streets as a stray dog, starting at the Gateway of India in Mumbai. Read more: [Vishal on X](https://x.com/vishalbuildsit/status/2135645156028375163). | [Vishal](https://x.com/vishalbuildsit) | not stated |  | not public |
 | New Delhi, IN | **[Skim CP](https://skimcp.aaveg.dev/)**. Wingsuit flights and walks at Connaught Place. Read more: [The maker on X](https://x.com/its_Aaveg/status/2134227241085313166). | [Aaveg Gupta](https://x.com/its_aaveg) | not stated | Astra 6.3 | not public |
 | Phagwara, IN | **[LPU Simulator](https://lpusimulator.vercel.app/)**. Lovely Professional University on foot, by bike or in a cart. | Arhaan Khan | not stated |  | not public |
 | Pilani, IN | **[Pilani Simulator](https://pilani.space/)**. The BITS campus at full scale, on foot or by bike, with 109 places to find. | [sarthak](https://x.com/_sarthak4) | not stated |  | not public |
@@ -124,6 +126,7 @@
 | Place | World | Made by | Engine | AI | Code |
 |---|---|---|---|---|---|
 | Addis Ababa, ET | **[Merkato Minibus](https://merkato-minibus.netlify.app/)**. Drive a share taxi through Merkato. | [nguseyxc92](https://github.com/nguseyxc92) | three.js |  | [MIT](https://github.com/nguseyxc92/merkato_minibus) |
+| Kigali, RW | **[Kigali Drive](https://drive.instant.rw/)**. Drive through the hills of Kigali, starting on KN 5 Road beside the Convention Centre. Read more: [Thierry Iranzi on X](https://x.com/troywrlds/status/2135414379407442252). | [Thierry Iranzi](https://x.com/troywrlds) | three.js |  | not public |
 
 ### North America
 

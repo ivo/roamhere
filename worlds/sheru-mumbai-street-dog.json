@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "sheru-mumbai-street-dog",
+  "checked": "2026-12-23",
+  "name": "Sheru: Mumbai Street Dog",
+  "place": "Mumbai",
+  "country": [
+    "IN"
+  ],
+  "summary": "Explore 29 streets as a stray dog, starting at the Gateway of India in Mumbai",
+  "center": {
+    "lat": 18.922,
+    "lon": 72.8347
+  },
+  "play": "https://claude.ai/artifact/7TpzG6sjQ96hK4vDnHem9k",
+  "makers": [
+    {
+      "name": "Vishal",
+      "url": "https://x.com/vishalbuildsit"
+    }
+  ],
+  "links": [
+    {
+      "title": "Vishal on X",
+      "url": "https://x.com/vishalbuildsit/status/2135645156028375163"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

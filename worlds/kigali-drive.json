@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "kigali-drive",
+  "checked": "2026-12-23",
+  "name": "Kigali Drive",
+  "place": "Kigali",
+  "country": [
+    "RW"
+  ],
+  "summary": "Drive through the hills of Kigali, starting on KN 5 Road beside the Convention Centre",
+  "center": {
+    "lat": -1.954,
+    "lon": 30.0932
+  },
+  "play": "https://drive.instant.rw/",
+  "makers": [
+    {
+      "name": "Thierry Iranzi",
+      "url": "https://x.com/troywrlds"
+    }
+  ],
+  "links": [
+    {
+      "title": "Thierry Iranzi on X",
+      "url": "https://x.com/troywrlds/status/2135414379407442252"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive"
+  ]
+}
