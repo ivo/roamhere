@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "scooter-through-barcelona",
+  "checked": "2026-12-23",
+  "name": "Scooter through Barcelona",
+  "place": "Barcelona",
+  "country": [
+    "ES"
+  ],
+  "summary": "Ride an electric scooter anywhere in Barcelona between the Ronda de Dalt and the sea",
+  "center": {
+    "lat": 41.3822,
+    "lon": 2.16
+  },
+  "play": "https://bike-through-barcelona.algernon.workers.dev/",
+  "links": [
+    {
+      "title": "The maker on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51019808"
+    }
+  ],
+  "makers": [
+    {
+      "name": "theletterf",
+      "url": "https://news.ycombinator.com/user?id=theletterf"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "Ajuntament de Barcelona",
+    "OpenStreetMap",
+    "Overture Maps",
+    "Mapillary"
+  ],
+  "tags": [
+    "drive"
+  ]
+}
