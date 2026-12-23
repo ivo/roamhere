@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "cadde2027",
+  "checked": "2026-12-23",
+  "name": "Cadde2027",
+  "place": "Istanbul",
+  "country": ["TR"],
+  "summary": "Istanbul's Asian side from Bağdat Avenue to Kadıköy, Moda and Haydarpaşa station",
+  "center": {
+    "lat": 40.968,
+    "lon": 29.0665
+  },
+  "play": "https://cadde2027.com/",
+  "links": [
+    { "title": "Melih Karakelle on X (Turkish)", "url": "https://x.com/MelihKarakelle/status/2135811523352424831" }
+  ],
+  "makers": [
+    { "name": "Melih Karakelle", "url": "https://x.com/MelihKarakelle" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap"],
+  "tags": ["walk", "drive", "missions"]
+}

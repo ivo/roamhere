@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "tel-aviv-alive",
+  "checked": "2026-12-23",
+  "name": "Tel Aviv, Alive",
+  "place": "Tel Aviv",
+  "country": ["IL"],
+  "summary": "Come down to Dizengoff Square as a person, a street cat, a crow or a cockroach",
+  "center": {
+    "lat": 32.078,
+    "lon": 34.7742
+  },
+  "play": "https://tlv-alive-d26qt.spiritt.app/",
+  "links": [
+    { "title": "Tamir on X", "url": "https://x.com/TamirSPIRITT/status/2135855471290351939" }
+  ],
+  "makers": [
+    { "name": "Tamir", "url": "https://x.com/TamirSPIRITT" }
+  ],
+  "engine": "three.js",
+  "ai": "AI agents, model not stated",
+  "ads": "The game links to the maker's company SPIRITT",
+  "data": ["Tel Aviv-Yafo Municipality GIS", "OpenStreetMap", "Mapzen Terrain Tiles"],
+  "tags": ["walk", "fly"]
+}

@@ -1,0 +1,24 @@
+{
+  "roamhere": "0.1",
+  "id": "bike-addis-ababa",
+  "checked": "2026-12-23",
+  "name": "Bike Addis Ababa",
+  "place": "Addis Ababa",
+  "country": ["ET"],
+  "summary": "Ride a motorbike or a bicycle along Bole Road, from Meskel Square to the airport",
+  "center": {
+    "lat": 9.0107,
+    "lon": 38.7629
+  },
+  "play": "https://bike-addis-ababa.pages.dev/",
+  "links": [
+    { "title": "Melan Shifa on X", "url": "https://x.com/melanshifa/status/2135669070150463803" }
+  ],
+  "makers": [
+    { "name": "Melan Shifa", "url": "https://x.com/melanshifa" }
+  ],
+  "engine": "three.js",
+  "ai": "Claude",
+  "data": ["OpenStreetMap", "Overture Maps", "Google Open Buildings", "Copernicus Sentinel", "Maxar"],
+  "tags": ["drive", "bike"]
+}
