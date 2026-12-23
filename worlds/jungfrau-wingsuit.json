@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "jungfrau-wingsuit",
+  "checked": "2026-12-23",
+  "name": "Jungfrau Wingsuit",
+  "place": "Lauterbrunnen",
+  "country": [
+    "CH"
+  ],
+  "summary": "Fly a wingsuit past the cliffs of Lauterbrunnen. You’ll need a powerful computer and a keyboard",
+  "center": {
+    "lat": 46.5368,
+    "lon": 7.9626
+  },
+  "play": "https://wingsuit-simulator.vercel.app/",
+  "makers": [
+    {
+      "name": "Robin Ebers",
+      "url": "https://x.com/robinebers"
+    }
+  ],
+  "links": [
+    {
+      "title": "Robin Ebers on X",
+      "url": "https://x.com/robinebers/status/2135442264885272906"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "swisstopo",
+    "OpenStreetMap",
+    "ESA WorldCover 2021",
+    "DLR/Airbus",
+    "Copernicus Sentinel"
+  ],
+  "tags": [
+    "fly"
+  ]
+}
