@@ -1,0 +1,14 @@
+{
+  "roamhere": "0.1",
+  "id": "manifest-nyc",
+  "checked": "2026-12-23",
+  "name": "Manifest",
+  "place": "New York",
+  "country": ["US"],
+  "summary": "Ride a fixed-gear bike through Manhattan, Brooklyn and Queens. Pick your own route, deliver parcels or race down Broadway",
+  "center": { "lat": 40.77344, "lon": -73.98221 },
+  "play": "https://ktc.rfne.org/",
+  "makers": [{ "name": "scannerbro", "url": "https://x.com/scannerbro" }],
+  "links": [{ "title": "Game and controls", "url": "https://ktc.rfne.org/#about" }],
+  "tags": ["bike", "multiplayer", "missions"]
+}
