@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "cracow-ride",
+  "checked": "2026-12-24",
+  "name": "Cracow Ride",
+  "place": "Kraków",
+  "country": [
+    "PL"
+  ],
+  "summary": "Ride a bike, scooter or skateboard from the Main Square to Wawel, on twelve different days of the year",
+  "center": {
+    "lat": 50.0625,
+    "lon": 19.9372
+  },
+  "play": "https://cracow.gg/",
+  "links": [
+    {
+      "title": "dader on X",
+      "url": "https://x.com/DaDer/status/2135517953022202015"
+    }
+  ],
+  "makers": [
+    {
+      "name": "dader",
+      "url": "https://x.com/dader"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Opus, Astra, Neon",
+  "data": [
+    "OpenStreetMap",
+    "GUGiK"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

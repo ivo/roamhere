@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "servus-munich",
+  "checked": "2026-12-24",
+  "name": "Servus Munich",
+  "place": "Munich",
+  "country": [
+    "DE"
+  ],
+  "summary": "Walk around Marienplatz and watch the surfers at the Eisbach wave, or fly over the roofs",
+  "center": {
+    "lat": 48.1372,
+    "lon": 11.5748
+  },
+  "play": "https://servusmunich.com/",
+  "makers": [
+    {
+      "name": "sdabbo",
+      "url": "https://github.com/sdabbo"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "Bayerische Vermessungsverwaltung",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}
