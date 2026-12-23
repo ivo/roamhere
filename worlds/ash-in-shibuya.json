@@ -1,0 +1,15 @@
+{
+  "roamhere": "0.1",
+  "id": "ash-in-shibuya",
+  "checked": "2026-12-23",
+  "name": "Ash in Shibuya",
+  "place": "Shibuya, Tokyo",
+  "country": ["JP"],
+  "summary": "Cross the street with the crowds at Shibuya Scramble, explore on foot or take the train to Shinsen",
+  "center": { "lat": 35.6595, "lon": 139.70056 },
+  "play": "https://ash-in-shibuya.vercel.app/",
+  "makers": [{ "name": "Ash_creates", "url": "https://x.com/Ash700461187134" }],
+  "links": [{ "title": "Ash_creates on X", "url": "https://x.com/Ash700461187134/status/2135347156953571417" }],
+  "ads": "The creator offers advertising space on in-game billboards",
+  "tags": ["walk", "drive", "transit"]
+}
