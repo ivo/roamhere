@@ -1,0 +1,19 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-theft-allston",
+  "checked": "2026-12-23",
+  "name": "Grand Theft Allston",
+  "place": "Boston",
+  "country": ["US"],
+  "summary": "Walk along Tremont Street, take a boat across Boston Harbor or fly over the Common in Peaceful Mode",
+  "center": { "lat": 42.3563, "lon": -71.0623 },
+  "play": "https://gta7.sebland.com/",
+  "makers": [{ "name": "Sam McGrail", "url": "https://sammcgrail.com/" }],
+  "links": [
+    { "title": "Boston 25 News on X", "url": "https://x.com/boston25/status/2125966832561504682" },
+    { "title": "Peaceful Mode", "url": "https://gta7.sebland.com/?peaceful=1" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "BPDA Boston Buildings", "Overture Maps Foundation", "City of Boston", "MassGIS"],
+  "tags": ["walk", "drive", "fly", "boat", "multiplayer"]
+}
