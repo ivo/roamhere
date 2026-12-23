@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "iceland-safely",
+  "checked": "2026-12-23",
+  "name": "Iceland, safely",
+  "place": "Iceland (whole country)",
+  "country": ["IS"],
+  "summary": "Take a hire car anywhere in Iceland at true scale. You’ll need a computer with a keyboard",
+  "center": {
+    "lat": 64.9631,
+    "lon": -19.0208
+  },
+  "play": "https://icelandsimulator.com/",
+  "links": [
+    { "title": "Sir Tificate on X", "url": "https://x.com/SirTificate/status/2135712454751723940" }
+  ],
+  "makers": [
+    { "name": "Sir Tificate", "url": "https://x.com/SirTificate" }
+  ],
+  "engine": "three.js",
+  "data": ["OpenStreetMap", "Copernicus Sentinel", "ÍslandsDEM", "ArcticDEM"],
+  "tags": ["drive"]
+}
