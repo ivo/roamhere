@@ -1,0 +1,16 @@
+{
+  "roamhere": "0.1",
+  "id": "late-for-class",
+  "checked": "2026-12-23",
+  "name": "Late for Class",
+  "place": "Urbana-Champaign",
+  "country": ["US"],
+  "summary": "Skate across the University of Illinois campus. Race the clock to class or explore at your own pace in Free Roam",
+  "center": { "lat": 40.1074, "lon": -88.2272 },
+  "play": "https://lateforclassgame.com/",
+  "makers": [{ "name": "suraj", "url": "https://x.com/suraj3" }],
+  "links": [{ "title": "suraj on X", "url": "https://x.com/suraj3/status/2135475420976050569" }],
+  "ai": "Claude Opus 5.6",
+  "data": ["OpenStreetMap", "Illinois State Geological Survey"],
+  "tags": ["missions"]
+}
