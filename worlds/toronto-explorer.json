@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "toronto-explorer",
+  "checked": "2026-12-23",
+  "name": "Toronto Explorer",
+  "place": "Toronto",
+  "country": [
+    "CA"
+  ],
+  "summary": "Walk, drive or take the ferry around downtown Toronto and go up the CN Tower",
+  "center": {
+    "lat": 43.644,
+    "lon": -79.383
+  },
+  "play": "https://toronto-explorer.vercel.app/",
+  "links": [
+    {
+      "title": "Div on X",
+      "url": "https://x.com/div8k/status/2135768645590569266"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Div",
+      "url": "https://x.com/div8k"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "City of Toronto Open Data",
+    "NRCan HRDEM",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "fly"
+  ]
+}
