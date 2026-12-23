@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "boris-bikes",
+  "checked": "2026-12-23",
+  "name": "Boris Bikes",
+  "place": "London",
+  "country": ["GB"],
+  "summary": "Cycle through central London on a hire bike, past Big Ben, the London Eye and Trafalgar Square",
+  "center": {
+    "lat": 51.5009,
+    "lon": -0.1206
+  },
+  "play": "https://borisbikes.terminum.ai/",
+  "links": [
+    { "title": "Altan Tutar on X", "url": "https://x.com/altantutar/status/2135851152570749261" }
+  ],
+  "makers": [
+    { "name": "Altan Tutar", "url": "https://x.com/altantutar" }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "ads": "A badge links to the maker's company Terminum. Real companies appear with their offices",
+  "data": ["OpenStreetMap", "Overture Maps", "TfL Open Data", "London Startup Map"],
+  "tags": ["bike", "missions"]
+}
