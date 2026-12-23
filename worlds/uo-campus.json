@@ -11,6 +11,7 @@
     "lon": -123.0726
   },
   "play": "https://uo-campus-sim.pages.dev/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/jjhatch11/status/2130369490731028530" }],
   "makers": [
     { "name": "Justin Hatch", "url": "https://x.com/jjhatch11" }
   ],

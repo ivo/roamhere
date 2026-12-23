@@ -11,6 +11,7 @@
     "lon": -71.4025
   },
   "play": "https://noahfinkelstein.github.io/brunonia/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/n0ahfinkelstein/status/2131776111591743925" }],
   "makers": [
     { "name": "Noah Finkelstein", "url": "https://x.com/n0ahfinkelstein" }
   ],

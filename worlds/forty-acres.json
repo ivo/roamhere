@@ -11,6 +11,7 @@
     "lon": -97.7341
   },
   "play": "https://ut-austin-simulator.vercel.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/palashpawar7/status/2128201025538699319" }],
   "makers": [
     { "name": "Palash Pawar", "url": "https://x.com/palashpawar7" }
   ],

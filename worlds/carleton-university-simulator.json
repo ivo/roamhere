@@ -11,6 +11,7 @@
     "lon": -75.696
   },
   "play": "https://carleton-campus-simulator.vercel.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/riyanahhmed/status/2132614852774404569" }],
   "makers": [
     { "name": "Riyan Ahmed", "url": "https://x.com/riyanahhmed" }
   ],

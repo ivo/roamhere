@@ -11,6 +11,7 @@
     "lon": 24.9435
   },
   "play": "https://mattitynka.github.io/Helsinki-rides/",
+  "links": [{ "title": "The maker on Reddit", "url": "https://www.reddit.com/r/helsinki/comments/1xcmj4a/opensource_gtalike_game_set_in_helsinkis_center/" }],
   "makers": [
     { "name": "MattiTynka", "url": "https://github.com/MattiTynka" }
   ],

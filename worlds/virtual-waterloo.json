@@ -11,6 +11,7 @@
     "lon": -80.5449
   },
   "play": "https://waterloo.hanzpo.com/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/hanznathanpo/status/2132258512730226955" }],
   "makers": [
     { "name": "hanz", "url": "https://x.com/hanznathanpo" }
   ],

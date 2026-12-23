@@ -11,6 +11,7 @@
     "lon": -77.0723
   },
   "play": "https://georgetown-simulator.vercel.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/antnoniooo/status/2128831637433856485" }],
   "makers": [
     { "name": "@antnoniooo", "url": "https://x.com/antnoniooo" }
   ],

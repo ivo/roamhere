@@ -11,6 +11,7 @@
     "lon": -122.4075
   },
   "play": "https://grandstartuplarper.com/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/agustincto/status/2131832272924078555" }],
   "makers": [
     { "name": "Agustin Suarez", "url": "https://x.com/agustincto" }
   ],

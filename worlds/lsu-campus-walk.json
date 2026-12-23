@@ -11,6 +11,7 @@
     "lon": -91.18
   },
   "play": "https://lsusimulator.com/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/franzescuzar/status/2128347344651583675" }],
   "makers": [
     { "name": "Franz Escuzar", "url": "https://x.com/franzescuzar" }
   ],

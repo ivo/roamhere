@@ -11,6 +11,7 @@
     "lon": -118.2851
   },
   "play": "https://usc-simulator.fly.dev/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/BradyK541/status/2128920648642973843" }],
   "makers": [
     { "name": "Brady K", "url": "https://x.com/bradyk541" }
   ],

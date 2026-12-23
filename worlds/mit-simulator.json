@@ -11,6 +11,7 @@
     "lon": -71.0942
   },
   "play": "https://mitsimulator.vercel.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/AydenSoderblom/status/2127856396805021737" }],
   "makers": [
     { "name": "Ayden Soderblom", "url": "https://x.com/AydenSoderblom" }
   ],

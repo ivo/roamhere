@@ -11,6 +11,7 @@
     "lon": -86.8027
   },
   "play": "https://vanderbiltsimulator.com/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/sefika_ozturk_/status/2127309992768508332" }],
   "makers": [
     { "name": "@sefika_ozturk_", "url": "https://x.com/sefika_ozturk_" }
   ],

@@ -11,6 +11,7 @@
     "lon": 7.5371
   },
   "play": "https://solothurn3d.ch/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/alainkbuilds/status/2134947373952507910" }],
   "makers": [
     { "name": "Alain Kaiser", "url": "https://x.com/alainkbuilds" }
   ],

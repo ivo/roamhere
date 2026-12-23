@@ -11,6 +11,7 @@
     "lon": -79.3957
   },
   "play": "https://uoftsimulator.com/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/fund_kabir/status/2127847709453471861" }],
   "makers": [
     { "name": "Kabir", "url": "https://x.com/fund_kabir" }
   ],

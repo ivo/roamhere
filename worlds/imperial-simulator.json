@@ -11,6 +11,7 @@
     "lon": -0.1749
   },
   "play": "https://imperial-simulator.pages.dev/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/Realkai7/status/2127552750544142577" }],
   "makers": [
     { "name": "Kailun Li", "url": "https://x.com/Realkai7" }
   ],

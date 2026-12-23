@@ -11,6 +11,7 @@
     "lon": 75.587
   },
   "play": "https://pilani.space/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/_sarthak4/status/2128009139934867679" }],
   "makers": [
     { "name": "sarthak", "url": "https://x.com/_sarthak4" }
   ],

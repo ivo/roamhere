@@ -11,6 +11,7 @@
     "lon": 85.4438
   },
   "play": "https://walk-nalanda.vercel.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/the_tallerpoppy/status/2132923071384162747" }],
   "makers": [
     { "name": "@the_tallerpoppy", "url": "https://x.com/the_tallerpoppy" }
   ],

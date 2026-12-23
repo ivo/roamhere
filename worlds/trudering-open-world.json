@@ -11,6 +11,7 @@
     "lon": 11.6641
   },
   "play": "https://marcelpetrick.github.io/trudering-open-world/",
+  "links": [{ "title": "Marcel Petrick’s blog", "url": "https://marcelpetrick.bplaced.net/wp_solutionsnotcode/?p=2363" }],
   "makers": [
     { "name": "marcelpetrick", "url": "https://github.com/marcelpetrick" }
   ],

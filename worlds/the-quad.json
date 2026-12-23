@@ -11,6 +11,7 @@
     "lon": -88.2272
   },
   "play": "https://uiucsimulator.com/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/yazinhal/status/2128180071823294934" }],
   "makers": [
     { "name": "Yaseen Halabi", "url": "https://x.com/yazinhal" }
   ],

@@ -11,6 +11,7 @@
     "lon": -76.4735
   },
   "play": "https://cornellsimulator.vercel.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/DevoidSloth/status/2128280494156751298" }],
   "makers": [
     { "name": "Jason Pitchford", "url": "https://x.com/DevoidSloth" }
   ],

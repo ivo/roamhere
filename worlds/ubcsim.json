@@ -11,6 +11,7 @@
     "lon": -123.246
   },
   "play": "https://ubcsim.ca/",
+  "links": [{ "title": "The maker on Reddit", "url": "https://www.reddit.com/r/UBC/comments/1ycrrkn/i_made_a_multiplayer_ubc_campus_simulator_in_your/" }],
   "makers": [
     { "name": "Andrew", "url": "https://x.com/andrwhcom" }
   ],

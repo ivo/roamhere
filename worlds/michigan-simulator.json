@@ -11,6 +11,7 @@
     "lon": -83.7382
   },
   "play": "https://umichsimulator.com/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/l3vikaplan/status/2127779603360231726" }],
   "makers": [
     { "name": "Levi Kaplan", "url": "https://x.com/l3vikaplan" }
   ],

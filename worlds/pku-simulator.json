@@ -11,6 +11,7 @@
     "lon": 116.3055
   },
   "play": "https://pkusimulator.com/",
+  "links": [{ "title": "Show HN", "url": "https://news.ycombinator.com/item?id=50751274" }],
   "makers": [
     { "name": "Pin Chen", "url": "https://x.com/pinchenchong" }
   ],

@@ -11,6 +11,7 @@
     "lon": -97.1385
   },
   "play": "https://harpreetsahota204.github.io/xmas_game/",
+  "links": [{ "title": "Harpreet Sahota’s blog", "url": "https://employabledatascientist.com/blog/how-i-vibecoded-my-town-into-a-playable-3d-christmas-game/" }],
   "makers": [
     { "name": "harpreetsahota204", "url": "https://github.com/harpreetsahota204" }
   ],

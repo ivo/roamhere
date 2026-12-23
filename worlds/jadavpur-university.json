@@ -11,6 +11,7 @@
     "lon": 88.3714
   },
   "play": "https://campus-sim-ju.pages.dev/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/Ubmanutd7/status/2128595221751665122" }],
   "makers": [
     { "name": "Uttaran Bera", "url": "https://x.com/Ubmanutd7" }
   ],

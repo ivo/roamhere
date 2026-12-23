@@ -11,6 +11,7 @@
     "lon": -122.2585
   },
   "play": "https://berkeley-simulator.pages.dev/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/rikh1l/status/2127312116453687791" }],
   "makers": [
     { "name": "@rikh1l", "url": "https://x.com/rikh1l" }
   ],

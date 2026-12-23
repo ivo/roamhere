@@ -11,6 +11,7 @@
     "lon": -87.5391
   },
   "play": "https://bama-sim.vercel.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/thvdnta/status/2127775254369927369" }],
   "makers": [
     { "name": "Vedanta", "url": "https://x.com/thvdnta" }
   ],

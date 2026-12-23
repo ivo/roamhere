@@ -11,6 +11,7 @@
     "lon": -119.8489
   },
   "play": "https://ucsb-simulator.netlify.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/JoeSabado/status/2127930136255475729" }],
   "makers": [
     { "name": "Joe Sabado", "url": "https://x.com/JoeSabado" }
   ],

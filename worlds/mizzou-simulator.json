@@ -11,6 +11,7 @@
     "lon": -92.3277
   },
   "play": "https://mizzousimulator.com/",
+  "links": [{ "title": "The maker on Reddit", "url": "https://www.reddit.com/r/columbiamo/comments/1yds5k3/columbia_mo_videogame/" }],
   "makers": [
     { "name": "Pierce T.", "url": "https://x.com/PMT_cactus" }
   ],

@@ -11,6 +11,7 @@
     "lon": -87.6753
   },
   "play": "https://northwesternsimulator.com/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/FerdySalmons/status/2127821363356557372" }],
   "makers": [
     { "name": "Ferdy Salmons", "url": "https://x.com/FerdySalmons" }
   ],

@@ -11,6 +11,7 @@
     "lon": -71.0942
   },
   "play": "https://rivka.me/mitsimulator/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/rivkalipko/status/2127878870502129772" }],
   "makers": [
     { "name": "Rivka Lipkovitz", "url": "https://x.com/rivkalipko" }
   ],

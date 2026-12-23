@@ -11,6 +11,7 @@
     "lon": -80.4234
   },
   "play": "https://hokiesimulator.com/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/nikhiljivan_/status/2128201726503072101" }],
   "makers": [
     { "name": "nikhil Jivan", "url": "https://x.com/nikhiljivan_" }
   ],

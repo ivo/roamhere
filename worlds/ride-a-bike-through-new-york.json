@@ -12,6 +12,7 @@
   },
   "play": "https://bikenyc.netlify.app/",
   "links": [
+    { "title": "Anmol Tukrel on X", "url": "https://x.com/anmoltukrel/status/2135147978532737435" },
     { "title": "Inven Global", "url": "https://www.invenglobal.com/articles/30341/100-claude-opus-56-agents-rebuild-manhattan-and-you-can-bike-through-it" },
     { "title": "Codrops", "url": "https://tympanus.net/codrops/discover/ride-a-bike-through-new-york/" }
   ],

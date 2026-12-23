@@ -11,6 +11,7 @@
     "lon": -84.3963
   },
   "play": "https://georgiatech-simulator.vercel.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/saahilshah178/status/2128331600253620289" }],
   "makers": [
     { "name": "Saahil Shah", "url": "https://x.com/saahilshah178" }
   ],

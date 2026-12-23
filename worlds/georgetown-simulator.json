@@ -11,6 +11,7 @@
     "lon": -77.0723
   },
   "play": "https://georgetownsimulator.netlify.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/gtown80/status/2127905851398562237" }],
   "makers": [
     { "name": "larper", "url": "https://x.com/gtown80" }
   ],

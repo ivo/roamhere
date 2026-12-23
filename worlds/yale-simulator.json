@@ -11,6 +11,7 @@
     "lon": -72.9223
   },
   "play": "https://yale-walk-flow.base44.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/alanwu379/status/2127454752644456461" }],
   "makers": [
     { "name": "@alanwu379", "url": "https://x.com/alanwu379" }
   ],

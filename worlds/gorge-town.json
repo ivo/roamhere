@@ -11,6 +11,7 @@
     "lon": -76.4735
   },
   "play": "https://gorgetown.vercel.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/nfarb1/status/2127769378599076114" }],
   "makers": [
     { "name": "Noah Farb", "url": "https://x.com/nfarb1" }
   ],

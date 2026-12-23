@@ -11,6 +11,7 @@
     "lon": 76.7549
   },
   "play": "https://aapla-latur.web.app",
+  "links": [{ "title": "The maker on Reddit", "url": "https://www.reddit.com/r/Latur/comments/1y6k2we/guy_i_build_gta_latur/" }],
   "makers": [
     { "name": "abhishinde24", "url": "https://github.com/abhishinde24" }
   ],

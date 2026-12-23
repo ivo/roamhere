@@ -16,8 +16,5 @@
   ],
   "engine": "three.js",
   "data": ["OpenStreetMap", "LGLN"],
-  "tags": ["walk", "drive", "missions"],
-  "source": {
-    "url": "https://github.com/konpfi/gangstar-braunschweig"
-  }
+  "tags": ["walk", "drive", "missions"]
 }

@@ -11,6 +11,7 @@
     "lon": -118.4438
   },
   "play": "https://uclasimulator.com/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/tylerxdev/status/2128176617893802439" }],
   "makers": [
     { "name": "Tyler Xiao", "url": "https://x.com/tylerxdev" }
   ],

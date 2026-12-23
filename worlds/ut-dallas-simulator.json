@@ -11,6 +11,7 @@
     "lon": -96.7501
   },
   "play": "https://utdsimulator.vercel.app/",
+  "links": [{ "title": "The maker on X", "url": "https://x.com/abd4laTX/status/2127362514740764715" }],
   "makers": [
     { "name": "@abd4laTX", "url": "https://x.com/abd4laTX" }
   ],
