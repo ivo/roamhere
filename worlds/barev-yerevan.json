@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "barev-yerevan",
+  "checked": "2026-12-23",
+  "name": "Barev, Yerevan!",
+  "place": "Yerevan",
+  "country": [
+    "AM"
+  ],
+  "summary": "Walk or drive around the centre of Yerevan, deliver a wedding cake and join a water fight on Republic Square",
+  "center": {
+    "lat": 40.1777,
+    "lon": 44.5127
+  },
+  "play": "https://yerevanbarev.com/",
+  "links": [
+    {
+      "title": "Vazgen Badalyan on X",
+      "url": "https://x.com/fogueiraVB/status/2135765618015998061"
+    }
+  ],
+  "source": { "url": "https://github.com/VazgenBadalyan/barev-yerevan-game", "licence": "MIT" },
+  "makers": [
+    {
+      "name": "Vazgen Badalyan",
+      "url": "https://vazgenbadalyan.com/"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "Microsoft Building Footprints",
+    "Copernicus Sentinel",
+    "OpenAerialMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

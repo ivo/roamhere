@@ -1,0 +1,29 @@
+{
+  "roamhere": "0.1",
+  "id": "streets-of-prague",
+  "checked": "2026-12-23",
+  "name": "Streets of Prague",
+  "place": "Prague",
+  "country": ["CZ"],
+  "summary": "Explore Prague on foot, by car, tram or metro. Choose first or third person on the start screen for eye level",
+  "center": {
+    "lat": 50.087,
+    "lon": 14.421
+  },
+  "play": "https://play.streetsofprague.com/",
+  "links": [
+    { "title": "Jonáš Jančařík on X (Czech)", "url": "https://x.com/JonasJancarik/status/2120969881273487402" },
+    { "title": "Expats.cz", "url": "https://www.expats.cz/czech-news/article/forget-vice-city-these-gta-inspired-games-let-you-explore-prague" }
+  ],
+  "source": {
+    "url": "https://github.com/jonasjancarik/streets-of-prague",
+    "licence": "AGPL-3.0"
+  },
+  "makers": [
+    { "name": "Jonáš Jančařík", "url": "https://x.com/JonasJancarik" }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.5, Claude Sonnet 5.5",
+  "data": ["OpenStreetMap", "IPR Praha", "PID", "TSK Praha", "ČÚZK"],
+  "tags": ["walk", "drive", "transit", "missions"]
+}
