@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "bike-lisbon",
+  "checked": "2026-12-23",
+  "name": "Bike Lisbon",
+  "place": "Lisbon",
+  "country": ["PT"],
+  "summary": "Ride a share bike over the hills of central Lisbon and along the river in Belém",
+  "center": {
+    "lat": 38.7076,
+    "lon": -9.1366
+  },
+  "play": "https://bike-lisbon.vercel.app/",
+  "links": [
+    { "title": "Dr Collect on X", "url": "https://x.com/drcollect/status/2135425241677533456" }
+  ],
+  "makers": [
+    { "name": "Dr Collect", "url": "https://x.com/drcollect" }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": ["OpenStreetMap", "Overture Maps", "Direção-Geral do Território", "Copernicus DEM"],
+  "source": { "url": "https://github.com/drcollect/bike-lisbon", "licence": "MIT" },
+  "tags": ["bike", "missions"]
+}

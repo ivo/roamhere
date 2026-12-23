@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "tashkent-drive",
+  "checked": "2026-12-23",
+  "name": "Tashkent Drive",
+  "place": "Tashkent",
+  "country": [
+    "UZ"
+  ],
+  "summary": "Drive through Tashkent as you like, take taxi fares or sit a driving test",
+  "center": {
+    "lat": 41.3113,
+    "lon": 69.2797
+  },
+  "play": "https://tashkentdrive.com/en",
+  "links": [
+    {
+      "title": "Khikmatilla Ubaydullaev on X",
+      "url": "https://x.com/KhikmatPulatov/status/2135639851294970343"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Khikmatilla Ubaydullaev",
+      "url": "https://x.com/KhikmatPulatov"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Astra, Claude Opus 5.6",
+  "ads": "Billboards in the game advertise AI phone services",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "missions",
+    "multiplayer"
+  ]
+}

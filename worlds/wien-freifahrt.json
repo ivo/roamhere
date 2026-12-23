@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "wien-freifahrt",
+  "checked": "2026-12-23",
+  "name": "Wien Freifahrt",
+  "place": "Vienna",
+  "country": [
+    "AT"
+  ],
+  "summary": "Explore all of Vienna on foot, by car, tram, boat or helicopter, with a story in German",
+  "center": {
+    "lat": 48.203,
+    "lon": 16.369
+  },
+  "play": "https://apptor.at/wien/",
+  "links": [
+    {
+      "title": "Apptor on X",
+      "url": "https://x.com/apptor_at/status/2135494952989638738"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Apptor",
+      "url": "https://x.com/apptor_at"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "City of Vienna",
+    "BEV",
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "fly",
+    "boat",
+    "missions"
+  ]
+}
