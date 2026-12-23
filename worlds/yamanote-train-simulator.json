@@ -1,0 +1,17 @@
+{
+  "roamhere": "0.1",
+  "id": "yamanote-train-simulator",
+  "checked": "2026-12-23",
+  "name": "Yamanote Train Simulator",
+  "place": "Tokyo",
+  "country": ["JP"],
+  "summary": "Drive an E235 train on Tokyo’s Yamanote Line. Start at any of 30 stations and follow the fixed loop in either direction",
+  "center": { "lat": 35.6896, "lon": 139.7006 },
+  "play": "https://yamanotetrainsim.z11.web.core.windows.net/",
+  "makers": [{ "name": "Taiki Yoshida", "url": "https://x.com/TaikiYoshidaJP" }],
+  "links": [{ "title": "Taiki Yoshida on X", "url": "https://x.com/TaikiYoshidaJP/status/2135503856868147587" }],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": ["Project PLATEAU", "OpenStreetMap", "GSI Tiles"],
+  "tags": ["transit"]
+}
