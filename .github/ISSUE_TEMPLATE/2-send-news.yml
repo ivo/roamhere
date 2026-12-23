@@ -21,4 +21,4 @@ body:
     id: what
     attributes:
       label: What is new?
-      description: One or two sentences
+      description: Summarise the news in your own words. Link to the original above and leave out copied text and images.

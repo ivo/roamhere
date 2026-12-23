@@ -25,7 +25,7 @@ body:
     id: view
     attributes:
       label: Link to a good view
-      description: Optional. A deep link that puts the player where the picture for the website should be. We take the picture.
+      description: Optional. Link to a view in the game. Please leave out screenshots and other artwork.
       placeholder: https://
   - type: checkboxes
     id: rules
@@ -42,4 +42,4 @@ body:
     id: more
     attributes:
       label: Anything else?
-      description: Announcement, public code, map sources, engine, AI tools.
+      description: Use your own words and link to sources such as announcements, public code or map data.

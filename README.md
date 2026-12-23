@@ -22,4 +22,9 @@ Run `python3 tools/build.py` and include the updated `worlds.json` and `WORLDS.m
 
 ## Licence
 
-The directory is [CC0](https://creativecommons.org/publicdomain/zero/1.0/), except for administrative boundaries marked `"basis": "stated"` (© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL). The validation code is [MIT](LICENSE). Games belong to their creators.
+- **Directory data and original descriptions.** Roam Here contributors share their rights in these contributions under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). You can reuse them commercially without attribution, subject to the exceptions below.
+- **OpenStreetMap boundaries.** In [worlds/](worlds/) and [worlds.json](worlds.json), the administrative boundaries marked `"basis": "stated"` are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) and are covered by the [Open Database Licence 1.0 (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Keep the attribution and licence when redistributing these boundaries.
+- **Validation code.** The [MIT licence](LICENSE) applies to the [validation and build tools](tools/). Keep the copyright and permission notices with copies or substantial portions of the code.
+- **Third-party material.** Games, screenshots, trademarks and material from linked sources retain their own terms. These licences grant no rights to that material.
+
+For a pull request, contribute only data and original wording you can share under CC0. Identify any separately licensed material and its source. For news and place suggestions, link to the source and summarise it in your own words.
