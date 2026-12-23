@@ -1,0 +1,45 @@
+{
+  "roamhere": "0.1",
+  "id": "beit-romano-teder",
+  "checked": "2026-12-23",
+  "name": "Beit Romano / Teder",
+  "place": "Tel Aviv",
+  "country": [
+    "IL"
+  ],
+  "summary": "Walk through the courtyard, galleries and passages of Beit Romano, home of the Teder",
+  "center": {
+    "lat": 32.0607,
+    "lon": 34.7693
+  },
+  "play": "https://beit-romano-teder.pages.dev/",
+  "links": [
+    {
+      "title": "Jonathan Roizin on X",
+      "url": "https://x.com/jonathanroizin/status/2135738434744660329"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jonathan Roizin",
+      "url": "https://x.com/jonathanroizin"
+    },
+    {
+      "name": "Rom Ashkenazi",
+      "url": "https://x.com/Rom10"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Fable 5.2",
+  "data": [
+    "Tel Aviv-Yafo Municipality GIS",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ],
+  "source": {
+    "url": "https://github.com/joroizin/beit-romano-teder",
+    "licence": "MIT"
+  }
+}
