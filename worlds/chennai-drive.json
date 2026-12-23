@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "chennai-drive",
+  "checked": "2026-12-23",
+  "name": "Chennai Drive",
+  "place": "Chennai",
+  "country": [
+    "IN"
+  ],
+  "summary": "Drive or cycle through the streets of Chennai, from Marina Beach to Chennai Central",
+  "center": {
+    "lat": 13.05,
+    "lon": 80.282
+  },
+  "play": "https://chennai-drive.vercel.app/",
+  "links": [
+    {
+      "title": "Dinesh H on X",
+      "url": "https://x.com/DineshH_22/status/2135643158532981113"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Dinesh H",
+      "url": "https://x.com/DineshH_22"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Microsoft Building Footprints",
+    "Copernicus Sentinel",
+    "ESA WorldCover"
+  ],
+  "tags": [
+    "drive",
+    "bike"
+  ]
+}
