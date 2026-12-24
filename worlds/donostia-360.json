@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "donostia-360",
+  "checked": "2026-12-24",
+  "name": "Donostia 360",
+  "place": "San Sebastián",
+  "country": [
+    "ES"
+  ],
+  "summary": "Fly over the city as a gull and land where you like",
+  "center": {
+    "lat": 43.3183,
+    "lon": -1.9812
+  },
+  "play": "https://donostia360.com/",
+  "links": [
+    {
+      "title": "Sergio Arregui on X (Spanish)",
+      "url": "https://x.com/arregui_sergio/status/2135835221882724429"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sergio Arregui",
+      "url": "https://x.com/arregui_sergio"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "geoEuskadi LiDAR",
+    "b5m Gipuzkoa",
+    "GeoDonostia"
+  ],
+  "tags": [
+    "fly"
+  ]
+}

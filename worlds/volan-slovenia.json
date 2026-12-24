@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "volan-slovenia",
+  "checked": "2026-12-24",
+  "name": "Volan",
+  "place": "Slovenia (whole country)",
+  "country": [
+    "SI"
+  ],
+  "summary": "Drive the real roads of Slovenia in live weather, with traffic and other drivers",
+  "center": {
+    "lat": 46.1199,
+    "lon": 14.8153
+  },
+  "play": "https://volan.xtrslab.com/",
+  "links": [
+    {
+      "title": "About the game",
+      "url": "https://xtrslab.com/driving-simulator/"
+    },
+    {
+      "title": "Bert Temme on X",
+      "url": "https://x.com/berttemme/status/2136030290053116044"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nik Bogataj",
+      "url": "https://xtrslab.com/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Mapterhorn",
+    "ARSO LiDAR",
+    "Slovenian aerial photos (GURS)",
+    "Copernicus Sentinel-2"
+  ],
+  "tags": [
+    "drive",
+    "multiplayer",
+    "missions"
+  ]
+}

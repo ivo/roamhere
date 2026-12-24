@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "barceloneta-seafront",
+  "checked": "2026-12-24",
+  "name": "Passeig Marítim de la Barceloneta",
+  "place": "Barcelona",
+  "country": [
+    "ES"
+  ],
+  "summary": "Walk the seafront at sunrise, from the Peix to the Hotel W",
+  "center": {
+    "lat": 41.3795,
+    "lon": 2.1925
+  },
+  "play": "https://barceloneta.vercel.app/",
+  "links": [
+    {
+      "title": "taras on X",
+      "url": "https://x.com/voidisomorphism/status/2136018038088753234"
+    }
+  ],
+  "makers": [
+    {
+      "name": "taras",
+      "url": "https://x.com/voidisomorphism"
+    },
+    {
+      "name": "Agent Swarm"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "ICGC LiDAR and aerial photos",
+    "Catastro",
+    "Open Data BCN"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

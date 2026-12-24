@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "tarifas-athens",
+  "checked": "2026-12-24",
+  "name": "TARIFAS.cab",
+  "place": "Athens",
+  "country": [
+    "GR"
+  ],
+  "summary": "Drive a taxi through Athens among other players. In Greek. Talks with passengers cost extra",
+  "center": {
+    "lat": 37.9755,
+    "lon": 23.7348
+  },
+  "play": "https://www.tarifas.cab/",
+  "links": [
+    {
+      "title": "Christos Porios on X (Greek)",
+      "url": "https://x.com/ChristosPorios/status/2135843354692796558"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Christos Porios",
+      "url": "https://x.com/ChristosPorios"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "multiplayer",
+    "missions"
+  ]
+}

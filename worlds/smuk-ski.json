@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "smuk-ski",
+  "checked": "2026-12-24",
+  "name": "Smuk",
+  "place": "Slovenia and Carinthia (37 ski areas)",
+  "country": [
+    "SI",
+    "AT"
+  ],
+  "summary": "Ski real runs in 37 ski areas, in the weather that each one has now",
+  "center": {
+    "lat": 46.2994,
+    "lon": 14.53
+  },
+  "play": "https://smuk.xtrslab.com/",
+  "links": [
+    {
+      "title": "About the game",
+      "url": "https://xtrslab.com/ski-simulator/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nik Bogataj",
+      "url": "https://xtrslab.com/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "ARSO LiDAR",
+    "BEV terrain data"
+  ],
+  "tags": [
+    "multiplayer",
+    "missions"
+  ]
+}
