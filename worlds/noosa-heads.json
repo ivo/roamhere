@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "noosa-heads",
+  "checked": "2026-12-24",
+  "name": "Noosa Heads in 3D",
+  "place": "Noosa Heads",
+  "country": [
+    "AU"
+  ],
+  "summary": "Walk under the trees of Hastings Street to Main Beach, swim in the sea or pick up a longboard",
+  "center": {
+    "lat": -26.3846,
+    "lon": 153.0905
+  },
+  "play": "https://noosa.tongesy.com/",
+  "links": [
+    {
+      "title": "Scott Tonges on X",
+      "url": "https://x.com/Tongesy/status/2135864456773292532"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Scott Tonges",
+      "url": "https://x.com/Tongesy"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Microsoft Building Footprints",
+    "Queensland LiDAR",
+    "Geoscience Australia"
+  ],
+  "tags": [
+    "walk"
+  ]
+}
