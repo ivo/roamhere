@@ -142,6 +142,7 @@
 
 | Place | World | Made by | Engine | AI | Code |
 |---|---|---|---|---|---|
+| Abidjan, CI | **[Babitour](https://babitour.baravtc.ci/)**. Drive a taxi, motorbike or gbaka minibus through all ten communes of Abidjan, then take off and fly over the lagoon. Read more: [Babitour blog (French)](https://babitour.baravtc.ci/blog/abidjan-dans-un-navigateur). | [hadjidoro](https://github.com/hadjidoro) | not stated | Claude | not public |
 | Addis Ababa, ET | **[Bike Addis Ababa](https://bike-addis-ababa.pages.dev/)**. Ride a motorbike or a bicycle along Bole Road, from Meskel Square to the airport. Read more: [Melan Shifa on X](https://x.com/melanshifa/status/2135669070150463803). | [Melan Shifa](https://x.com/melanshifa) | three.js | Claude | not public |
 | Addis Ababa, ET | **[Merkato Minibus](https://merkato-minibus.netlify.app/)**. Drive a share taxi through Merkato. | [nguseyxc92](https://github.com/nguseyxc92) | three.js |  | [MIT](https://github.com/nguseyxc92/merkato_minibus) |
 | Kigali, RW | **[Kigali Drive](https://drive.instant.rw/)**. Drive through the hills of Kigali, starting on KN 5 Road beside the Convention Centre. Read more: [Thierry Iranzi on X](https://x.com/troywrlds/status/2135414379407442252). | [Thierry Iranzi](https://x.com/troywrlds) | three.js |  | not public |

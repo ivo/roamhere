@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "babitour",
+  "checked": "2026-12-24",
+  "name": "Babitour",
+  "place": "Abidjan",
+  "country": [
+    "CI"
+  ],
+  "summary": "Drive a taxi, motorbike or gbaka minibus through all ten communes of Abidjan, then take off and fly over the lagoon",
+  "center": {
+    "lat": 5.324,
+    "lon": -4.02
+  },
+  "play": "https://babitour.baravtc.ci/",
+  "links": [
+    {
+      "title": "Babitour blog (French)",
+      "url": "https://babitour.baravtc.ci/blog/abidjan-dans-un-navigateur"
+    }
+  ],
+  "makers": [
+    {
+      "name": "hadjidoro",
+      "url": "https://github.com/hadjidoro"
+    }
+  ],
+  "ai": "Claude",
+  "data": [
+    "OpenStreetMap",
+    "Copernicus",
+    "Google Open Buildings",
+    "Microsoft Building Footprints",
+    "Overture Maps",
+    "Panoramax"
+  ],
+  "tags": [
+    "drive",
+    "fly"
+  ]
+}
