@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "walk-around-saigon",
+  "checked": "2026-12-24",
+  "name": "Đi bộ Sài Gòn",
+  "place": "Ho Chi Minh City",
+  "country": [
+    "VN"
+  ],
+  "summary": "Walk, ride a scooter or drive through Ho Chi Minh City with its real shops, current time and weather",
+  "center": {
+    "lat": 10.7798,
+    "lon": 106.699
+  },
+  "play": "https://walkaroundhcm.vercel.app/",
+  "links": [
+    {
+      "title": "Tin on X",
+      "url": "https://x.com/chungquantin/status/2135980464217399757"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Tin",
+      "url": "https://x.com/chungquantin"
+    }
+  ],
+  "ai": "Claude",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Microsoft Building Footprints",
+    "Mapillary"
+  ],
+  "tags": [
+    "walk",
+    "drive"
+  ]
+}

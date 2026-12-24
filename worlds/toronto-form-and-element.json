@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "toronto-form-and-element",
+  "checked": "2026-12-24",
+  "name": "Toronto",
+  "place": "Toronto",
+  "country": [
+    "CA"
+  ],
+  "summary": "Pick a corner on the map of Toronto and walk from there, by day or by night",
+  "center": {
+    "lat": 43.6525,
+    "lon": -79.3835
+  },
+  "play": "https://toronto.formandelement.com/",
+  "links": [
+    {
+      "title": "Houssam Haidar on X",
+      "url": "https://x.com/thirdchillest/status/2135951205000188234"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Houssam Haidar",
+      "url": "https://x.com/thirdchillest"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "City of Toronto Open Data",
+    "Ontario open data",
+    "Copernicus Sentinel"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

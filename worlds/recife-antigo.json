@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "recife-antigo",
+  "checked": "2026-12-24",
+  "name": "Recife Antigo",
+  "place": "Recife",
+  "country": [
+    "BR"
+  ],
+  "summary": "Explore the old port quarter of Recife on foot, by car or on a scooter",
+  "center": {
+    "lat": -8.0631,
+    "lon": -34.8711
+  },
+  "play": "https://eduardocruz.com/recife",
+  "links": [
+    {
+      "title": "Eduardo Cruz on X (Portuguese)",
+      "url": "https://x.com/eduardocruz/status/2135859712587632910"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Eduardo Cruz",
+      "url": "https://x.com/eduardocruz"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Recife Open Data"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

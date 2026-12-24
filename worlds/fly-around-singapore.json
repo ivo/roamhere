@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "fly-around-singapore",
+  "checked": "2026-12-24",
+  "name": "Fly Around Singapore",
+  "place": "Singapore",
+  "country": [
+    "SG"
+  ],
+  "summary": "Walk or fly around the whole of Singapore, from Marina Bay to Changi Airport",
+  "center": {
+    "lat": 1.2836,
+    "lon": 103.8565
+  },
+  "play": "https://flyaroundsg.vercel.app/",
+  "links": [
+    {
+      "title": "Agam on X",
+      "url": "https://x.com/garfield_007_/status/2135825422466355670"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Agam",
+      "url": "https://x.com/garfield_007_"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Singapore LTA",
+    "Singapore HDB",
+    "Copernicus Sentinel",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}
