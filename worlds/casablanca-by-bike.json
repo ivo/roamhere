@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "casablanca-by-bike",
+  "checked": "2026-12-24",
+  "name": "Casablanca by bike",
+  "place": "Casablanca",
+  "country": [
+    "MA"
+  ],
+  "summary": "Ride from the Hassan II Mosque to the Art Deco boulevards and find ten places",
+  "center": {
+    "lat": 33.5951,
+    "lon": -7.6187
+  },
+  "play": "https://mastafafoufa.com/ride/casablanca/",
+  "links": [
+    {
+      "title": "Mastafa Foufa on X",
+      "url": "https://x.com/mastafafoufa/status/2135864336061276302"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mastafa Foufa",
+      "url": "https://x.com/mastafafoufa"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

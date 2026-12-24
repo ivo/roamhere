@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "lisboa-walk",
+  "checked": "2026-12-24",
+  "name": "Lisboa",
+  "place": "Lisbon",
+  "country": [
+    "PT"
+  ],
+  "summary": "Walk from Rossio up to Chiado or down to the river. Takes about a minute to load",
+  "center": {
+    "lat": 38.7139,
+    "lon": -9.1394
+  },
+  "play": "https://lisboa-walk-production.up.railway.app/",
+  "links": [
+    {
+      "title": "RICARD0 on X",
+      "url": "https://x.com/R1C4RD098/status/2136041317666808226"
+    }
+  ],
+  "makers": [
+    {
+      "name": "RICARD0",
+      "url": "https://x.com/R1C4RD098"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Opus 5.6, Sonnet 5.6, Fable 5.2",
+  "data": [
+    "OpenStreetMap",
+    "Direção-Geral do Território laser scan",
+    "Câmara Municipal de Lisboa"
+  ],
+  "tags": [
+    "walk"
+  ],
+  "source": {
+    "url": "https://github.com/ricardosilva1998/lisboa-walk",
+    "licence": "Apache-2.0"
+  }
+}

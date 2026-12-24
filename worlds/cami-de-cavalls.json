@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "cami-de-cavalls",
+  "checked": "2026-12-24",
+  "name": "Camí de Cavalls",
+  "place": "Menorca",
+  "country": [
+    "ES"
+  ],
+  "summary": "Cycle around the whole island on its old coast path, or leave the path. In Spanish",
+  "center": {
+    "lat": 39.9496,
+    "lon": 4.1104
+  },
+  "play": "https://menorca-3d.pages.dev/",
+  "links": [
+    {
+      "title": "David Garcia on X (Spanish)",
+      "url": "https://x.com/DavidGarciaOP/status/2136047978511053250"
+    }
+  ],
+  "makers": [
+    {
+      "name": "David Garcia",
+      "url": "https://x.com/DavidGarciaOP"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Instituto Geográfico Nacional",
+    "Catastro",
+    "IDE Menorca",
+    "Editorial Alpina GR 223 track"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

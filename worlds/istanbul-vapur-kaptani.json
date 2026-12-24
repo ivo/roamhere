@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "istanbul-vapur-kaptani",
+  "checked": "2026-12-24",
+  "name": "İstanbul Vapur Kaptanı",
+  "place": "Istanbul",
+  "country": [
+    "TR"
+  ],
+  "summary": "Steer a ferry on the Bosphorus, on real routes or freely. In Turkish",
+  "center": {
+    "lat": 41.0335,
+    "lon": 29.0095
+  },
+  "play": "https://kaptan.im/",
+  "links": [
+    {
+      "title": "Oğuzhan Koçaklı on X (Turkish)",
+      "url": "https://x.com/oguzhankocakli/status/2135735543317381296"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Oğuzhan Koçaklı",
+      "url": "https://x.com/oguzhankocakli"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "AWS Terrain Tiles"
+  ],
+  "tags": [
+    "boat",
+    "missions"
+  ]
+}

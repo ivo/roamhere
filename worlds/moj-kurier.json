@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "moj-kurier",
+  "checked": "2026-12-24",
+  "name": "Mój kurier",
+  "place": "Warsaw",
+  "country": [
+    "PL"
+  ],
+  "summary": "Deliver food by bike in Warsaw and open new districts as you work. Kraków and Lublin are in the game too",
+  "center": {
+    "lat": 52.2319,
+    "lon": 21.0067
+  },
+  "play": "https://games.kakaki.pl/kurier/",
+  "links": [
+    {
+      "title": "Krzysztof Pliszka on X",
+      "url": "https://x.com/kakaki26/status/2136026551338905768"
+    },
+    {
+      "title": "About the game",
+      "url": "https://games.kakaki.pl/o-grze/kurier/en/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "KakakiSoft",
+      "url": "https://games.kakaki.pl/"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "GUGiK"
+  ],
+  "tags": [
+    "bike",
+    "drive",
+    "missions"
+  ]
+}
