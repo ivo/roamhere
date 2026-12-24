@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "cordoba-jugable",
+  "checked": "2026-12-24",
+  "name": "Córdoba jugable",
+  "place": "Córdoba",
+  "country": [
+    "AR"
+  ],
+  "summary": "Walk the centre from Plaza San Martín and the cathedral, take a car or fly over the roofs",
+  "center": {
+    "lat": -31.4167,
+    "lon": -64.1838
+  },
+  "play": "https://cordoba.maxijabase.dev/",
+  "links": [
+    {
+      "title": "Maxi on X",
+      "url": "https://x.com/maxijabase/status/2136202038652604573"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Maxi",
+      "url": "https://x.com/maxijabase"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

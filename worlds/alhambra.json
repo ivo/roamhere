@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "alhambra",
+  "checked": "2026-12-25",
+  "name": "Alhambra",
+  "place": "Granada",
+  "country": [
+    "ES"
+  ],
+  "summary": "Fly over the hill as an eagle, or walk through the palaces as a cat",
+  "center": {
+    "lat": 37.1761,
+    "lon": -3.5881
+  },
+  "play": "https://alhambra.lazaroes.com/en/",
+  "links": [
+    {
+      "title": "David Lázaro on X",
+      "url": "https://x.com/_dlazaro/status/2136116146621362510"
+    }
+  ],
+  "makers": [
+    {
+      "name": "David Lázaro Esparcia",
+      "url": "https://x.com/_dlazaro"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "IGN PNOA",
+    "REDIAM LiDAR",
+    "Catastro",
+    "OpenStreetMap",
+    "Copernicus Sentinel"
+  ],
+  "tags": [
+    "fly",
+    "walk"
+  ]
+}

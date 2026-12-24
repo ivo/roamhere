@@ -1,0 +1,46 @@
+{
+  "roamhere": "0.1",
+  "id": "true-scale-earth",
+  "checked": "2026-12-25",
+  "name": "True Scale Earth",
+  "place": "Vancouver",
+  "country": [
+    "CA"
+  ],
+  "summary": "Ride an e-bike or walk along the seawall, take a boat out or fly a seaplane from Coal Harbour",
+  "center": {
+    "lat": 49.289,
+    "lon": -123.117
+  },
+  "play": "https://truescale.earth/",
+  "links": [
+    {
+      "title": "Isaiah Macadam on X",
+      "url": "https://x.com/casualisaiah/status/2136221071506575641"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Isaiah Macadam",
+      "url": "https://x.com/casualisaiah"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/isaiahmacadam/true-scale-earth",
+    "licence": "AGPL-3.0",
+    "contributing": true
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "City of Vancouver",
+    "Natural Resources Canada LiDAR"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "boat",
+    "fly"
+  ]
+}

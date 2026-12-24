@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "amsterdam-schaatsen",
+  "checked": "2026-12-24",
+  "name": "Amsterdam Schaatsen",
+  "place": "Amsterdam",
+  "country": [
+    "NL"
+  ],
+  "summary": "Skate the frozen canals past the Damrak houses, the Westertoren and the Magere Brug, or try for a fast lap",
+  "center": {
+    "lat": 52.3752,
+    "lon": 4.896
+  },
+  "play": "https://amsterdamschaatsen.com/",
+  "links": [
+    {
+      "title": "Gijs on X",
+      "url": "https://x.com/GijsCO_/status/2136127197064921222"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Gijs",
+      "url": "https://x.com/GijsCO_"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "3DBAG",
+    "Kadaster / PDOK",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "missions"
+  ]
+}

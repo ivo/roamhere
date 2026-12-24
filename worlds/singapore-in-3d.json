@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "singapore-in-3d",
+  "checked": "2026-12-25",
+  "name": "Singapore in 3D",
+  "place": "Singapore",
+  "country": [
+    "SG"
+  ],
+  "summary": "Cycle through Chinatown, sit on the top deck of a bus or fly over Marina Bay, by day and night",
+  "center": {
+    "lat": 1.2809,
+    "lon": 103.8473
+  },
+  "play": "https://sg3d.chazrt.com/",
+  "links": [
+    {
+      "title": "Roy Tan on X",
+      "url": "https://x.com/chazrt/status/2136128702014709837"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Roy Tan",
+      "url": "https://x.com/chazrt"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike",
+    "fly",
+    "boat",
+    "transit"
+  ]
+}

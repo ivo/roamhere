@@ -1,0 +1,49 @@
+{
+  "roamhere": "0.1",
+  "id": "bogotown",
+  "checked": "2026-12-24",
+  "name": "Bogotown",
+  "place": "Bogotá",
+  "country": [
+    "CO"
+  ],
+  "summary": "Walk, drive, ride TransMilenio or fly a small plane across the whole city, alone or with friends",
+  "center": {
+    "lat": 4.5981,
+    "lon": -74.076
+  },
+  "play": "https://bogo.town/",
+  "links": [
+    {
+      "title": "Julián Núñez on X",
+      "url": "https://x.com/JulianNunezB/status/2136161482333175950"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Julián Núñez",
+      "url": "https://x.com/JulianNunezB"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/juliannunezbarrero/bogotown",
+    "licence": "MIT",
+    "contributing": true
+  },
+  "data": [
+    "OpenStreetMap",
+    "Catastro Bogotá",
+    "IDECA",
+    "SRTM"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "transit",
+    "multiplayer",
+    "missions"
+  ]
+}
