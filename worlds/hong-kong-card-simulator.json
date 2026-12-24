@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "hong-kong-card-simulator",
+  "checked": "2026-12-24",
+  "name": "Hong Kong Card Simulator (港卡模拟器)",
+  "place": "Hong Kong",
+  "country": [
+    "HK"
+  ],
+  "summary": "Walk or drive through Mong Kok, Sheung Shui and West Kowloon and practise opening a bank account",
+  "center": {
+    "lat": 22.32,
+    "lon": 114.169
+  },
+  "play": "https://game.xbuding.com/",
+  "links": [
+    {
+      "title": "布丁 on X",
+      "url": "https://x.com/lengs4189/status/2135743531885211712"
+    }
+  ],
+  "makers": [
+    {
+      "name": "布丁",
+      "url": "https://x.com/lengs4189"
+    }
+  ],
+  "ads": "Real banks appear with their branches",
+  "data": [
+    "Hong Kong Lands Department"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "multiplayer",
+    "missions"
+  ]
+}

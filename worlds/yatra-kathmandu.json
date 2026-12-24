@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "yatra-kathmandu",
+  "checked": "2026-12-24",
+  "name": "Yatra",
+  "place": "Kathmandu",
+  "country": [
+    "NP"
+  ],
+  "summary": "Ride a motorcycle through Kathmandu and Patan, and get off to walk among temples and markets",
+  "center": {
+    "lat": 27.7042,
+    "lon": 85.3067
+  },
+  "play": "https://yatra.teachroster.com/",
+  "links": [
+    {
+      "title": "Laxman on X",
+      "url": "https://x.com/laxmanshah45/status/2135907983121149968"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Laxman",
+      "url": "https://x.com/laxmanshah45"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike",
+    "walk"
+  ]
+}

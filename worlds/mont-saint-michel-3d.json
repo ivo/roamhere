@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "mont-saint-michel-3d",
+  "checked": "2026-12-24",
+  "name": "Mont-Saint-Michel",
+  "place": "Mont-Saint-Michel, Normandy",
+  "country": [
+    "FR"
+  ],
+  "summary": "Fly a drone around the abbey, ride a mountain bike down the rock or walk the lanes and halls",
+  "center": {
+    "lat": 48.636,
+    "lon": -1.5115
+  },
+  "play": "https://mont-saint-michel-ar.baba025.workers.dev/drone/",
+  "links": [
+    {
+      "title": "Baptiste Dubois on X",
+      "url": "https://x.com/duboisbaptiste_/status/2136046808870621365"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Baptiste Dubois",
+      "url": "https://x.com/duboisbaptiste_"
+    }
+  ],
+  "ai": "Claude Opus 5.6, GPT-6.3 Astra",
+  "data": [
+    "IGN LiDAR HD, RGE ALTI, BD TOPO and BD ORTHO",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "fly",
+    "bike",
+    "walk",
+    "missions"
+  ]
+}

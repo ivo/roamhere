@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "lost-elves-of-porvoo",
+  "checked": "2026-12-24",
+  "name": "The Lost Elves of Porvoo",
+  "place": "Porvoo",
+  "country": [
+    "FI"
+  ],
+  "summary": "Walk through snowy Old Porvoo on Christmas Eve and find 24 lost elves by following riddles",
+  "center": {
+    "lat": 60.3957,
+    "lon": 25.658
+  },
+  "play": "https://porvoo.app/",
+  "links": [
+    {
+      "title": "Niklas Wahrman on X",
+      "url": "https://x.com/nixarn/status/2136060176700485694"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Niklas Wahrman",
+      "url": "https://x.com/nixarn"
+    }
+  ],
+  "data": [
+    "National Land Survey of Finland",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}
