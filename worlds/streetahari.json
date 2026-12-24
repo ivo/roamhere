@@ -1,0 +1,45 @@
+{
+  "roamhere": "0.1",
+  "id": "streetahari",
+  "checked": "2026-12-24",
+  "name": "Streetahari",
+  "place": "Itahari",
+  "country": [
+    "NP"
+  ],
+  "summary": "Walk from Itahari Chowk, ride a motorcycle or a tempo, or fly over the city",
+  "center": {
+    "lat": 26.6636,
+    "lon": 87.274
+  },
+  "play": "https://streetahari.lowkeybuilds.dev/",
+  "links": [
+    {
+      "title": "Aayush Budhathoki on X",
+      "url": "https://x.com/aayush098763/status/2136141701148516378"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Aayush Budhathoki",
+      "url": "https://x.com/aayush098763"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/Aayush0966/Streetahari",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Copernicus Sentinel",
+    "SRTM"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly"
+  ]
+}
