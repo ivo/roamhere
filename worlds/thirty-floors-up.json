@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "thirty-floors-up",
+  "checked": "2026-12-24",
+  "name": "Thirty Floors Up",
+  "place": "Manhattan, New York",
+  "country": [
+    "US"
+  ],
+  "summary": "Throw a paper plane from a window on Washington Square and let rising air carry it over Manhattan",
+  "center": {
+    "lat": 40.7308,
+    "lon": -73.9973
+  },
+  "play": "https://claude.ai/artifact/7oqt7kpFXbzUNrziLSJQ9C",
+  "links": [
+    {
+      "title": "Daniel on X",
+      "url": "https://x.com/danielmagill_/status/2135930038226669589"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Daniel",
+      "url": "https://x.com/danielmagill_"
+    }
+  ],
+  "ai": "Opus 5.6",
+  "data": [
+    "NYC Open Data",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "fly"
+  ]
+}

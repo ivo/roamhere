@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "sent-to-coventry",
+  "checked": "2026-12-24",
+  "name": "Sent to Coventry",
+  "place": "Coventry",
+  "country": [
+    "GB"
+  ],
+  "summary": "Walk the city centre and find 62 places, or play the comic shooter against a street gang",
+  "center": {
+    "lat": 52.4081,
+    "lon": -1.5106
+  },
+  "play": "https://claude.ai/artifact/4WbBqh5cY4drnr5BALjG63",
+  "links": [
+    {
+      "title": "Alp on X",
+      "url": "https://x.com/AlpTheMountain/status/2136017083804656059"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Alp",
+      "url": "https://x.com/AlpTheMountain"
+    }
+  ],
+  "ai": "Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "Environment Agency LiDAR"
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}
