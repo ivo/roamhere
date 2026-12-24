@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "next-stop-lah",
+  "checked": "2026-12-24",
+  "name": "Next Stop, Lah!",
+  "place": "Singapore",
+  "country": [
+    "SG"
+  ],
+  "summary": "Drive a city bus on eight real routes, or roam the centre freely by bus and on foot",
+  "center": {
+    "lat": 1.3031,
+    "lon": 103.834
+  },
+  "play": "https://busdriver.sg/",
+  "makers": [
+    {
+      "name": "Zayne Zhang",
+      "url": "https://github.com/zeyu2001"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/zeyu2001/busdriver.sg",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "transit",
+    "missions"
+  ]
+}

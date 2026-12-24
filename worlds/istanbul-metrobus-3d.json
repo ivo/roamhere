@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "istanbul-metrobus-3d",
+  "checked": "2026-12-24",
+  "name": "İstanbul Metrobüs 3D",
+  "place": "Istanbul",
+  "country": [
+    "TR"
+  ],
+  "summary": "Drive the Metrobüs across the Bosphorus Bridge, or walk through the stations and ride along",
+  "center": {
+    "lat": 41.0455,
+    "lon": 29.0341
+  },
+  "play": "https://istanbulmetrobus3d.com/",
+  "links": [
+    {
+      "title": "Adem Furkan Özcan on X (Turkish)",
+      "url": "https://x.com/AdemOzcanTR/status/2136037919840420194"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Adem Furkan Özcan",
+      "url": "https://x.com/AdemOzcanTR"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Microsoft building footprints",
+    "Copernicus WorldDEM-30",
+    "İETT GTFS"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "transit",
+    "multiplayer"
+  ]
+}

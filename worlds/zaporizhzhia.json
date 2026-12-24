@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "zaporizhzhia",
+  "checked": "2026-12-24",
+  "name": "Запоріжжя",
+  "place": "Zaporizhzhia",
+  "country": [
+    "UA"
+  ],
+  "summary": "Drive a Tavria along Sobornyi Avenue, take a bus or walk through the courtyards",
+  "center": {
+    "lat": 47.8615,
+    "lon": 35.0976
+  },
+  "play": "https://www.vltansky.com/zp",
+  "links": [
+    {
+      "title": "Vlad Tansky on X",
+      "url": "https://x.com/vltansky/status/2136085891516952758"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Vlad Tansky",
+      "url": "https://x.com/vltansky"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/vltansky/zp",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Copernicus GLO-30",
+    "Copernicus Sentinel"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "multiplayer"
+  ]
+}

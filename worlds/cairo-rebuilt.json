@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "cairo-rebuilt",
+  "checked": "2026-12-24",
+  "name": "Cairo, rebuilt",
+  "place": "Cairo",
+  "country": [
+    "EG"
+  ],
+  "summary": "Ride a motorcycle through the streets or fly over the city, from Khan el-Khalili to the pyramids",
+  "center": {
+    "lat": 30.0478,
+    "lon": 31.239
+  },
+  "play": "https://cairo-rebuilt.pages.dev/",
+  "links": [
+    {
+      "title": "Hamza Shoukry on X",
+      "url": "https://x.com/hamza_shoukry/status/2136159102112055586"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Hamza Shoukry",
+      "url": "https://x.com/hamza_shoukry"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "Microsoft building footprints",
+    "Google Open Buildings",
+    "SRTM"
+  ],
+  "tags": [
+    "bike",
+    "fly"
+  ]
+}

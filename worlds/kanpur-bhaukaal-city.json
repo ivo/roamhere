@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "kanpur-bhaukaal-city",
+  "checked": "2026-12-24",
+  "name": "Kanpur: Bhaukaal City",
+  "place": "Kanpur",
+  "country": [
+    "IN"
+  ],
+  "summary": "Ride a motorcycle through the traffic, walk around JK Temple or take a job from a tea seller",
+  "center": {
+    "lat": 26.4499,
+    "lon": 80.3319
+  },
+  "play": "https://siddhanthkapoor.github.io/kanpur-game/",
+  "links": [
+    {
+      "title": "Siddhanth on X",
+      "url": "https://x.com/heySiddhanth/status/2136113091360571779"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Siddhanth",
+      "url": "https://x.com/heySiddhanth"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "missions"
+  ]
+}

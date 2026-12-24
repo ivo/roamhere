@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "takasaki-station-walk",
+  "checked": "2026-12-24",
+  "name": "Takasaki Station East Exit Walk (高崎駅東口さんぽ)",
+  "place": "Takasaki, Gunma",
+  "country": [
+    "JP"
+  ],
+  "summary": "Walk the station deck and the bus terminal as yourself or as a cat-shaped daruma",
+  "center": {
+    "lat": 36.3224,
+    "lon": 139.0135
+  },
+  "play": "https://digital-gunma.com/takasaki-east/",
+  "links": [
+    {
+      "title": "GEN on X",
+      "url": "https://x.com/Gen_x111x/status/2136071698852302941"
+    }
+  ],
+  "makers": [
+    {
+      "name": "GEN",
+      "url": "https://x.com/Gen_x111x"
+    }
+  ],
+  "data": [
+    "Geospatial Information Authority of Japan"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-ahmedabad",
+  "checked": "2026-12-24",
+  "name": "GTA Ahmedabad",
+  "place": "Ahmedabad",
+  "country": [
+    "IN"
+  ],
+  "summary": "Explore the city on foot, by bicycle, scooter or rickshaw, or take the Metro and the BRTS",
+  "center": {
+    "lat": 23.0225,
+    "lon": 72.573
+  },
+  "play": "https://gta-ahmedabad.thehardik.in/",
+  "links": [
+    {
+      "title": "GTA Amdavad on Instagram",
+      "url": "https://www.instagram.com/gta.ahmedabad/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Hardik",
+      "url": "https://thehardik.in"
+    },
+    {
+      "name": "Nisarg",
+      "url": "https://nisargkavi.in"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "VEDAS / ISRO-SAC",
+    "Google Open Buildings",
+    "India-WRIS",
+    "Janmarg GTFS"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "transit",
+    "missions"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "sda-world",
+  "checked": "2026-12-24",
+  "name": "SDA World",
+  "place": "Delhi",
+  "country": [
+    "IN"
+  ],
+  "summary": "Walk from the gate of IIT Delhi through the underpass to SDA Market",
+  "center": {
+    "lat": 28.5463,
+    "lon": 77.1968
+  },
+  "play": "https://vedant-sdaworld.pages.dev/",
+  "links": [
+    {
+      "title": "Vedant Somwanshi on X",
+      "url": "https://x.com/vedantsomw4nshi/status/2136095789600702825"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Vedant Somwanshi",
+      "url": "https://x.com/vedantsomw4nshi"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}
