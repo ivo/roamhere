@@ -338,6 +338,7 @@
 | Manly Vale, Sydney, AU | **[Grand Tourer: Insular Peninsula](https://peterkneale.github.io/insular-peninsula/)**. Split-screen driving for up to four players on the streets of the suburb. | [Peter Kneale](https://github.com/PeterKneale) | three.js | Claude | [no licence](https://github.com/PeterKneale/insular-peninsula) |
 | Melbourne, AU | **[Second Melbourne](https://second.melbourne/)**. Walk, drive, take the tram or fly over the city. Read more: [The maker on X](https://x.com/bryceadams/status/2134554577047618034), [Press Start](https://press-start.com.au/news/2026/12/21/someone-created-a-totally-free-playable-melbourne-city-browser-game-that-gives-serious-gta-vibes/), [Codrops](https://tympanus.net/codrops/discover/second-melbourne/). | not stated | three.js |  | not public |
 | Noosa Heads, AU | **[Noosa Heads in 3D](https://noosa.tongesy.com/)**. Walk under the trees of Hastings Street to Main Beach, swim in the sea or pick up a longboard. Read more: [Scott Tonges on X](https://x.com/Tongesy/status/2135864456773292532). | [Scott Tonges](https://x.com/Tongesy) | not stated | Claude Opus 5.6 | not public |
+| Sydney, AU | **[pov.sydney](https://pov.sydney/)**. Walk along Bondi Beach at any time of day, surf or fly over it. More places in Sydney are planned. Read more: [Ruban Bhatia on X](https://x.com/RubanBhatia/status/2136464664355836027). | [Ruban Bhatia](https://x.com/RubanBhatia) | three.js |  | not public |
 
 <!-- worlds:end -->
 

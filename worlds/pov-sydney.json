@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "pov-sydney",
+  "checked": "2026-12-25",
+  "name": "pov.sydney",
+  "place": "Sydney",
+  "country": [
+    "AU"
+  ],
+  "summary": "Walk along Bondi Beach at any time of day, surf or fly over it. More places in Sydney are planned",
+  "center": {
+    "lat": -33.891,
+    "lon": 151.277
+  },
+  "play": "https://pov.sydney/",
+  "links": [
+    {
+      "title": "Ruban Bhatia on X",
+      "url": "https://x.com/RubanBhatia/status/2136464664355836027"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ruban Bhatia",
+      "url": "https://x.com/RubanBhatia"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "NSW Spatial Services",
+    "Mapillary"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}
