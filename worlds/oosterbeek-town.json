@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "oosterbeek-town",
+  "checked": "2026-12-25",
+  "name": "Oosterbeek.town",
+  "place": "Oosterbeek",
+  "country": [
+    "NL"
+  ],
+  "summary": "Race a rally car through the village with whoever is online, set a time or play tag. A drone and a trolleybus are there too",
+  "center": {
+    "lat": 51.9862,
+    "lon": 5.842
+  },
+  "play": "https://oosterbeek.town/",
+  "links": [
+    {
+      "title": "Lucas Huizinga on X",
+      "url": "https://x.com/lucashuizinga/status/2136408657432621524"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Lucas Huizinga",
+      "url": "https://x.com/lucashuizinga"
+    }
+  ],
+  "ai": "Claude Opus",
+  "data": [
+    "3DBAG",
+    "Kadaster",
+    "AHN",
+    "Beeldmateriaal Nederland",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "fly",
+    "transit",
+    "multiplayer"
+  ]
+}

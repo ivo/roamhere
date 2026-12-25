@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "experience-amaravati",
+  "checked": "2026-12-25",
+  "name": "Experience Amaravati",
+  "place": "Amaravati",
+  "country": [
+    "IN"
+  ],
+  "summary": "Cycle and walk through the planned capital of Andhra Pradesh, take the metro or cross the Krishna by water taxi",
+  "center": {
+    "lat": 16.52,
+    "lon": 80.514
+  },
+  "play": "https://experienceamaravati.app/",
+  "links": [
+    {
+      "title": "Vinay Pinnaka on X",
+      "url": "https://x.com/vinay4B7/status/2136376561406484677"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Vinay Pinnaka",
+      "url": "https://x.com/vinay4B7"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "APCRDA"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "transit",
+    "boat"
+  ]
+}

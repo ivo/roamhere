@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "absheron-baku",
+  "checked": "2026-12-25",
+  "name": "Absheron 1:1",
+  "place": "Baku",
+  "country": [
+    "AZ"
+  ],
+  "summary": "Fly over the whole Absheron peninsula in a small plane, land and drive through the streets of Baku",
+  "center": {
+    "lat": 40.36,
+    "lon": 49.85
+  },
+  "play": "https://absheron.pages.dev/",
+  "links": [
+    {
+      "title": "Bakhtiyar Hasanov on X",
+      "url": "https://x.com/baktiyargasanov/status/2136441570278920395"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Bakhtiyar Hasanov",
+      "url": "https://x.com/baktiyargasanov"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "fly",
+    "drive"
+  ]
+}

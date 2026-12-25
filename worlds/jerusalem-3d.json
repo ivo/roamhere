@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "jerusalem-3d",
+  "checked": "2026-12-25",
+  "name": "Jerusalem 3D",
+  "place": "Jerusalem",
+  "country": [
+    "IL",
+    "PS"
+  ],
+  "summary": "Cycle through the lanes of the Old City and out to Mahane Yehuda, or cross the city as an eagle",
+  "center": {
+    "lat": 31.7767,
+    "lon": 35.2276
+  },
+  "play": "https://jerusalem3d.com/",
+  "links": [
+    {
+      "title": "Hod on X",
+      "url": "https://x.com/HodTzdaka/status/2136441059643146269"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Hod",
+      "url": "https://x.com/HodTzdaka"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike",
+    "fly"
+  ]
+}

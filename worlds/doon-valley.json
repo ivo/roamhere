@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "doon-valley",
+  "checked": "2026-12-25",
+  "name": "Doon Valley",
+  "place": "Dehradun",
+  "country": [
+    "IN"
+  ],
+  "summary": "Walk, ride, drive or fly from the Ghanta Ghar in Dehradun up to Mussoorie and Landour, or work a shift with a Vikram",
+  "center": {
+    "lat": 30.3244,
+    "lon": 78.0418
+  },
+  "play": "https://dehradun.pages.dev/",
+  "links": [
+    {
+      "title": "Mehul Agrawal on X",
+      "url": "https://x.com/agrawal_mehul/status/2136445114117750865"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mehul Agrawal",
+      "url": "https://x.com/agrawal_mehul"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Microsoft Building Footprints",
+    "Google Open Buildings",
+    "Mapzen Terrain Tiles"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "missions"
+  ]
+}
