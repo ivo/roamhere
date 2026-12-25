@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "drive-five-towns",
+  "checked": "2026-12-26",
+  "name": "Drive the Five Towns",
+  "place": "Five Towns, Long Island",
+  "country": [
+    "US"
+  ],
+  "summary": "Drive the minivan through Lawrence, Cedarhurst, Woodmere, Hewlett and Inwood on a Friday, with or without the list of errands",
+  "center": {
+    "lat": 40.6229,
+    "lon": -73.7246
+  },
+  "play": "https://drive5towns.vercel.app/",
+  "links": [
+    {
+      "title": "Ploni Builds on X",
+      "url": "https://x.com/PloniBuilds/status/2136542434821894158"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ploni Builds",
+      "url": "https://x.com/PloniBuilds"
+    }
+  ],
+  "ads": "Signs in the game can be sponsored, and the maker offers games for businesses",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}
