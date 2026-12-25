@@ -16,8 +16,5 @@
   ],
   "engine": "three.js",
   "data": ["OpenStreetMap", "National Land Survey of Finland"],
-  "tags": ["walk", "drive"],
-  "source": {
-    "url": "https://github.com/robiot/aland-simulator"
-  }
+  "tags": ["walk", "drive"]
 }

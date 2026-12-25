@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "bhaukal",
+  "checked": "2026-12-25",
+  "name": "Bhaukal",
+  "place": "Kanpur",
+  "country": [
+    "IN"
+  ],
+  "summary": "Walk through Govind Nagar, borrow an auto, play the story or just roam as far as the Ganga Barrage",
+  "center": {
+    "lat": 26.447,
+    "lon": 80.308
+  },
+  "play": "https://bhaukal.vercel.app/",
+  "links": [
+    {
+      "title": "Lakshya Tiwari on X",
+      "url": "https://x.com/Lakshya_tiwari_/status/2136342309457608964"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Lakshya Tiwari",
+      "url": "https://x.com/Lakshya_tiwari_"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}
