@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-river",
+  "checked": "2026-12-25",
+  "name": "Grand River",
+  "place": "Kitchener-Waterloo",
+  "country": [
+    "CA"
+  ],
+  "summary": "Walk through Kitchener and Waterloo, skate on the public square, ride the ION and help your neighbours in a story of more than 40 missions",
+  "center": {
+    "lat": 43.4643,
+    "lon": -80.5227
+  },
+  "play": "https://grandriver.dineshkv.com/",
+  "links": [
+    {
+      "title": "Dinesh K Visvanathan on X",
+      "url": "https://x.com/dini_kv/status/2136170208654143504"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Dinesh K Visvanathan",
+      "url": "https://x.com/dini_kv"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "City of Kitchener",
+    "Natural Resources Canada",
+    "Region of Waterloo"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "missions"
+  ]
+}
