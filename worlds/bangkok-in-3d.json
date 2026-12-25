@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "bangkok-in-3d",
+  "checked": "2026-12-25",
+  "name": "Bangkok in 3D",
+  "place": "Bangkok",
+  "country": [
+    "TH"
+  ],
+  "summary": "Fly a jet-powered tuk-tuk over the whole city, from Wat Arun to the Skytrain at Siam, in sun, rain or storm",
+  "center": {
+    "lat": 13.7457,
+    "lon": 100.5341
+  },
+  "play": "https://flyaroundbkk.vercel.app/",
+  "links": [
+    {
+      "title": "praneel on X",
+      "url": "https://x.com/praneelmkdir/status/2136225666412499097"
+    }
+  ],
+  "makers": [
+    {
+      "name": "praneel",
+      "url": "https://x.com/praneelmkdir"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Maxar Open Data",
+    "Copernicus Sentinel-2"
+  ],
+  "tags": [
+    "fly"
+  ]
+}
