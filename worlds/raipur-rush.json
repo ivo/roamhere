@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "raipur-rush",
+  "checked": "2026-12-25",
+  "name": "Raipur Rush",
+  "place": "Raipur",
+  "country": [
+    "IN"
+  ],
+  "summary": "Cycle past the stalls at Telibandha Talab, deliver tiffins, race, catch kites and look for ten landmarks across the city",
+  "center": {
+    "lat": 21.2395,
+    "lon": 81.661
+  },
+  "play": "https://raipur-bike-3d.vercel.app/",
+  "links": [
+    {
+      "title": "Ayush on X",
+      "url": "https://x.com/ayushualthinker/status/2136362996515721282"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ayush",
+      "url": "https://x.com/ayushualthinker"
+    },
+    {
+      "name": "Aditya Vishwakarma",
+      "url": "https://x.com/adisvish"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Microsoft Building Footprints",
+    "Copernicus Sentinel"
+  ],
+  "tags": [
+    "bike",
+    "drive",
+    "missions"
+  ]
+}
