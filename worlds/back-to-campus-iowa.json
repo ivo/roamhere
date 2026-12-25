@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "back-to-campus-iowa",
+  "checked": "2026-12-25",
+  "name": "Back to Campus",
+  "place": "Iowa City",
+  "country": [
+    "US"
+  ],
+  "summary": "Walk or fly over the University of Iowa campus by day or at sunset, from Kinnick Stadium to the Old Capitol",
+  "center": {
+    "lat": 41.6612,
+    "lon": -91.5361
+  },
+  "play": "https://ui.back-to-campus.workers.dev/",
+  "links": [
+    {
+      "title": "Ziqing Cheng on X",
+      "url": "https://x.com/Zqing_Cheng/status/2136492337358606521"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ziqing Cheng",
+      "url": "https://x.com/Zqing_Cheng"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "USGS 3DEP",
+    "USDA NAIP"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}
