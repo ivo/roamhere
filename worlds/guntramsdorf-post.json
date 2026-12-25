@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "guntramsdorf-post",
+  "checked": "2026-12-25",
+  "name": "Die Post ist da",
+  "place": "Guntramsdorf",
+  "country": [
+    "AT"
+  ],
+  "summary": "Deliver the mail in a small electric van, follow the story or drive on to Vienna. The game is in German",
+  "center": {
+    "lat": 48.048,
+    "lon": 16.315
+  },
+  "play": "https://apptor.at/guntramsdorf/",
+  "links": [
+    {
+      "title": "Apptor on X",
+      "url": "https://x.com/apptor_at/status/2136447138049491305"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Apptor",
+      "url": "https://x.com/apptor_at"
+    }
+  ],
+  "ai": "Claude",
+  "ads": "Posters in the village show real ads from fixfind.at",
+  "data": [
+    "City of Vienna",
+    "BEV",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "missions"
+  ]
+}
