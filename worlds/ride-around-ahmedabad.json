@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-around-ahmedabad",
+  "checked": "2026-12-25",
+  "name": "Ride Around Ahmedabad",
+  "place": "Ahmedabad",
+  "country": [
+    "IN"
+  ],
+  "summary": "Walk the old city, drive a rickshaw, take a boat on the Sabarmati or ride the metro, at any time of day",
+  "center": {
+    "lat": 23.0245,
+    "lon": 72.585
+  },
+  "play": "https://ridearoundahmedabad.vercel.app/",
+  "links": [
+    {
+      "title": "Gaurav Makwana on X",
+      "url": "https://x.com/CAG_aurav/status/2136524797706469476"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Gaurav Makwana",
+      "url": "https://x.com/CAG_aurav"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Microsoft ML Buildings"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "boat",
+    "transit"
+  ]
+}
