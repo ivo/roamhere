@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-manchester",
+  "checked": "2026-12-25",
+  "name": "Ride Manchester",
+  "place": "Manchester",
+  "country": [
+    "GB"
+  ],
+  "summary": "Ride a hire bike through the city centre past trams and red-brick buildings, by day or night. Find eight stops or just cruise",
+  "center": {
+    "lat": 53.478,
+    "lon": -2.243
+  },
+  "play": "https://ride-manchester.vercel.app/",
+  "links": [
+    {
+      "title": "Sensei Kun Aguero on X",
+      "url": "https://x.com/defisensei7/status/2136533892211294650"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sensei Kun Aguero",
+      "url": "https://x.com/defisensei7"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "bike",
+    "missions"
+  ]
+}

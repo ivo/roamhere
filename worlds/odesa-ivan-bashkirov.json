@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "odesa-ivan-bashkirov",
+  "checked": "2026-12-25",
+  "name": "Odesa",
+  "place": "Odesa",
+  "country": [
+    "UA"
+  ],
+  "summary": "Arrive at the station in late August and walk anywhere in the city, or look up an address and start there",
+  "center": {
+    "lat": 46.484,
+    "lon": 30.736
+  },
+  "play": "https://ivanbashkirov.com/odessa/",
+  "links": [
+    {
+      "title": "Ivan Bashkirov on X",
+      "url": "https://x.com/ivanibash/status/2136554372536672450"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ivan Bashkirov",
+      "url": "https://x.com/ivanibash"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Mapzen Terrain Tiles"
+  ],
+  "tags": [
+    "walk"
+  ]
+}
