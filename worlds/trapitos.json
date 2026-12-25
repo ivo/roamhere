@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "trapitos",
+  "checked": "2026-12-25",
+  "name": "Trapitos",
+  "place": "Buenos Aires",
+  "country": [
+    "AR"
+  ],
+  "summary": "Wave a rag, guide drivers into parking spots and ask for a tip, from La Boca to the Obelisco",
+  "center": {
+    "lat": -34.6385,
+    "lon": -58.3625
+  },
+  "play": "https://www.trapitos.xyz/",
+  "links": [
+    {
+      "title": "Tomás Cerdeira on X",
+      "url": "https://x.com/t0m_c/status/2136119201555259649"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Tomás Cerdeira",
+      "url": "https://x.com/t0m_c"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/tomcerdeira/trapitos",
+    "licence": "MIT"
+  },
+  "data": [
+    "Buenos Aires Data"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}
