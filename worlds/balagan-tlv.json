@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "balagan-tlv",
+  "checked": "2026-12-25",
+  "name": "Balagan TLV",
+  "place": "Tel Aviv",
+  "country": [
+    "IL"
+  ],
+  "summary": "Deliver food by scooter against the clock, with traffic, police and grumpy pedestrians, or explore on foot",
+  "center": {
+    "lat": 32.0745,
+    "lon": 34.777
+  },
+  "play": "https://balagan-tlv.vercel.app/",
+  "links": [
+    {
+      "title": "Dana Akerman Green on X",
+      "url": "https://x.com/DanaGreenAI/status/2122939965256437853"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Dana Akerman Green",
+      "url": "https://x.com/DanaGreenAI"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Fable 5.2 and Opus 5.5",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "missions"
+  ]
+}
