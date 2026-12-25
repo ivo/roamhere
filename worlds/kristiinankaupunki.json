@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "kristiinankaupunki",
+  "checked": "2026-12-25",
+  "name": "Kristiinankaupunki",
+  "place": "Kristiinankaupunki",
+  "country": [
+    "FI"
+  ],
+  "summary": "Arrive in a small Finnish coastal town in an old estate car and follow the story or drive around",
+  "center": {
+    "lat": 62.2742,
+    "lon": 21.3772
+  },
+  "play": "https://experiments.createdinformed.com/krssim/",
+  "links": [
+    {
+      "title": "Lauri Auronen on X",
+      "url": "https://x.com/leanlauri/status/2136467155923214843"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Lauri Auronen",
+      "url": "https://x.com/leanlauri"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

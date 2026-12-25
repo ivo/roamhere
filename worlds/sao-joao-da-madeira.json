@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "sao-joao-da-madeira",
+  "checked": "2026-12-25",
+  "name": "3700",
+  "place": "São João da Madeira",
+  "country": [
+    "PT"
+  ],
+  "summary": "Walk, cycle, drive or fly through the whole town and look for hidden hats. The game is in Portuguese",
+  "center": {
+    "lat": 40.8974,
+    "lon": -8.4907
+  },
+  "play": "https://3700.goncaloteixeira.eu/",
+  "links": [
+    {
+      "title": "Gonçalo Teixeira on X",
+      "url": "https://x.com/gteixeiraa20/status/2136496347347910860"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Gonçalo Teixeira",
+      "url": "https://x.com/gteixeiraa20"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "Direção-Geral do Território",
+    "Terrain Tiles"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "fly"
+  ]
+}

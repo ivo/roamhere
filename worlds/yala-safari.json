@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "yala-safari",
+  "checked": "2026-12-25",
+  "name": "Yala Safari",
+  "place": "Yala National Park",
+  "country": [
+    "LK"
+  ],
+  "summary": "Drive a safari jeep on the real tracks of Block I and look for elephants and leopards, freely or against the clock",
+  "center": {
+    "lat": 6.2799,
+    "lon": 81.4015
+  },
+  "play": "https://yala.suveenellawela.com/",
+  "links": [
+    {
+      "title": "Suveen Ellawela on X",
+      "url": "https://x.com/SuveenE/status/2136486373918142764"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Suveen Ellawela",
+      "url": "https://x.com/SuveenE"
+    }
+  ],
+  "ai": "GPT 6.3 Astra",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

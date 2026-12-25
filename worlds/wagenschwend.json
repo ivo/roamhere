@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "wagenschwend",
+  "checked": "2026-12-25",
+  "name": "Rund um Wagenschwend",
+  "place": "Wagenschwend",
+  "country": [
+    "DE"
+  ],
+  "summary": "Explore a small village in the Odenwald on foot, by scooter, car or tractor, or play through a year of village life",
+  "center": {
+    "lat": 49.4734,
+    "lon": 9.149
+  },
+  "play": "https://meinwagenschwend.de/",
+  "links": [
+    {
+      "title": "Annabell on X",
+      "url": "https://x.com/annabellschfr/status/2136452259458240832"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Annabell",
+      "url": "https://x.com/annabellschfr"
+    }
+  ],
+  "ai": "Claude Opus",
+  "data": [
+    "OpenStreetMap",
+    "LGL Baden-Württemberg",
+    "Terrain Tiles"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}
