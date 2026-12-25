@@ -7,7 +7,7 @@
   "country": [
     "ID"
   ],
-  "summary": "Pick a scooter, family car or bus and weave through traffic on the streets of Central Jakarta",
+  "summary": "Pick a scooter, bajaj, family car or bus and drive through Jakarta, Depok and Tangerang, with other players on the road",
   "center": {
     "lat": -6.1872,
     "lon": 106.8235
@@ -23,6 +23,10 @@
     {
       "title": "Risang Pradipta on X",
       "url": "https://x.com/rsngprad/status/2135526312873980234"
+    },
+    {
+      "title": "The larger map",
+      "url": "https://x.com/rsngprad/status/2136033866892841407"
     }
   ],
   "engine": "three.js",
@@ -30,6 +34,7 @@
     "OpenStreetMap"
   ],
   "tags": [
-    "drive"
+    "drive",
+    "multiplayer"
   ]
 }

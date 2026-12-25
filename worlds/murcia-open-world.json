@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "murcia-open-world",
+  "checked": "2026-12-25",
+  "name": "Murcia Open World",
+  "place": "Murcia",
+  "country": [
+    "ES"
+  ],
+  "summary": "Drive a taxi, deliver hot food, follow the story or walk into the Cathedral, on the real streets of Murcia",
+  "center": {
+    "lat": 37.9838,
+    "lon": -1.1283
+  },
+  "play": "https://mazarzycki.github.io/murcia3d/",
+  "links": [
+    {
+      "title": "NubeCode on X",
+      "url": "https://x.com/MarrecoPL/status/2136194773136646470"
+    }
+  ],
+  "makers": [
+    {
+      "name": "NubeCode",
+      "url": "https://www.nubecode.eu/"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude",
+  "source": {
+    "url": "https://github.com/mazarzycki/murcia3d"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Catastro"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "missions"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "nyc-subway-simulator",
+  "checked": "2026-12-25",
+  "name": "NYC Subway Simulator",
+  "place": "New York",
+  "country": [
+    "US"
+  ],
+  "summary": "Walk along the platform, board a train and ride along or drive it yourself. Choose any line and station on the map",
+  "center": {
+    "lat": 40.7347,
+    "lon": -73.9903
+  },
+  "play": "https://nyc-subway-sim.app/",
+  "links": [
+    {
+      "title": "Yicheng Feng on X",
+      "url": "https://x.com/feng_yicheng/status/2136321986393690354"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Yicheng Feng",
+      "url": "https://feng.works"
+    }
+  ],
+  "data": [
+    "MTA",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "transit"
+  ]
+}
