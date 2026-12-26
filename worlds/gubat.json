@@ -1,0 +1,45 @@
+{
+  "roamhere": "0.1",
+  "id": "gubat",
+  "checked": "2026-12-26",
+  "name": "Gubat",
+  "place": "Gubat, Sorsogon",
+  "country": [
+    "PH"
+  ],
+  "summary": "Walk, drive, cycle or fly through a seaside town and open its street atlas",
+  "center": {
+    "lat": 12.9189,
+    "lon": 124.1232
+  },
+  "play": "https://gelogabz.github.io/gubat-interactive-map-proj/",
+  "links": [
+    {
+      "title": "Gubat on GitHub",
+      "url": "https://github.com/gelogabz/gubat-interactive-map-proj"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Angelo Gabriel",
+      "url": "https://github.com/gelogabz"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/gelogabz/gubat-interactive-map-proj",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "SRTM",
+    "Microsoft Building Footprints",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

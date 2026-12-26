@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "slopmaras",
+  "checked": "2026-12-26",
+  "name": "SLOPMARAS",
+  "place": "Kahramanmaraş",
+  "country": [
+    "TR"
+  ],
+  "summary": "Drive up towards the castle and the Ulu Camii, or walk, cycle and fly",
+  "center": {
+    "lat": 37.5753,
+    "lon": 36.9228
+  },
+  "play": "https://mhmmd5225.github.io/SLOPMARAS/",
+  "links": [
+    {
+      "title": "SLOPMARAS on GitHub",
+      "url": "https://github.com/mhmmd5225/SLOPMARAS"
+    }
+  ],
+  "makers": [
+    {
+      "name": "mhmmd5225",
+      "url": "https://github.com/mhmmd5225"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/mhmmd5225/SLOPMARAS",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Copernicus DEM"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly",
+    "missions"
+  ]
+}

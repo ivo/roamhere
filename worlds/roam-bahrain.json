@@ -1,0 +1,45 @@
+{
+  "roamhere": "0.1",
+  "id": "roam-bahrain",
+  "checked": "2026-12-26",
+  "name": "Roam Bahrain",
+  "place": "Manama",
+  "country": [
+    "BH"
+  ],
+  "summary": "Take a taxi through Manama and Muharraq to the race track in Sakhir or the causeway",
+  "center": {
+    "lat": 26.233,
+    "lon": 50.578
+  },
+  "play": "https://sediyev.github.io/roam-bahrain/",
+  "links": [
+    {
+      "title": "Roam Bahrain on GitHub",
+      "url": "https://github.com/sediyev/roam-bahrain"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Emin Sadiyev",
+      "url": "https://github.com/sediyev"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/sediyev/roam-bahrain",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Copernicus DEM",
+    "GlobalBuildingAtlas"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

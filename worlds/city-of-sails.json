@@ -1,0 +1,45 @@
+{
+  "roamhere": "0.1",
+  "id": "city-of-sails",
+  "checked": "2026-12-26",
+  "name": "City of Sails",
+  "place": "Auckland",
+  "country": [
+    "NZ"
+  ],
+  "summary": "Take on missions in the centre of Auckland, on foot or in any car",
+  "center": {
+    "lat": -36.8485,
+    "lon": 174.7622
+  },
+  "play": "https://pengqianhan.github.io/slop-auckland/",
+  "links": [
+    {
+      "title": "City of Sails on GitHub",
+      "url": "https://github.com/pengqianhan/slop-auckland"
+    }
+  ],
+  "makers": [
+    {
+      "name": "PengqianHan",
+      "url": "https://github.com/pengqianhan"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/pengqianhan/slop-auckland",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "LINZ"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions",
+    "bike",
+    "fly",
+    "boat"
+  ]
+}

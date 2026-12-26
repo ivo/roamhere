@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "warszawa-na-sieci",
+  "checked": "2026-12-26",
+  "name": "Warszawa na sieci",
+  "place": "Warsaw",
+  "country": [
+    "PL"
+  ],
+  "summary": "Swing between the towers around the Palace of Culture, or run through the streets",
+  "center": {
+    "lat": 52.2318,
+    "lon": 21.006
+  },
+  "play": "https://lukasbialozor.github.io/warszawa-na-sieci-demo/",
+  "links": [
+    {
+      "title": "Warszawa na sieci on GitHub",
+      "url": "https://github.com/LukasBialozor/warszawa-na-sieci-demo"
+    }
+  ],
+  "makers": [
+    {
+      "name": "LukasBialozor",
+      "url": "https://github.com/LukasBialozor"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/LukasBialozor/warszawa-na-sieci-demo",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "GUGiK"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

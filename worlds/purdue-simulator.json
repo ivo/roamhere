@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Purdue Simulator",
   "place": "West Lafayette",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "The Purdue campus in the weather of today, with tasks for the first night",
   "center": {
     "lat": 40.4237,
@@ -16,5 +18,18 @@
       "name": "Aarush Srivastava"
     }
   ],
-  "tags": ["walk", "missions"]
+  "tags": [
+    "walk",
+    "missions"
+  ],
+  "links": [
+    {
+      "title": "Purdue Simulator on GitHub",
+      "url": "https://github.com/cartiyoungercousin/purdue-simulator"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cartiyoungercousin/purdue-simulator",
+    "licence": "MIT"
+  }
 }

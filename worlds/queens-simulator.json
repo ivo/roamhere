@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Queen’s Simulator",
   "place": "Kingston",
-  "country": ["CA"],
+  "country": [
+    "CA"
+  ],
   "summary": "Queen’s University on foot or by bike, with a tour of nine places",
   "center": {
     "lat": 44.2253,
@@ -13,8 +15,23 @@
   "play": "https://queens-simulator.vercel.app/",
   "makers": [
     {
-      "name": "Henrique Sponchiado"
+      "name": "Henrique Sponchiado",
+      "url": "https://github.com/hsponchiado"
     }
   ],
-  "tags": ["walk", "bike", "multiplayer"]
+  "tags": [
+    "walk",
+    "bike",
+    "multiplayer"
+  ],
+  "links": [
+    {
+      "title": "Queen's Simulator on GitHub",
+      "url": "https://github.com/hsponchiado/Queens-Simulator"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/hsponchiado/Queens-Simulator",
+    "licence": "no licence"
+  }
 }

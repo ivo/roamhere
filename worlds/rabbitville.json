@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Rabbitville",
   "place": "Brookings",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "South Dakota State University and the centre of Brookings, on foot, by car or on a grappling hook",
   "center": {
     "lat": 44.3191,
@@ -12,7 +14,23 @@
   },
   "play": "https://sdsu-simulator.vercel.app/",
   "makers": [
-    { "name": "Jacob York", "url": "https://x.com/Jacob_York0" }
+    {
+      "name": "Jacob York",
+      "url": "https://x.com/Jacob_York0"
+    }
   ],
-  "tags": ["walk", "drive"]
+  "tags": [
+    "walk",
+    "drive"
+  ],
+  "links": [
+    {
+      "title": "Rabbitville on GitHub",
+      "url": "https://github.com/thejacobyork/sdsu-simulator"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/thejacobyork/sdsu-simulator",
+    "licence": "no licence"
+  }
 }

@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "indiranagar-on-a-yulu",
+  "checked": "2026-12-26",
+  "name": "Indiranagar on a Yulu",
+  "place": "Bengaluru",
+  "country": [
+    "IN"
+  ],
+  "summary": "Ride an electric bike through Indiranagar, past more than 70 real places to eat, and dodge the autos",
+  "center": {
+    "lat": 12.9719,
+    "lon": 77.6412
+  },
+  "play": "https://rishabhjaiz.github.io/indiranagar-on-a-yulu/",
+  "links": [
+    {
+      "title": "Rishabh Jain on X",
+      "url": "https://x.com/rishabhjaiz/status/2136713107552776653"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rishabh Jain",
+      "url": "https://x.com/rishabhjaiz"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/rishabhjaiz/indiranagar-on-a-yulu",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

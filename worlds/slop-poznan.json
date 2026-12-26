@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-poznan",
+  "checked": "2026-12-26",
+  "name": "Slop Poznań",
+  "place": "Poznań",
+  "country": [
+    "PL"
+  ],
+  "summary": "Drive from the Stary Rynek to Lake Malta, or go on foot, by bike or by helicopter",
+  "center": {
+    "lat": 52.4064,
+    "lon": 16.9252
+  },
+  "play": "https://slop-poznan.dominikminta.com",
+  "links": [
+    {
+      "title": "Slop Poznań on GitHub",
+      "url": "https://github.com/dminta/slop-poznan"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Dominik Minta",
+      "url": "https://github.com/dminta"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/dminta/slop-poznan",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "GUGiK"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

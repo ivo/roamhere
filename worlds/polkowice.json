@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "polkowice",
+  "checked": "2026-12-26",
+  "name": "Polkowice",
+  "place": "Polkowice",
+  "country": [
+    "PL"
+  ],
+  "summary": "Walk the market square under today's real weather, or take a car, a bike or a jetpack",
+  "center": {
+    "lat": 51.5036,
+    "lon": 16.0706
+  },
+  "play": "https://polkowice.digital/city",
+  "links": [
+    {
+      "title": "Citygate",
+      "url": "https://citygate.dev/world/?id=polkowice"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "GUGiK",
+    "EUBUCCO"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "transit"
+  ]
+}

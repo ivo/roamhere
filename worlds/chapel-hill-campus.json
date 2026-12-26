@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Chapel Hill",
   "place": "Chapel Hill",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "From Franklin Street to South Campus on foot, by bike or by car, with a campus hunt",
   "center": {
     "lat": 35.9049,
@@ -12,7 +14,25 @@
   },
   "play": "https://yusufkusibati.com/uncsimulator/",
   "makers": [
-    { "name": "Yusuf Kusibati", "url": "https://x.com/yusufkusibati" }
+    {
+      "name": "Yusuf Kusibati",
+      "url": "https://x.com/yusufkusibati"
+    }
   ],
-  "tags": ["walk", "bike", "drive", "multiplayer"]
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "multiplayer"
+  ],
+  "links": [
+    {
+      "title": "Chapel Hill on GitHub",
+      "url": "https://github.com/YYK2007/unc-simulator"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/YYK2007/unc-simulator",
+    "licence": "MIT"
+  }
 }

@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "peterburg",
+  "checked": "2026-12-26",
+  "name": "Петербург",
+  "place": "Saint Petersburg",
+  "country": [
+    "RU"
+  ],
+  "summary": "Walk from Palace Square, take a boat through the canals or fly over the roofs",
+  "center": {
+    "lat": 59.939,
+    "lon": 30.3158
+  },
+  "play": "https://ptikh.net/spb",
+  "links": [
+    {
+      "title": "The maker on Telegram",
+      "url": "https://t.me/ptikhai/120"
+    }
+  ],
+  "makers": [
+    {
+      "name": "ptikh",
+      "url": "https://ptikh.net/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "boat",
+    "drive",
+    "fly"
+  ]
+}

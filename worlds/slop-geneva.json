@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-geneva",
+  "checked": "2026-12-26",
+  "name": "Slop Geneva",
+  "place": "Geneva",
+  "country": [
+    "CH"
+  ],
+  "summary": "Cycle over the Pont du Mont-Blanc, with trams on the real timetable",
+  "center": {
+    "lat": 46.2059,
+    "lon": 6.149
+  },
+  "play": "https://emmanpi.github.io/slop-geneva/",
+  "links": [
+    {
+      "title": "Slop Geneva on GitHub",
+      "url": "https://github.com/emmanpi/slop-geneva"
+    }
+  ],
+  "makers": [
+    {
+      "name": "emmanpi",
+      "url": "https://github.com/emmanpi"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/emmanpi/slop-geneva",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "swisstopo"
+  ],
+  "tags": [
+    "bike",
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

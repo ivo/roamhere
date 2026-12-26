@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "UMD Simulator",
   "place": "College Park",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "The University of Maryland at full scale. Finish your quests and graduate on time",
   "center": {
     "lat": 38.986,
@@ -12,7 +14,24 @@
   },
   "play": "https://umdsimulator.pages.dev/",
   "makers": [
-    { "name": "Kerry Luo", "url": "https://x.com/kerrydluo" }
+    {
+      "name": "Kerry Luo",
+      "url": "https://x.com/kerrydluo"
+    }
   ],
-  "tags": ["walk", "fly", "missions"]
+  "tags": [
+    "walk",
+    "fly",
+    "missions"
+  ],
+  "links": [
+    {
+      "title": "UMD Simulator on GitHub",
+      "url": "https://github.com/Inika-T/UMDSimulator"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/Inika-T/UMDSimulator",
+    "licence": "MIT"
+  }
 }

@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Babson Simulator",
   "place": "Wellesley",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "Babson College with a story about a student company, or free roaming with friends",
   "center": {
     "lat": 42.298,
@@ -12,7 +14,21 @@
   },
   "play": "https://babsonsim.com/",
   "makers": [
-    { "name": "Nabeel Ishoof", "url": "https://x.com/nabs_labs" }
+    {
+      "name": "Nabeel Ishoof",
+      "url": "https://x.com/nabs_labs"
+    }
   ],
-  "tags": ["walk", "drive", "missions", "multiplayer"]
+  "tags": [
+    "walk",
+    "drive",
+    "missions",
+    "multiplayer"
+  ],
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ]
 }

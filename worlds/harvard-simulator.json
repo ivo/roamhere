@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Harvard Simulator",
   "place": "Cambridge",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "Harvard Yard, Harvard Square and the student houses, on foot or in the air",
   "center": {
     "lat": 42.377,
@@ -12,7 +14,23 @@
   },
   "play": "https://dev1niscool.github.io/harvard-simulator/",
   "makers": [
-    { "name": "Devin", "url": "https://x.com/dev1niscoool" }
+    {
+      "name": "Devin",
+      "url": "https://x.com/dev1niscoool"
+    }
   ],
-  "tags": ["walk", "fly"]
+  "tags": [
+    "walk",
+    "fly"
+  ],
+  "links": [
+    {
+      "title": "Harvard Simulator on GitHub",
+      "url": "https://github.com/dev1niscool/harvard-simulator"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/dev1niscool/harvard-simulator",
+    "licence": "no licence"
+  }
 }

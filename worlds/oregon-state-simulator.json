@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Oregon State Simulator",
   "place": "Corvallis",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "The campus of Oregon State University, on foot, by bike or in the air",
   "center": {
     "lat": 44.5638,
@@ -12,7 +14,21 @@
   },
   "play": "https://oregonstatesimulator.vercel.app/",
   "makers": [
-    { "name": "Lester Yu", "url": "https://x.com/LesterYu0" }
+    {
+      "name": "Lester Yu",
+      "url": "https://x.com/LesterYu0"
+    }
   ],
-  "tags": ["walk", "bike", "fly", "multiplayer"]
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "multiplayer"
+  ],
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ]
 }

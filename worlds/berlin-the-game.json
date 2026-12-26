@@ -1,0 +1,45 @@
+{
+  "roamhere": "0.1",
+  "id": "berlin-the-game",
+  "checked": "2026-12-26",
+  "name": "Berlin: The Game",
+  "place": "Berlin",
+  "country": [
+    "DE"
+  ],
+  "summary": "Walk around Hallesches Tor, or play small missions built from the city's open data",
+  "center": {
+    "lat": 52.498,
+    "lon": 13.391
+  },
+  "play": "https://berlin-game.vercel.app",
+  "links": [
+    {
+      "title": "Berlin on GitHub",
+      "url": "https://github.com/malte-b/gta-berlin"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Malte Barth",
+      "url": "https://github.com/malte-b"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/malte-b/gta-berlin",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Berlin open data"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "missions",
+    "fly",
+    "boat"
+  ]
+}

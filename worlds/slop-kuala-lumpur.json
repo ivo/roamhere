@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-kuala-lumpur",
+  "checked": "2026-12-26",
+  "name": "Slop Kuala Lumpur",
+  "place": "Kuala Lumpur",
+  "country": [
+    "MY"
+  ],
+  "summary": "Take a red taxi past KLCC to Bukit Bintang and Chinatown, or walk, cycle and fly",
+  "center": {
+    "lat": 3.1579,
+    "lon": 101.7123
+  },
+  "play": "https://muhdzulhilmiabdullah.github.io/slop-kuala-lumpur/",
+  "links": [
+    {
+      "title": "Slop Kuala Lumpur on GitHub",
+      "url": "https://github.com/muhdzulhilmiabdullah/slop-kuala-lumpur"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Muhd. Zulhilmi Abdullah",
+      "url": "https://github.com/muhdzulhilmiabdullah"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/muhdzulhilmiabdullah/slop-kuala-lumpur",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly",
+    "missions"
+  ]
+}

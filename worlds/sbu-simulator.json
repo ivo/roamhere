@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "SBU Simulator",
   "place": "Stony Brook",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "The West Campus of Stony Brook University on foot, by scooter or in the air",
   "center": {
     "lat": 40.9126,
@@ -12,7 +14,19 @@
   },
   "play": "https://sbusimulator.com/",
   "makers": [
-    { "name": "David Lai", "url": "https://x.com/davidlai_3" }
+    {
+      "name": "David Lai",
+      "url": "https://x.com/davidlai_3"
+    }
   ],
-  "tags": ["walk", "fly"]
+  "tags": [
+    "walk",
+    "fly"
+  ],
+  "links": [
+    {
+      "title": "r/SBU on Reddit",
+      "url": "https://www.reddit.com/r/SBU/comments/1yekkbi/i_built_a_walkable_3d_version_of_sbu_campus_that/"
+    }
+  ]
 }

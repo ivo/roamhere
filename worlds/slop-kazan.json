@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-kazan",
+  "checked": "2026-12-26",
+  "name": "Slop Kazan",
+  "place": "Kazan",
+  "country": [
+    "RU"
+  ],
+  "summary": "Drive a taxi towards the Kremlin, or walk, cycle and fly along the Kazanka",
+  "center": {
+    "lat": 55.7963,
+    "lon": 49.1088
+  },
+  "play": "https://kazan.adelnz.com/",
+  "links": [
+    {
+      "title": "Slop Kazan on GitHub",
+      "url": "https://github.com/meoyawn/slop-kazan"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Adel Nizamutdinov",
+      "url": "https://github.com/meoyawn"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/meoyawn/slop-kazan",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "FABDEM"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Campus Rush",
   "place": "New York",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "City College on foot or on a swing line, with a shuttle bus and snowball fights",
   "center": {
     "lat": 40.82,
@@ -12,7 +14,19 @@
   },
   "play": "https://ccnysimulator.com/",
   "makers": [
-    { "name": "Rafwan Sarker", "url": "https://x.com/rafwansarker" }
+    {
+      "name": "Rafwan Sarker",
+      "url": "https://x.com/rafwansarker"
+    }
   ],
-  "tags": ["walk", "multiplayer"]
+  "tags": [
+    "walk",
+    "multiplayer"
+  ],
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ]
 }

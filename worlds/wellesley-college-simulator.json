@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Wellesley College Simulator",
   "place": "Wellesley",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "The college from Galen Stone Tower to Lake Waban, on foot or by bike, with rooms to enter",
   "center": {
     "lat": 42.2936,
@@ -12,7 +14,20 @@
   },
   "play": "https://wellesleysimulator.katswint.com/",
   "makers": [
-    { "name": "Kat Swint", "url": "https://x.com/katswint" }
+    {
+      "name": "Kat Swint",
+      "url": "https://x.com/katswint"
+    }
   ],
-  "tags": ["walk", "bike", "history"]
+  "tags": [
+    "walk",
+    "bike",
+    "history"
+  ],
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ]
 }

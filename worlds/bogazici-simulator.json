@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Boğaziçi Simulator",
   "place": "Istanbul",
-  "country": ["TR"],
+  "country": [
+    "TR"
+  ],
   "summary": "The South Campus above the Bosphorus from 1891 to today. You can also be a cat",
   "center": {
     "lat": 41.0836,
@@ -16,5 +18,15 @@
       "name": "Boğaziçi Memories"
     }
   ],
-  "tags": ["walk", "bike", "history"]
+  "tags": [
+    "walk",
+    "bike",
+    "history"
+  ],
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ]
 }

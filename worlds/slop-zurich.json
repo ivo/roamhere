@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-zurich",
+  "checked": "2026-12-26",
+  "name": "Slop Zürich",
+  "place": "Zurich",
+  "country": [
+    "CH"
+  ],
+  "summary": "Cycle along the lake at Utoquai, walk the inner city or take a cargo bike",
+  "center": {
+    "lat": 47.3655,
+    "lon": 8.5463
+  },
+  "play": "https://zurich.pocketswitzerland.ch",
+  "links": [
+    {
+      "title": "Slop Zürich on GitHub",
+      "url": "https://github.com/colorfield/slop-zurich"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Christophe Jossart",
+      "url": "https://github.com/colorfield"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/colorfield/slop-zurich",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "swisstopo",
+    "City of Zurich"
+  ],
+  "tags": [
+    "bike",
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

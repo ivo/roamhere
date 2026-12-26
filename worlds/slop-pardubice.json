@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-pardubice",
+  "checked": "2026-12-26",
+  "name": "Slop Pardubice",
+  "place": "Pardubice",
+  "country": [
+    "CZ"
+  ],
+  "summary": "Start on foot at the Green Gate and see the centre of a Czech town",
+  "center": {
+    "lat": 50.0379,
+    "lon": 15.779
+  },
+  "play": "https://selakavon.github.io/slop-pardubice/",
+  "links": [
+    {
+      "title": "Slop Pardubice on GitHub",
+      "url": "https://github.com/selakavon/slop-pardubice"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ales Novak",
+      "url": "https://github.com/selakavon"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/selakavon/slop-pardubice",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}

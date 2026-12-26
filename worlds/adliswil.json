@@ -4,13 +4,29 @@
   "checked": "2026-12-22",
   "name": "Adliswil",
   "place": "Adliswil",
-  "country": ["CH"],
+  "country": [
+    "CH"
+  ],
   "summary": "A quiet walk through the town and the Sihl valley",
   "center": {
     "lat": 47.3119,
     "lon": 8.5246
   },
   "play": "https://adliswil.rogatty.ch/",
-  "data": ["swisstopo", "OpenStreetMap", "GIS-ZH"],
-  "tags": ["walk", "multiplayer", "missions"]
+  "data": [
+    "swisstopo",
+    "OpenStreetMap",
+    "GIS-ZH"
+  ],
+  "tags": [
+    "walk",
+    "multiplayer",
+    "missions"
+  ],
+  "links": [
+    {
+      "title": "Citygate",
+      "url": "https://citygate.dev/world/?id=adliswil"
+    }
+  ]
 }

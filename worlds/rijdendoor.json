@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "rijdendoor",
+  "checked": "2026-12-26",
+  "name": "rijdendoor.nl",
+  "place": "Netherlands (whole country)",
+  "country": [
+    "NL"
+  ],
+  "summary": "Walk or drive down any street in the Netherlands, past every building, mill and church",
+  "center": {
+    "lat": 52.1326,
+    "lon": 5.2913
+  },
+  "play": "https://rijdendoor.nl/en",
+  "links": [
+    {
+      "title": "DoorNL on YouTube",
+      "url": "https://www.youtube.com/watch?v=vN2lNlrhq6o"
+    },
+    {
+      "title": "portle.nl, the version with missions and races",
+      "url": "https://portle.nl/en"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Reijer Molenaar"
+    }
+  ],
+  "data": [
+    "Kadaster (BAG, BGT)",
+    "AHN",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive"
+  ],
+  "ads": "Businesses can book posters on the billboards in the streets"
+}

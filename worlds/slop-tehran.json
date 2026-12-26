@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-tehran",
+  "checked": "2026-12-26",
+  "name": "Slop Tehran",
+  "place": "Tehran",
+  "country": [
+    "IR"
+  ],
+  "summary": "Drive around Azadi Square to Ekbatan, or walk and cycle there",
+  "center": {
+    "lat": 35.6997,
+    "lon": 51.338
+  },
+  "play": "https://sloptehran.amirrangeryr.workers.dev/",
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly",
+    "missions"
+  ],
+  "links": [
+    {
+      "title": "Slop Tehran on GitHub",
+      "url": "https://github.com/AmirRangerYr/slop-tehran"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/AmirRangerYr/slop-tehran",
+    "licence": "MIT"
+  },
+  "makers": [
+    {
+      "name": "AmirRangerYr",
+      "url": "https://github.com/AmirRangerYr"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "montreux-drift",
+  "checked": "2026-12-26",
+  "name": "Montreux Drift",
+  "place": "Montreux",
+  "country": [
+    "CH"
+  ],
+  "summary": "Go along Lake Geneva in a Fiat 500, on a scooter, a horse, a boat or on foot",
+  "center": {
+    "lat": 46.4312,
+    "lon": 6.9107
+  },
+  "play": "https://montreux-drift.pages.dev/",
+  "data": [
+    "OpenStreetMap",
+    "Mapterhorn"
+  ],
+  "tags": [
+    "drive",
+    "bike",
+    "boat",
+    "fly",
+    "walk"
+  ],
+  "links": [
+    {
+      "title": "Bertil Chapuis on X",
+      "url": "https://x.com/bchapuis/status/2114778049204129827"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Bertil Chapuis",
+      "url": "https://x.com/bchapuis"
+    }
+  ]
+}

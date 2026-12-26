@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "UBC Simulator",
   "place": "Vancouver",
-  "country": ["CA"],
+  "country": [
+    "CA"
+  ],
   "summary": "The Point Grey campus at full scale, built from the open data of the university",
   "center": {
     "lat": 49.2606,
@@ -12,7 +14,20 @@
   },
   "play": "https://ubcsimulator.com/",
   "makers": [
-    { "name": "Pawn", "url": "https://x.com/pawndefi" }
+    {
+      "name": "Pawn",
+      "url": "https://x.com/pawndefi"
+    }
   ],
-  "tags": ["walk", "bike", "multiplayer"]
+  "tags": [
+    "walk",
+    "bike",
+    "multiplayer"
+  ],
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ]
 }

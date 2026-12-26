@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "oecher-asphalt-3d",
+  "checked": "2026-12-26",
+  "name": "Öcher Asphalt 3D",
+  "place": "Aachen",
+  "country": [
+    "DE"
+  ],
+  "summary": "Walk or drive every street inside the Alleenring, or run jobs for Oma Printe. For adults, with violence",
+  "center": {
+    "lat": 50.768,
+    "lon": 6.0912
+  },
+  "play": "https://www.doppeltplus.de/games/oecher-asphalt-3d.html",
+  "links": [
+    {
+      "title": "Doppeltplus blog",
+      "url": "https://www.doppeltplus.de/blog-oecher-asphalt-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Doppeltplus",
+      "url": "https://www.doppeltplus.de/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Geobasis NRW"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ],
+  "ads": "The maker is a web agency. Local businesses can book advertising in the game"
+}

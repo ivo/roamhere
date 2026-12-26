@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "The Swamp",
   "place": "Gainesville",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "A day at the University of Florida, on foot or on a moped, with a ball to throw on the plaza",
   "center": {
     "lat": 29.6436,
@@ -12,7 +14,19 @@
   },
   "play": "https://ufsimulator.com/",
   "makers": [
-    { "name": "Omer Aviram", "url": "https://x.com/omeraviramm" }
+    {
+      "name": "Omer Aviram",
+      "url": "https://x.com/omeraviramm"
+    }
   ],
-  "tags": ["walk", "multiplayer"]
+  "tags": [
+    "walk",
+    "multiplayer"
+  ],
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ]
 }

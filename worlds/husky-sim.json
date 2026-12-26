@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Husky Sim",
   "place": "Seattle",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "The University of Washington and the U District, on foot, by bike or in the air",
   "center": {
     "lat": 47.6553,
@@ -12,7 +14,20 @@
   },
   "play": "https://huskysim.com/",
   "makers": [
-    { "name": "JC", "url": "https://x.com/jcpp316" }
+    {
+      "name": "JC",
+      "url": "https://x.com/jcpp316"
+    }
   ],
-  "tags": ["walk", "bike", "fly"]
+  "tags": [
+    "walk",
+    "bike",
+    "fly"
+  ],
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ]
 }

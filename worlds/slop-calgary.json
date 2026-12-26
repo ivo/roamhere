@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-calgary",
+  "checked": "2026-12-26",
+  "name": "Slop Calgary",
+  "place": "Calgary",
+  "country": [
+    "CA"
+  ],
+  "summary": "Drive downtown or cross the Peace Bridge to Kensington on foot",
+  "center": {
+    "lat": 51.0447,
+    "lon": -114.0719
+  },
+  "play": "https://slop-calgary.edwinzhang.com",
+  "links": [
+    {
+      "title": "Edwin Zhang on X",
+      "url": "https://x.com/edwinzhng/status/2119695745465085952"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Edwin Zhang",
+      "url": "https://x.com/edwinzhng"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/edwinzhng/slop-calgary",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "City of Calgary"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

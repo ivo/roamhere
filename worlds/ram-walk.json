@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Ram Walk",
   "place": "Fort Collins",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "An autumn walk across Colorado State University. The ram is loose",
   "center": {
     "lat": 40.5734,
@@ -12,7 +14,20 @@
   },
   "play": "https://ram-walk.vercel.app/",
   "makers": [
-    { "name": "Dylan Haman", "url": "https://x.com/hamqnnn" }
+    {
+      "name": "Dylan Haman",
+      "url": "https://x.com/hamqnnn"
+    }
   ],
-  "tags": ["walk", "bike", "fly"]
+  "tags": [
+    "walk",
+    "bike",
+    "fly"
+  ],
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ]
 }

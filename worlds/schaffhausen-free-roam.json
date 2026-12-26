@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "schaffhausen-free-roam",
+  "checked": "2026-12-26",
+  "name": "Schaffhausen Free Roam",
+  "place": "Schaffhausen",
+  "country": [
+    "CH"
+  ],
+  "summary": "Drive over the Rhine below the Munot, through the old town and on to the Rhine Falls",
+  "center": {
+    "lat": 47.6946,
+    "lon": 8.635
+  },
+  "play": "https://mycollecto.github.io/schaffhausen/",
+  "links": [
+    {
+      "title": "Schaffhausen Free Roam on GitHub",
+      "url": "https://github.com/mycollecto/schaffhausen"
+    }
+  ],
+  "makers": [
+    {
+      "name": "mycollecto",
+      "url": "https://github.com/mycollecto"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/mycollecto/schaffhausen",
+    "licence": "no licence"
+  },
+  "data": [
+    "swisstopo",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "walk"
+  ]
+}

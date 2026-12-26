@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Princeton Simulator",
   "place": "Princeton",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "The Princeton campus on foot, by bike or in the air, alone or with others",
   "center": {
     "lat": 40.3431,
@@ -12,7 +14,21 @@
   },
   "play": "https://princetonsimulator.com/",
   "makers": [
-    { "name": "Lester Yu", "url": "https://x.com/LesterYu0" }
+    {
+      "name": "Lester Yu",
+      "url": "https://x.com/LesterYu0"
+    }
   ],
-  "tags": ["walk", "bike", "fly", "multiplayer"]
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "multiplayer"
+  ],
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ]
 }

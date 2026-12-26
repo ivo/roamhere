@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "mpls-drive",
+  "checked": "2026-12-26",
+  "name": "Mpls Drive",
+  "place": "Minneapolis",
+  "country": [
+    "US"
+  ],
+  "summary": "Pick up riders, run orders and race along the parkways, or just drive",
+  "center": {
+    "lat": 44.9778,
+    "lon": -93.265
+  },
+  "play": "https://sometimesfunctional.com/mpls-drive/",
+  "links": [
+    {
+      "title": "Mpls Drive on GitHub",
+      "url": "https://github.com/amaryland87/mpls-drive"
+    }
+  ],
+  "makers": [
+    {
+      "name": "amaryland87",
+      "url": "https://github.com/amaryland87"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/amaryland87/mpls-drive",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "USGS"
+  ],
+  "tags": [
+    "drive",
+    "fly",
+    "missions",
+    "walk",
+    "bike"
+  ]
+}

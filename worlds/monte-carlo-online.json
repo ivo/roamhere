@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Monte Carlo Online",
   "place": "Monaco",
-  "country": ["MC"],
+  "country": [
+    "MC"
+  ],
   "summary": "Cars, boats, taxi jobs and police chases, alone or with other players",
   "center": {
     "lat": 43.7323,
@@ -12,5 +14,17 @@
   },
   "play": "https://montecarlo.st/",
   "engine": "three.js †",
-  "tags": ["walk", "drive", "boat", "multiplayer", "missions"]
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "multiplayer",
+    "missions"
+  ],
+  "links": [
+    {
+      "title": "Monte Carlo Online on YouTube",
+      "url": "https://www.youtube.com/watch?v=JyCV-JM5HbI"
+    }
+  ]
 }

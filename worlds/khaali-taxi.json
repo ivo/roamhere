@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "khaali-taxi",
+  "checked": "2026-12-26",
+  "name": "Khaali Taxi",
+  "place": "Mumbai",
+  "country": [
+    "IN"
+  ],
+  "summary": "Drive an old Padmini taxi along Marine Drive and through the streets of South Mumbai",
+  "center": {
+    "lat": 18.943,
+    "lon": 72.823
+  },
+  "play": "https://ashishkkumar.github.io/khaali-taxi/",
+  "links": [
+    {
+      "title": "Ashish Kumar on X",
+      "url": "https://x.com/bheeminsane/status/2136708962745811389"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ashish Kumar",
+      "url": "https://x.com/bheeminsane"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "ginzan-onsen-3d",
+  "checked": "2026-12-26",
+  "name": "Ginzan Onsen 3D",
+  "place": "Ginzan Onsen, Yamagata",
+  "country": [
+    "JP"
+  ],
+  "summary": "Walk between old wooden inns in a hot-spring village, in any season, by day or by night",
+  "center": {
+    "lat": 38.5703,
+    "lon": 140.5304
+  },
+  "play": "https://ctsqadepart-cyber.github.io/ginzan-3d/",
+  "links": [
+    {
+      "title": "Ginzan Onsen 3D on GitHub",
+      "url": "https://github.com/ctsqadepart-cyber/ginzan-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "ctsqadepart-cyber",
+      "url": "https://github.com/ctsqadepart-cyber"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/ctsqadepart-cyber/ginzan-3d",
+    "licence": "no licence"
+  },
+  "data": [
+    "GSI Japan",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

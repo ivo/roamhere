@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "York University Campus Simulator",
   "place": "Toronto",
-  "country": ["CA"],
+  "country": [
+    "CA"
+  ],
   "summary": "The Keele Campus in autumn, with a trail of nine places",
   "center": {
     "lat": 43.7735,
@@ -12,7 +14,18 @@
   },
   "play": "https://www.yorkusimulator.xyz/",
   "makers": [
-    { "name": "Naeem Baig", "url": "https://x.com/NaeemB404" }
+    {
+      "name": "Naeem Baig",
+      "url": "https://x.com/NaeemB404"
+    }
   ],
-  "tags": ["walk"]
+  "tags": [
+    "walk"
+  ],
+  "links": [
+    {
+      "title": "Naeem Baig on LinkedIn",
+      "url": "https://www.linkedin.com/posts/naeem-baig_stanford-simulator-activity-7538083886707421184-Ahp4"
+    }
+  ]
 }

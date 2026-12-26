@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-almada",
+  "checked": "2026-12-26",
+  "name": "Almada",
+  "place": "Almada",
+  "country": [
+    "PT"
+  ],
+  "summary": "Walk past the cafés of Cacilhas, across the river from Lisbon, or take any car",
+  "center": {
+    "lat": 38.679,
+    "lon": -9.1569
+  },
+  "play": "https://rafaelqfigueiredo.github.io/slop-almada/",
+  "links": [
+    {
+      "title": "Almada on GitHub",
+      "url": "https://github.com/rafaelqfigueiredo/slop-almada"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rafael Figueiredo",
+      "url": "https://github.com/rafaelqfigueiredo"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/rafaelqfigueiredo/slop-almada",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "DGT LiDAR"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

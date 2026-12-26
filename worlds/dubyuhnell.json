@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Dubyuhnell",
   "place": "Lexington, Virginia",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "A late spring afternoon at Washington and Lee University, free or as a tour",
   "center": {
     "lat": 37.7896,
@@ -12,7 +14,18 @@
   },
   "play": "https://dubyuhnell.vercel.app/",
   "makers": [
-    { "name": "helen", "url": "https://x.com/xgoddessx" }
+    {
+      "name": "helen",
+      "url": "https://x.com/xgoddessx"
+    }
   ],
-  "tags": ["walk"]
+  "tags": [
+    "walk"
+  ],
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ]
 }

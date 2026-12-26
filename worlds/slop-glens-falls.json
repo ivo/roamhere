@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-glens-falls",
+  "checked": "2026-12-26",
+  "name": "Slop Glens Falls",
+  "place": "Glens Falls",
+  "country": [
+    "US"
+  ],
+  "summary": "Drive, cycle or walk through a small New York town that is inspired by 1993",
+  "center": {
+    "lat": 43.3095,
+    "lon": -73.644
+  },
+  "play": "https://strapcat.github.io/slop-glens-falls/?city=glensfalls",
+  "links": [
+    {
+      "title": "Slop Glens Falls on GitHub",
+      "url": "https://github.com/strapcat/slop-glens-falls"
+    }
+  ],
+  "makers": [
+    {
+      "name": "strapcat",
+      "url": "https://github.com/strapcat"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/strapcat/slop-glens-falls",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "USGS"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

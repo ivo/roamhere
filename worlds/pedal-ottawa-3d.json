@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "pedal-ottawa-3d",
+  "checked": "2026-12-26",
+  "name": "Pedal Ottawa 3D",
+  "place": "Ottawa",
+  "country": [
+    "CA"
+  ],
+  "summary": "Ride a bike through the centre of Ottawa, on its real relief and in the season you like",
+  "center": {
+    "lat": 45.4211,
+    "lon": -75.6903
+  },
+  "play": "https://etienne-lefebvre.github.io/pedal-ottawa-3d/",
+  "links": [
+    {
+      "title": "Pedal Ottawa 3D on GitHub",
+      "url": "https://github.com/Etienne-Lefebvre/pedal-ottawa-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Etienne-Lefebvre",
+      "url": "https://github.com/Etienne-Lefebvre"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/Etienne-Lefebvre/pedal-ottawa-3d",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

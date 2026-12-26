@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "urganch-yollari",
+  "checked": "2026-12-26",
+  "name": "Urganch Yoʻllari",
+  "place": "Urgench",
+  "country": [
+    "UZ"
+  ],
+  "summary": "Drive a taxi, take orders, stop at red lights and save up for a better car",
+  "center": {
+    "lat": 41.55,
+    "lon": 60.6333
+  },
+  "play": "https://jack5505.github.io/urganch-yollari/",
+  "links": [
+    {
+      "title": "Urganch Yoʻllari on GitHub",
+      "url": "https://github.com/jack5505/urganch-yollari"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sabirov Jakhongir",
+      "url": "https://github.com/jack5505"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/jack5505/urganch-yollari",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

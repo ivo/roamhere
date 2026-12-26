@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "changsha-3d",
+  "checked": "2026-12-26",
+  "name": "Changsha 3D",
+  "place": "Changsha",
+  "country": [
+    "CN"
+  ],
+  "summary": "Walk, drive and take on missions around Wuyi Square and Orange Isle, with gun fights",
+  "center": {
+    "lat": 28.196,
+    "lon": 112.972
+  },
+  "play": "https://jession-love.github.io/neon-city-3d/",
+  "links": [
+    {
+      "title": "Changsha 3D on GitHub",
+      "url": "https://github.com/jession-love/neon-city-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "jession-love",
+      "url": "https://github.com/jession-love"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/jession-love/neon-city-3d",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

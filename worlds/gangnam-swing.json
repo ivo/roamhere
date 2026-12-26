@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "gangnam-swing",
+  "checked": "2026-12-26",
+  "name": "Gangnam Swing",
+  "place": "Seoul",
+  "country": [
+    "KR"
+  ],
+  "summary": "Swing on two ropes between the towers around Gangnam Station",
+  "center": {
+    "lat": 37.4979,
+    "lon": 127.0276
+  },
+  "play": "https://isif-3.github.io/gangnam-swing/",
+  "links": [
+    {
+      "title": "Gangnam Swing on GitHub",
+      "url": "https://github.com/ISIF-3/gangnam-swing"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ji min Kim",
+      "url": "https://github.com/ISIF-3"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/ISIF-3/gangnam-swing",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

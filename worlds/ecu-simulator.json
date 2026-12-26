@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "ECU Simulator",
   "place": "Greenville, North Carolina",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "East Carolina University, the Grid and game day, at full scale",
   "center": {
     "lat": 35.6066,
@@ -12,7 +14,22 @@
   },
   "play": "https://ecusimulator.live/",
   "makers": [
-    { "name": "Micah Seetoo", "url": "https://x.com/Mikerseetoo" }
+    {
+      "name": "Micah Seetoo",
+      "url": "https://x.com/Mikerseetoo"
+    }
   ],
-  "tags": ["walk"]
+  "tags": [
+    "walk"
+  ],
+  "links": [
+    {
+      "title": "ECU Simulator on GitHub",
+      "url": "https://github.com/mjseetoo/Campus"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/mjseetoo/Campus",
+    "licence": "no licence"
+  }
 }

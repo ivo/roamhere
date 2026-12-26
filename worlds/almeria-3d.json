@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "almeria-3d",
+  "checked": "2026-12-26",
+  "name": "Almería 3D",
+  "place": "Almería",
+  "country": [
+    "ES"
+  ],
+  "summary": "Climb to the Alcazaba, ride a scooter or a bus, or sail across the bay. 34 districts",
+  "center": {
+    "lat": 36.841,
+    "lon": -2.4671
+  },
+  "play": "https://almeria3d.es/",
+  "links": [
+    {
+      "title": "Almería 3D on X",
+      "url": "https://x.com/almeria3d/status/2136756472101097666"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Manuel Soler",
+      "url": "https://github.com/manusoler"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/manusoler/almeria3d",
+    "licence": "Apache-2.0"
+  },
+  "data": [
+    "OpenStreetMap",
+    "IGN (PNOA, MDT05)"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "boat",
+    "transit"
+  ]
+}

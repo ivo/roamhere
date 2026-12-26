@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "UVA Simulator",
   "place": "Charlottesville",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "The Grounds of the University of Virginia on foot",
   "center": {
     "lat": 38.0336,
@@ -12,7 +14,22 @@
   },
   "play": "https://uva-pi.vercel.app/",
   "makers": [
-    { "name": "mythiiXD", "url": "https://x.com/mythiiXD" }
+    {
+      "name": "mythiiXD",
+      "url": "https://x.com/mythiiXD"
+    }
   ],
-  "tags": ["walk"]
+  "tags": [
+    "walk"
+  ],
+  "links": [
+    {
+      "title": "UVA Simulator on GitHub",
+      "url": "https://github.com/mythiipanda/uva"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/mythiipanda/uva",
+    "licence": "no licence"
+  }
 }

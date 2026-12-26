@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Rocky Top Walkabout",
   "place": "Knoxville",
-  "country": ["US"],
+  "country": [
+    "US"
+  ],
   "summary": "The University of Tennessee as Davy Crockett, with scooter races and a dog to pet",
   "center": {
     "lat": 35.9544,
@@ -12,7 +14,24 @@
   },
   "play": "https://cameronhauverreeves.github.io/rocky-top-walkabout-play/",
   "makers": [
-    { "name": "Cameron Hauver-Reeves", "url": "https://x.com/skenfrith" }
+    {
+      "name": "Cameron Hauver-Reeves",
+      "url": "https://x.com/skenfrith"
+    }
   ],
-  "tags": ["walk", "fly", "missions"]
+  "tags": [
+    "walk",
+    "fly",
+    "missions"
+  ],
+  "links": [
+    {
+      "title": "Rocky Top Walkabout on GitHub",
+      "url": "https://github.com/cameronhauverreeves/rocky-top-walkabout-play"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cameronhauverreeves/rocky-top-walkabout-play",
+    "licence": "no licence"
+  }
 }

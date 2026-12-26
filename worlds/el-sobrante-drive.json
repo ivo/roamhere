@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "el-sobrante-drive",
+  "checked": "2026-12-26",
+  "name": "El Sobrante Drive",
+  "place": "El Sobrante",
+  "country": [
+    "US"
+  ],
+  "summary": "Type in an address to jump there, then drive through the hills of the East Bay",
+  "center": {
+    "lat": 37.9771,
+    "lon": -122.2952
+  },
+  "play": "https://brainwagon.github.io/el-sobrante-drive/",
+  "links": [
+    {
+      "title": "El Sobrante Drive on GitHub",
+      "url": "https://github.com/brainwagon/el-sobrante-drive"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mark VandeWettering",
+      "url": "https://github.com/brainwagon"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/brainwagon/el-sobrante-drive",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "USGS"
+  ],
+  "tags": [
+    "drive"
+  ]
+}

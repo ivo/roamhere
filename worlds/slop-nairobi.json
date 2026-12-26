@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-nairobi",
+  "checked": "2026-12-26",
+  "name": "Slop Nairobi",
+  "place": "Nairobi",
+  "country": [
+    "KE"
+  ],
+  "summary": "Drive through the city centre around KICC, or see it on foot, by bike or from the air",
+  "center": {
+    "lat": -1.2864,
+    "lon": 36.8172
+  },
+  "play": "https://briankariuki.github.io/slop-nairobi/",
+  "links": [
+    {
+      "title": "Brian Kariuki on X",
+      "url": "https://x.com/briankariuki/status/2115157292685635881"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Brian Kariuki",
+      "url": "https://github.com/briankariuki"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/briankariuki/slop-nairobi",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Copernicus DEM"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

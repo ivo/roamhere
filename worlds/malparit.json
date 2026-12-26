@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "malparit",
+  "checked": "2026-12-26",
+  "name": "Malparit!",
+  "place": "Barcelona",
+  "country": [
+    "ES"
+  ],
+  "summary": "Ride a hire bike or a scooter down La Rambla. People get up again and insult you",
+  "center": {
+    "lat": 41.3809,
+    "lon": 2.1734
+  },
+  "play": "https://orbitaloop.github.io/malparit-bcn/",
+  "links": [
+    {
+      "title": "Malparit! on GitHub",
+      "url": "https://github.com/orbitaloop/malparit-bcn"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Samuel M",
+      "url": "https://github.com/orbitaloop"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/orbitaloop/malparit-bcn",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Catastro"
+  ],
+  "tags": [
+    "bike",
+    "drive",
+    "missions"
+  ]
+}

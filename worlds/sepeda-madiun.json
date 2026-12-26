@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "sepeda-madiun",
+  "checked": "2026-12-26",
+  "name": "Sepeda Madiun",
+  "place": "Madiun",
+  "country": [
+    "ID"
+  ],
+  "summary": "Ride a folding bike around the main square of Madiun, with a group at your side",
+  "center": {
+    "lat": -7.6298,
+    "lon": 111.5177
+  },
+  "play": "https://gilangac.github.io/sepeda-madiun-web/",
+  "links": [
+    {
+      "title": "Sepeda Madiun on GitHub",
+      "url": "https://github.com/gilangac/sepeda-madiun-web"
+    }
+  ],
+  "makers": [
+    {
+      "name": "gilangac",
+      "url": "https://github.com/gilangac"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/gilangac/sepeda-madiun-web",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

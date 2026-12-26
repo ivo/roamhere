@@ -4,7 +4,9 @@
   "checked": "2026-12-22",
   "name": "Formula Western",
   "place": "London, Ontario",
-  "country": ["CA"],
+  "country": [
+    "CA"
+  ],
   "summary": "Western University from the driver’s seat, in free drive or in a race with friends",
   "center": {
     "lat": 43.0096,
@@ -12,7 +14,23 @@
   },
   "play": "https://fwestern.ca/",
   "makers": [
-    { "name": "Rohanth Marem", "url": "https://x.com/rohanth" }
+    {
+      "name": "Rohanth Marem",
+      "url": "https://x.com/rohanth"
+    }
   ],
-  "tags": ["drive", "multiplayer"]
+  "tags": [
+    "drive",
+    "multiplayer"
+  ],
+  "links": [
+    {
+      "title": "Formula Western on GitHub",
+      "url": "https://github.com/xingexu/hackwestern"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/xingexu/hackwestern",
+    "licence": "no licence"
+  }
 }

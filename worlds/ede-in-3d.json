@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "ede-in-3d",
+  "checked": "2026-12-26",
+  "name": "Ede in 3D",
+  "place": "Ede",
+  "country": [
+    "NL"
+  ],
+  "summary": "Wander from the Oude Kerk to the Marktplein, or cycle out to the heath",
+  "center": {
+    "lat": 52.0402,
+    "lon": 5.6649
+  },
+  "play": "https://rolandsmeenk.github.io/ede-in-3d/",
+  "links": [
+    {
+      "title": "Ede in 3D on GitHub",
+      "url": "https://github.com/rolandsmeenk/ede-in-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Roland Smeenk",
+      "url": "https://github.com/rolandsmeenk"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/rolandsmeenk/ede-in-3d",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "BAG",
+    "AHN"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "fly"
+  ]
+}

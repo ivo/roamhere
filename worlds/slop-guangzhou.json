@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-guangzhou",
+  "checked": "2026-12-26",
+  "name": "Slop Guangzhou",
+  "place": "Guangzhou",
+  "country": [
+    "CN"
+  ],
+  "summary": "Drive through Zhujiang New Town, walk in its parks or fly near the Canton Tower",
+  "center": {
+    "lat": 23.1196,
+    "lon": 113.321
+  },
+  "play": "https://blessxu.cn/project/zhujiang-city/",
+  "links": [
+    {
+      "title": "Slop Guangzhou on GitHub",
+      "url": "https://github.com/dearfaint/slop-guangzhou"
+    }
+  ],
+  "makers": [
+    {
+      "name": "dearfaint",
+      "url": "https://github.com/dearfaint"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/dearfaint/slop-guangzhou",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

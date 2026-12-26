@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "instant-san-francisco",
+  "checked": "2026-12-26",
+  "name": "Instant San Francisco",
+  "place": "San Francisco",
+  "country": [
+    "US"
+  ],
+  "summary": "Ride a bike or a skateboard over the real hills, or cross the city as a sea lion",
+  "center": {
+    "lat": 37.7749,
+    "lon": -122.4194
+  },
+  "play": "https://digitallawyer.github.io/instant-sf/",
+  "links": [
+    {
+      "title": "Instant San Francisco on GitHub",
+      "url": "https://github.com/digitallawyer/instant-sf"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Pieter Gunst",
+      "url": "https://github.com/digitallawyer"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/digitallawyer/instant-sf",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap",
+    "USGS"
+  ],
+  "tags": [
+    "bike",
+    "walk",
+    "missions",
+    "transit"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-xining",
+  "checked": "2026-12-26",
+  "name": "Slop Xining",
+  "place": "Xining",
+  "country": [
+    "CN"
+  ],
+  "summary": "Drive from the Haihu New District to Qilin Bay, or see it on foot and from the air",
+  "center": {
+    "lat": 36.6171,
+    "lon": 101.7782
+  },
+  "play": "https://liuzr-523.github.io/slop-xining/",
+  "links": [
+    {
+      "title": "Slop Xining on GitHub",
+      "url": "https://github.com/liuzr-523/slop-xining"
+    }
+  ],
+  "makers": [
+    {
+      "name": "liuzr-523",
+      "url": "https://github.com/liuzr-523"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/liuzr-523/slop-xining",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "3D-GloBFP"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

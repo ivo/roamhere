@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "riyadh-360",
+  "checked": "2026-12-26",
+  "name": "Riyadh 360",
+  "place": "Riyadh",
+  "country": [
+    "SA"
+  ],
+  "summary": "Drive King Fahad Road at dusk, walk or fly, and listen to a guide on the way",
+  "center": {
+    "lat": 24.7092,
+    "lon": 46.6738
+  },
+  "play": "https://aymn74.github.io/riyadh-360/",
+  "links": [
+    {
+      "title": "Riyadh 360 on GitHub",
+      "url": "https://github.com/aymn74/riyadh-360"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ayman ALQasem",
+      "url": "https://github.com/aymn74"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/aymn74/riyadh-360",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "fly"
+  ]
+}

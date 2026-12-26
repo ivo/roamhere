@@ -1,0 +1,47 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-grunn",
+  "checked": "2026-12-26",
+  "name": "GTA Grunn",
+  "place": "Groningen",
+  "country": [
+    "NL"
+  ],
+  "summary": "Drive, cycle, sail or paraglide in the city centre of Groningen, built from open data",
+  "center": {
+    "lat": 53.2194,
+    "lon": 6.5665
+  },
+  "play": "https://aquive.github.io/gta-grunn/",
+  "links": [
+    {
+      "title": "GTA Grunn on GitHub",
+      "url": "https://github.com/Aquive/gta-grunn"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Akif Gumussu",
+      "url": "https://github.com/Aquive"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/Aquive/gta-grunn",
+    "licence": "AGPL-3.0"
+  },
+  "data": [
+    "OpenStreetMap",
+    "BAG",
+    "AHN",
+    "NDW"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "missions",
+    "bike",
+    "boat",
+    "fly"
+  ]
+}
