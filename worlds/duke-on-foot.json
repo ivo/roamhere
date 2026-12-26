@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "duke-on-foot",
+  "checked": "2026-12-26",
+  "name": "Duke, on foot",
+  "place": "Duke University, Durham",
+  "country": [
+    "US"
+  ],
+  "summary": "Walk or run across East and West Campus, take the scooter or a hoverboard, and step into the chapel. Needs a browser with WebGPU",
+  "center": {
+    "lat": 36.0014,
+    "lon": -78.9402
+  },
+  "play": "https://dukecampus.augiebarr.com/",
+  "links": [
+    {
+      "title": "augie on X",
+      "url": "https://x.com/augiebarr/status/2136581273107771565"
+    }
+  ],
+  "makers": [
+    {
+      "name": "augie",
+      "url": "https://x.com/augiebarr"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "NC OneMap lidar and orthoimagery",
+    "ESA WorldCover"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

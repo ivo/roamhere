@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-chennai",
+  "checked": "2026-12-26",
+  "name": "Ride Chennai",
+  "place": "Chennai",
+  "country": [
+    "IN"
+  ],
+  "summary": "Ride a cycle, motorbike or car from Central to the Marina and Mylapore, with deliveries or as a free ride",
+  "center": {
+    "lat": 13.0821,
+    "lon": 80.2745
+  },
+  "play": "https://ride-chennai.vercel.app/",
+  "links": [
+    {
+      "title": "Prabhat GP on X",
+      "url": "https://x.com/prabhat_pgp/status/2136459505118695570"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Chrisondesk",
+      "url": "https://x.com/Chrisondesk"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "bike",
+    "drive",
+    "missions"
+  ]
+}

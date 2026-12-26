@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "first-light-pallikaranai",
+  "checked": "2026-12-26",
+  "name": "First Light",
+  "place": "Pallikaranai Marsh, Chennai",
+  "country": [
+    "IN"
+  ],
+  "summary": "Walk the bank at sunrise, find 40 kinds of birds and photograph them for your field journal",
+  "center": {
+    "lat": 12.9377,
+    "lon": 80.2153
+  },
+  "play": "https://venkatchm.github.io/birdwatching/",
+  "links": [
+    {
+      "title": "venkatachalam on X",
+      "url": "https://x.com/venkatchm/status/2136574521075441679"
+    }
+  ],
+  "makers": [
+    {
+      "name": "venkatachalam",
+      "url": "https://x.com/venkatchm"
+    }
+  ],
+  "engine": "Babylon.js",
+  "ai": "GPT-6.3 Astra",
+  "source": {
+    "url": "https://github.com/venkatchm/birdwatching",
+    "licence": "no licence"
+  },
+  "data": [
+    "ESA WorldCover"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

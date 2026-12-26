@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "angkor-king-by-king",
+  "checked": "2026-12-26",
+  "name": "Angkor, king by king",
+  "place": "Angkor",
+  "country": [
+    "KH"
+  ],
+  "summary": "Walk or fly through Angkor and move the year from 800 to today. Each temple rises when its king built it",
+  "center": {
+    "lat": 13.4125,
+    "lon": 103.867
+  },
+  "play": "https://angkor-city.vercel.app/",
+  "links": [
+    {
+      "title": "Satvik Sinha on X",
+      "url": "https://x.com/SatvikSinh1572/status/2136448377512714323"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Satvik Sinha",
+      "url": "https://x.com/SatvikSinh1572"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "AWS Terrain Tiles",
+    "École française d'Extrême-Orient"
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "history"
+  ]
+}

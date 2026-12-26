@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "kandy-3d",
+  "checked": "2026-12-26",
+  "name": "Kandy, City in 3D",
+  "place": "Kandy",
+  "country": [
+    "LK"
+  ],
+  "summary": "Walk the streets around the clock tower and the Temple of the Tooth, or fly over Kandy Lake",
+  "center": {
+    "lat": 7.2931,
+    "lon": 80.635
+  },
+  "play": "https://kandy.keshangamage.com/",
+  "links": [
+    {
+      "title": "Keshan Gamage on X",
+      "url": "https://x.com/keshan_07/status/2133927588682961199"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Keshan Gamage",
+      "url": "https://x.com/keshan_07"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "GPT-6.3 Astra",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

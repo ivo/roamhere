@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "open-cambridge",
+  "checked": "2026-12-26",
+  "name": "Open Cambridge",
+  "place": "Cambridge",
+  "country": [
+    "US"
+  ],
+  "summary": "Walk or bike the whole street network, step into Harvard Square, and compare Central Square with 1916. Anyone can help correct a block",
+  "center": {
+    "lat": 42.3734,
+    "lon": -71.1189
+  },
+  "play": "https://burhanazeem.github.io/open-cambridge/walk.html",
+  "links": [
+    {
+      "title": "Burhan Azeem on X",
+      "url": "https://x.com/realBurhanAzeem/status/2136516721674481720"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Burhan Azeem",
+      "url": "https://x.com/realBurhanAzeem"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/burhanazeem/open-cambridge",
+    "licence": "MIT"
+  },
+  "data": [
+    "City of Cambridge open data"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "history"
+  ]
+}

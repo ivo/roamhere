@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "mana-hyderabad",
+  "checked": "2026-12-26",
+  "name": "Mana Hyderabad",
+  "place": "Hyderabad",
+  "country": [
+    "IN"
+  ],
+  "summary": "Follow the story from the gate of JNTUH, or roam the city on foot, by auto-rickshaw, motorbike, car and metro. People answer in Telugu",
+  "center": {
+    "lat": 17.4933,
+    "lon": 78.3915
+  },
+  "play": "https://playhyderabad.vercel.app/",
+  "links": [
+    {
+      "title": "nivesh.sol on X",
+      "url": "https://x.com/nickthelegend/status/2136446079831044112"
+    }
+  ],
+  "makers": [
+    {
+      "name": "nivesh.sol",
+      "url": "https://x.com/nickthelegend"
+    }
+  ],
+  "ai": "Claude Opus 5.6, GPT-6.3 Astra",
+  "data": [
+    "OpenStreetMap",
+    "Microsoft Building Footprints"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "transit",
+    "missions"
+  ]
+}

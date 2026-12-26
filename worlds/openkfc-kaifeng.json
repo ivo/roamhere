@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "openkfc-kaifeng",
+  "checked": "2026-12-26",
+  "name": "OpenKFC",
+  "place": "Kaifeng",
+  "country": [
+    "CN"
+  ],
+  "summary": "Walk or ride through the Song dynasty capital at 1:1 and take a boat on the Bian River. Mostly in Chinese, needs WebGPU",
+  "center": {
+    "lat": 34.7895,
+    "lon": 114.349
+  },
+  "play": "https://openkfc.vercel.app/",
+  "links": [
+    {
+      "title": "Comedian on X",
+      "url": "https://x.com/Comedian1926/status/2135771575643496575"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Comedian",
+      "url": "https://x.com/Comedian1926"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "AI agents, model not stated",
+  "source": {
+    "url": "https://github.com/Comedian1926/OpenKFC",
+    "licence": "MIT"
+  },
+  "data": [
+    "City plan from Meng Fanren's study of Northern Song Kaifeng",
+    "Dongjing meng hua lu"
+  ],
+  "tags": [
+    "walk",
+    "boat",
+    "missions",
+    "history"
+  ]
+}

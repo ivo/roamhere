@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "surfers-paradise-3d",
+  "checked": "2026-12-26",
+  "name": "Surfers Paradise",
+  "place": "Surfers Paradise, Gold Coast",
+  "country": [
+    "AU"
+  ],
+  "summary": "Walk the beach and Cavill Avenue, ride the G:link tram and take the lift up to the Q1 skydeck, by day or night",
+  "center": {
+    "lat": -28.0027,
+    "lon": 153.43
+  },
+  "play": "https://surfers.unsurf.sh/",
+  "links": [
+    {
+      "title": "Liam on X",
+      "url": "https://x.com/delevoper/status/2136400542708781332"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Liam",
+      "url": "https://x.com/delevoper"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Queensland Government"
+  ],
+  "tags": [
+    "walk",
+    "transit"
+  ]
+}

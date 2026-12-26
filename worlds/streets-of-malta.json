@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "streets-of-malta",
+  "checked": "2026-12-26",
+  "name": "Streets of Malta",
+  "place": "Malta",
+  "country": [
+    "MT"
+  ],
+  "summary": "Drive the streets of Malta at 1:1, get out and walk, and listen to the radio. An early version, needs a browser with WebGPU",
+  "center": {
+    "lat": 35.9,
+    "lon": 14.46
+  },
+  "play": "https://streetsofmalta.com/",
+  "links": [
+    {
+      "title": "Joey van Koningsbruggen on X",
+      "url": "https://x.com/Koningsbruggen/status/2136498550486012170"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Joey van Koningsbruggen",
+      "url": "https://x.com/Koningsbruggen"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Malta Planning Authority terrain model"
+  ],
+  "tags": [
+    "walk",
+    "drive"
+  ]
+}

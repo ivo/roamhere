@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "west-village-simulation",
+  "checked": "2026-12-26",
+  "name": "West Village Simulation",
+  "place": "West Village, New York",
+  "country": [
+    "US"
+  ],
+  "summary": "Start at Village Cigars on Christopher Street, walk the West Village and leap over the rooftops, or take the 1 train",
+  "center": {
+    "lat": 40.7338,
+    "lon": -74.0028
+  },
+  "play": "https://westvillagesimulation.com/",
+  "links": [
+    {
+      "title": "Jeff Barg on X",
+      "url": "https://x.com/jeffbarg/status/2136614624246014245"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jeff Barg",
+      "url": "https://x.com/jeffbarg"
+    }
+  ],
+  "tags": [
+    "walk",
+    "transit"
+  ]
+}

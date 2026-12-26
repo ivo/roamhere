@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "beograd-3d",
+  "checked": "2026-12-26",
+  "name": "Beograd u 3D",
+  "place": "Belgrade",
+  "country": [
+    "RS"
+  ],
+  "summary": "All 17 municipalities of Belgrade. Look at the city from above, or press Pešice and walk its streets",
+  "center": {
+    "lat": 44.8178,
+    "lon": 20.4569
+  },
+  "play": "https://www.bg3d.fun/",
+  "links": [
+    {
+      "title": "o0o0o0o on X",
+      "url": "https://x.com/KoronVirus/status/2136580908505534703"
+    }
+  ],
+  "makers": [
+    {
+      "name": "o0o0o0o",
+      "url": "https://x.com/KoronVirus"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "GEDTM30"
+  ],
+  "tags": [
+    "walk"
+  ]
+}
