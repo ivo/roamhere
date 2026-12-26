@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-around-cambridge",
+  "checked": "2026-12-26",
+  "name": "Ride Around Cambridge",
+  "place": "Cambridge",
+  "country": [
+    "GB"
+  ],
+  "kind": "city",
+  "summary": "Cycle down King’s Parade and through the whole city, or take a punt along the Cam",
+  "center": {
+    "lat": 52.2043,
+    "lon": 0.117
+  },
+  "play": "https://ridecambridge.com/",
+  "links": [
+    {
+      "title": "abdumajid on X",
+      "url": "https://x.com/abdumajid_3001/status/2136829364478067163"
+    },
+    {
+      "title": "How the game was made",
+      "url": "https://ridecambridge.com/story"
+    }
+  ],
+  "makers": [
+    {
+      "name": "abdumajid",
+      "url": "https://x.com/abdumajid_3001"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Environment Agency LiDAR"
+  ],
+  "tags": [
+    "bike",
+    "boat"
+  ]
+}

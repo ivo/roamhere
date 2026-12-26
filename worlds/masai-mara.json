@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "masai-mara",
+  "checked": "2026-12-26",
+  "name": "Masai Mara",
+  "place": "Masai Mara",
+  "country": [
+    "KE"
+  ],
+  "kind": "region",
+  "summary": "Drive a jeep across the savanna, look for the herds and wait for a river crossing",
+  "center": {
+    "lat": -1.49,
+    "lon": 35.144
+  },
+  "play": "https://ishita.space/masai-mara/",
+  "links": [
+    {
+      "title": "Ishita Jindal on X",
+      "url": "https://x.com/IshitaJindal17/status/2136615317577294108"
+    },
+    {
+      "title": "Masai Mara on GitHub",
+      "url": "https://github.com/ijindal1/masai-mara"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ishita Jindal",
+      "url": "https://x.com/IshitaJindal17"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "drive"
+  ]
+}

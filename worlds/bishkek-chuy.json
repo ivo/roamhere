@@ -8,12 +8,12 @@
     "KG"
   ],
   "kind": "district",
-  "summary": "Deliver food around Chuy Avenue and Erkindik Boulevard on foot, by bike or in a Camry, or just drive. In Russian",
+  "summary": "Deliver food around Chuy Avenue and Erkindik Boulevard on foot, by bike or in a Camry, or just drive",
   "center": {
     "lat": 42.8762,
     "lon": 74.6046
   },
-  "play": "https://arturinspector.github.io/",
+  "play": "https://play.carpal.kg/",
   "links": [
     {
       "title": "Suggestion on GitHub",

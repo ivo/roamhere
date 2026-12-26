@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "doha-by-bike",
+  "checked": "2026-12-26",
+  "name": "Doha by bike",
+  "place": "Doha",
+  "country": [
+    "QA"
+  ],
+  "kind": "city",
+  "summary": "Ride a bicycle or take a car along the Corniche, look for the sights or deliver parcels",
+  "center": {
+    "lat": 25.319,
+    "lon": 51.527
+  },
+  "play": "https://dohabybike.app/",
+  "links": [
+    {
+      "title": "VJ on X",
+      "url": "https://x.com/stacksatsvj/status/2136888965810790735"
+    }
+  ],
+  "makers": [
+    {
+      "name": "VJ",
+      "url": "https://x.com/stacksatsvj"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike",
+    "drive",
+    "missions"
+  ]
+}

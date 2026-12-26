@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "balade-royale",
+  "checked": "2026-12-26",
+  "name": "Balade Royale",
+  "place": "Versailles",
+  "country": [
+    "FR"
+  ],
+  "kind": "city",
+  "summary": "Ride a bike from the palace gates through the town, or row and go on horseback in the park",
+  "center": {
+    "lat": 48.8032,
+    "lon": 2.1266
+  },
+  "play": "https://www.baladeroyale.app/",
+  "links": [
+    {
+      "title": "Credits",
+      "url": "https://www.baladeroyale.app/credits.html"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "IGN"
+  ],
+  "tags": [
+    "bike",
+    "boat"
+  ]
+}

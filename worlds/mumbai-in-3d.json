@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "mumbai-in-3d",
+  "checked": "2026-12-26",
+  "name": "Mumbai in 3D",
+  "place": "Mumbai",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Start in front of the CSMT station and drive, ride or walk through the busy streets",
+  "center": {
+    "lat": 18.9398,
+    "lon": 72.8355
+  },
+  "play": "https://mumbai3d.pages.dev/",
+  "links": [
+    {
+      "title": "Sanskar on X",
+      "url": "https://x.com/AlexBerrnarddo/status/2136873907995148299"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sanskar",
+      "url": "https://x.com/AlexBerrnarddo"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Microsoft",
+    "Google",
+    "Copernicus",
+    "Mapillary"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "elfsteden-schaatsen",
+  "checked": "2026-12-26",
+  "name": "Elfsteden Schaatsen",
+  "place": "Friesland",
+  "country": [
+    "NL"
+  ],
+  "kind": "region",
+  "summary": "Skate past the eleven towns on frozen canals, against the clock or just for fun",
+  "center": {
+    "lat": 53.033,
+    "lon": 5.658
+  },
+  "play": "https://elfstedenschaatsen.xyz/",
+  "links": [
+    {
+      "title": "Gijs on X",
+      "url": "https://x.com/GijsCO_/status/2136897919588421958"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Gijs",
+      "url": "https://x.com/GijsCO_"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "Kadaster / PDOK",
+    "BAG",
+    "AHN"
+  ],
+  "tags": [
+    "missions"
+  ]
+}
