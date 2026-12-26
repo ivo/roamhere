@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "station-nijmegen",
+  "checked": "2026-12-26",
+  "name": "Station Nijmegen in 3D",
+  "place": "Nijmegen",
+  "country": [
+    "NL"
+  ],
+  "summary": "Walk through the rebuilt station, from the new west entrance to the platforms, on foot or in a wheelchair",
+  "center": {
+    "lat": 51.8433,
+    "lon": 5.8527
+  },
+  "play": "https://www.nieuwstationnijmegen.nl/",
+  "links": [
+    {
+      "title": "Suggestion on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/12"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Thijs Sondag",
+      "url": "https://www.linkedin.com/in/thijssondag/"
+    }
+  ],
+  "data": [
+    "ProRail flyover video",
+    "Dutch public maps"
+  ],
+  "tags": [
+    "walk"
+  ]
+}
