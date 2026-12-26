@@ -5,6 +5,7 @@
   "name": "Georgia Tech Simulator",
   "place": "Atlanta",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus, Tech Square and Midtown, with scooter, bike, old car and drone",
   "center": {
     "lat": 33.7756,

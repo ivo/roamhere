@@ -5,6 +5,7 @@
   "name": "UCSD Simulator",
   "place": "San Diego",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of UC San Diego in the style of an old GTA, with errands and a jetpack",
   "center": {
     "lat": 32.8801,

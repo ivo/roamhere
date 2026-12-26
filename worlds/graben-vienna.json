@@ -5,6 +5,7 @@
   "name": "Graben, Vienna",
   "place": "Vienna",
   "country": ["AT"],
+  "kind": "district",
   "summary": "Walk from the Graben to St. Stephen's Cathedral, the Opera and the Hofburg on a December evening",
   "center": {
     "lat": 48.2089,

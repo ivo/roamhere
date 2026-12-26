@@ -7,6 +7,7 @@
   "country": [
     "GB"
   ],
+  "kind": "city",
   "summary": "Walk the city centre and find 62 places, or play the comic shooter against a street gang",
   "center": {
     "lat": 52.4081,

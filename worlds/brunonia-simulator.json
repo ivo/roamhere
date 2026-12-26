@@ -5,6 +5,7 @@
   "name": "Brunonia Simulator",
   "place": "Providence",
   "country": ["US"],
+  "kind": "campus",
   "summary": "Brown University and College Hill, on foot or in the air",
   "center": {
     "lat": 41.8268,

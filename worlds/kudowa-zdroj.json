@@ -5,6 +5,7 @@
   "name": "Kudowa-Zdrój",
   "place": "Kudowa-Zdrój",
   "country": ["PL"],
+  "kind": "city",
   "summary": "144 km² around a spa town. The maker built it by voice, through an old Echo Dot",
   "center": {
     "lat": 50.442,

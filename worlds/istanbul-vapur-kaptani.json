@@ -7,6 +7,7 @@
   "country": [
     "TR"
   ],
+  "kind": "city",
   "summary": "Steer a ferry on the Bosphorus, on real routes or freely. In Turkish",
   "center": {
     "lat": 41.0335,

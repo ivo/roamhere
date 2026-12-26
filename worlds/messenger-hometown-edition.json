@@ -5,6 +5,7 @@
   "name": "Messenger: Hometown Edition",
   "place": "Chengalai",
   "country": ["IN"],
+  "kind": "city",
   "summary": "Delivery quests in a village in Kerala",
   "center": {
     "lat": 12.0632,

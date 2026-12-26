@@ -5,6 +5,7 @@
   "name": "Jadavpur University",
   "place": "Kolkata",
   "country": ["IN"],
+  "kind": "campus",
   "summary": "The campus on foot or by bike, with table tennis in the union room",
   "center": {
     "lat": 22.4989,

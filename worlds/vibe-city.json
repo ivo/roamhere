@@ -5,6 +5,7 @@
   "name": "Vibe City",
   "place": "Kolkata",
   "country": ["IN"],
+  "kind": "city",
   "summary": "Trams, metro, ferries, buses and jobs",
   "center": {
     "lat": 22.5726,

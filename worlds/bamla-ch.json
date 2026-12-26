@@ -5,6 +5,7 @@
   "name": "Bamla.ch",
   "place": "Bamlach",
   "country": ["DE"],
+  "kind": "city",
   "summary": "A village in the Markgräflerland, multiplayer",
   "center": {
     "lat": 47.7173,

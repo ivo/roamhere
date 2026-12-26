@@ -5,6 +5,7 @@
   "name": "Downtown St. Louis",
   "place": "St. Louis",
   "country": ["US"],
+  "kind": "city",
   "summary": "Downtown by car and on foot, with missions and weapons. A prototype",
   "center": {
     "lat": 38.627,

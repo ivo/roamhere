@@ -5,6 +5,7 @@
   "name": "Grand Theft Göteborg",
   "place": "Gothenburg",
   "country": ["SE"],
+  "kind": "city",
   "summary": "Small city game with trams and water",
   "center": {
     "lat": 57.7072,

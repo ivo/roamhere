@@ -5,6 +5,7 @@
   "name": "Shibuya Afterglow",
   "place": "Tokyo",
   "country": ["JP"],
+  "kind": "district",
   "summary": "Night drive in Shibuya",
   "center": {
     "lat": 35.6769,

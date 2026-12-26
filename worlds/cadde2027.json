@@ -5,6 +5,7 @@
   "name": "Cadde2027",
   "place": "Istanbul",
   "country": ["TR"],
+  "kind": "district",
   "summary": "Istanbul's Asian side from Bağdat Avenue to Kadıköy, Moda and Haydarpaşa station",
   "center": {
     "lat": 40.968,

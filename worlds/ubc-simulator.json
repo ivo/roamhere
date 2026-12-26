@@ -7,6 +7,7 @@
   "country": [
     "CA"
   ],
+  "kind": "campus",
   "summary": "The Point Grey campus at full scale, built from the open data of the university",
   "center": {
     "lat": 49.2606,

@@ -7,6 +7,7 @@
   "country": [
     "CN"
   ],
+  "kind": "city",
   "summary": "Walk or ride through the Song dynasty capital at 1:1 and take a boat on the Bian River. Mostly in Chinese, needs WebGPU",
   "center": {
     "lat": 34.7895,

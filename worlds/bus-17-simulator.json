@@ -5,6 +5,7 @@
   "name": "Bus 17 simulator",
   "place": "Grenoble",
   "country": ["FR"],
+  "kind": "city",
   "summary": "About fifty bus lines and five tram lines in one world",
   "center": {
     "lat": 45.1876,

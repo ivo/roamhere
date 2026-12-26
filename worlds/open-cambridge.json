@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "city",
   "summary": "Walk or bike the whole street network, step into Harvard Square, and compare Central Square with 1916. Anyone can help correct a block",
   "center": {
     "lat": 42.3734,

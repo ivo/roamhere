@@ -5,6 +5,7 @@
   "name": "Ride Bangalore",
   "place": "Bengaluru",
   "country": ["IN"],
+  "kind": "city",
   "summary": "Cycle beneath the metro on Mahatma Gandhi Road or pick a tree-lined street in Cubbon Park",
   "center": { "lat": 12.9754, "lon": 77.6065 },
   "play": "https://claude.ai/artifact/FXiHkP8YHNai5YCGENAKXa",

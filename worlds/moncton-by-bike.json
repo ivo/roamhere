@@ -7,6 +7,7 @@
   "country": [
     "CA"
   ],
+  "kind": "city",
   "summary": "Ride a bike down Main Street, along the river and through Centennial Park",
   "center": {
     "lat": 46.0878,

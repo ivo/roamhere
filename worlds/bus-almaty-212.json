@@ -5,6 +5,7 @@
   "name": "Bus Almaty 212",
   "place": "Almaty",
   "country": ["KZ"],
+  "kind": "city",
   "summary": "Bus simulator on real routes",
   "center": {
     "lat": 43.2364,

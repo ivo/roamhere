@@ -7,6 +7,7 @@
   "country": [
     "CA"
   ],
+  "kind": "city",
   "summary": "Ride a bike through the centre of Ottawa, on its real relief and in the season you like",
   "center": {
     "lat": 45.4211,

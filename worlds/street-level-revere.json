@@ -5,6 +5,7 @@
   "name": "Street Level",
   "place": "Revere, Massachusetts",
   "country": ["US"],
+  "kind": "city",
   "summary": "The coast and 3,931 real buildings by car",
   "center": {
     "lat": 42.4084,

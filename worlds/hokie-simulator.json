@@ -5,6 +5,7 @@
   "name": "Hokie Simulator",
   "place": "Blacksburg",
   "country": ["US"],
+  "kind": "campus",
   "summary": "Virginia Tech and Blacksburg on foot, by bike or on a scooter, with other players",
   "center": {
     "lat": 37.2284,

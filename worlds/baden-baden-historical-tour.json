@@ -5,6 +5,7 @@
   "name": "Historical City Tour",
   "place": "Baden-Baden",
   "country": ["DE"],
+  "kind": "city",
   "summary": "The spa town in 1821, 1848, 1869 and 1879, on foot or in flight",
   "center": {
     "lat": 48.7606,

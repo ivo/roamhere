@@ -5,6 +5,7 @@
   "name": "Lublin 3D Drive",
   "place": "Lublin",
   "country": ["PL"],
+  "kind": "city",
   "summary": "Driving on photorealistic map tiles",
   "center": {
     "lat": 51.2506,

@@ -5,6 +5,7 @@
   "name": "Imperial Simulator",
   "place": "London",
   "country": ["GB"],
+  "kind": "campus",
   "summary": "The South Kensington campus of Imperial College at full scale, with a lift up Queen’s Tower",
   "center": {
     "lat": 51.4988,

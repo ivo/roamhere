@@ -5,6 +5,7 @@
   "name": "Bama Simulator",
   "place": "Tuscaloosa",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of the University of Alabama, free or against the clock",
   "center": {
     "lat": 33.214,

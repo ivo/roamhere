@@ -5,6 +5,7 @@
   "name": "Ride a bike through New York",
   "place": "New York",
   "country": ["US"],
+  "kind": "city",
   "summary": "Land on a bike and ride anywhere in Manhattan",
   "center": {
     "lat": 40.758,

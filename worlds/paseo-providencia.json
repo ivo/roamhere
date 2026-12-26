@@ -5,6 +5,7 @@
   "name": "Paseo Providencia",
   "place": "Santiago",
   "country": ["CL"],
+  "kind": "district",
   "summary": "The district of Providencia in a VW Beetle, with jobs and night races",
   "center": {
     "lat": -33.4265,

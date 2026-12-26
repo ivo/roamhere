@@ -5,6 +5,7 @@
   "name": "RIVE 37 GT",
   "place": "Langeais",
   "country": ["FR"],
+  "kind": "city",
   "summary": "Drive through a town in the Loire Valley",
   "center": {
     "lat": 47.3239,

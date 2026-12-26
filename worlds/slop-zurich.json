@@ -7,6 +7,7 @@
   "country": [
     "CH"
   ],
+  "kind": "city",
   "summary": "Cycle along the lake at Utoquai, walk the inner city or take a cargo bike",
   "center": {
     "lat": 47.3655,

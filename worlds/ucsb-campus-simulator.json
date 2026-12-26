@@ -5,6 +5,7 @@
   "name": "UCSB Campus Simulator",
   "place": "Santa Barbara",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of UC Santa Barbara on the coast, built from public data",
   "center": {
     "lat": 34.414,

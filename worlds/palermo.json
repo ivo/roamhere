@@ -5,6 +5,7 @@
   "name": "Palermo",
   "place": "Palermo",
   "country": ["IT"],
+  "kind": "city",
   "summary": "Jobs on a scooter in the old town and at the port, or just ride around",
   "center": {
     "lat": 38.1157,

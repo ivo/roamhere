@@ -5,6 +5,7 @@
   "name": "Pilani Simulator",
   "place": "Pilani",
   "country": ["IN"],
+  "kind": "campus",
   "summary": "The BITS campus at full scale, on foot or by bike, with 109 places to find",
   "center": {
     "lat": 28.364,

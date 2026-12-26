@@ -7,6 +7,7 @@
   "country": [
     "TH"
   ],
+  "kind": "district",
   "summary": "Cycle through the Old Town, from Tha Phae Gate to Wat Phra Singh. Keys 1 to 6 jump to gates and temples",
   "center": {
     "lat": 18.7883,

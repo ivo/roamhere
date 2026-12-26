@@ -7,6 +7,7 @@
   "country": [
     "UZ"
   ],
+  "kind": "city",
   "summary": "Drive a taxi, take orders, stop at red lights and save up for a better car",
   "center": {
     "lat": 41.55,

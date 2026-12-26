@@ -5,6 +5,7 @@
   "name": "Islamabad Open World",
   "place": "Islamabad",
   "country": ["PK"],
+  "kind": "city",
   "summary": "Driving and exploration, also on phones",
   "center": {
     "lat": 33.6938,

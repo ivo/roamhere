@@ -5,6 +5,7 @@
   "name": "Afterglow",
   "place": "Mumbai",
   "country": ["IN"],
+  "kind": "city",
   "summary": "Drive along the waterfront at sunset",
   "center": {
     "lat": 19.055,

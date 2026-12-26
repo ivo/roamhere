@@ -5,6 +5,7 @@
   "name": "Forty Acres",
   "place": "Austin",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of UT Austin on foot or by scooter, with twelve white squirrels to find",
   "center": {
     "lat": 30.2849,

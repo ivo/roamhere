@@ -5,6 +5,7 @@
   "name": "UIUC Simulator",
   "place": "Urbana-Champaign",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of the University of Illinois at full scale, with the time and weather of today",
   "center": {
     "lat": 40.1074,

@@ -7,6 +7,7 @@
   "country": [
     "PL"
   ],
+  "kind": "city",
   "summary": "Walk the market square under today's real weather, or take a car, a bike or a jetpack",
   "center": {
     "lat": 51.5036,

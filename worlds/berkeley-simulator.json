@@ -5,6 +5,7 @@
   "name": "Berkeley Simulator",
   "place": "Berkeley",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus and the city around it, with a lift up the Campanile and a hike to the Big C",
   "center": {
     "lat": 37.8719,

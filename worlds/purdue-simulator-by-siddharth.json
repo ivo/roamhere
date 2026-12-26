@@ -5,6 +5,7 @@
   "name": "Purdue Simulator",
   "place": "West Lafayette",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The Purdue campus with a phone, missions and secret places",
   "center": {
     "lat": 40.4237,

@@ -7,6 +7,7 @@
   "country": [
     "AR"
   ],
+  "kind": "city",
   "summary": "Wave a rag, guide drivers into parking spots and ask for a tip, from La Boca to the Obelisco",
   "center": {
     "lat": -34.6385,

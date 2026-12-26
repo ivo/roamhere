@@ -7,6 +7,7 @@
   "country": [
     "PT"
   ],
+  "kind": "city",
   "summary": "Walk from Rossio up to Chiado or down to the river. Takes about a minute to load",
   "center": {
     "lat": 38.7139,

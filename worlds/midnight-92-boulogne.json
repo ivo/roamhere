@@ -7,6 +7,7 @@
   "country": [
     "FR"
   ],
+  "kind": "city",
   "summary": "Walk down Boulevard Jean Jaurès on a wet evening, catch a bus or take a car or a motorcycle",
   "center": {
     "lat": 48.8396,

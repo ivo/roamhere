@@ -5,6 +5,7 @@
   "name": "Higashiyama at Blue Hour",
   "place": "Kyoto",
   "country": ["JP"],
+  "kind": "district",
   "summary": "A walk after the rain, up to Kiyomizu-dera",
   "center": {
     "lat": 35.0116,

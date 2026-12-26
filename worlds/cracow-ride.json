@@ -7,6 +7,7 @@
   "country": [
     "PL"
   ],
+  "kind": "city",
   "summary": "Ride a bike, scooter or skateboard from the Main Square to Wawel, on twelve different days of the year",
   "center": {
     "lat": 50.0625,

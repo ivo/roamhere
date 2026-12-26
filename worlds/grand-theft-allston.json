@@ -5,6 +5,7 @@
   "name": "Grand Theft Allston",
   "place": "Boston",
   "country": ["US"],
+  "kind": "city",
   "summary": "Walk along Tremont Street, take a boat across Boston Harbor or fly over the Common in Peaceful Mode",
   "center": { "lat": 42.3563, "lon": -71.0623 },
   "play": "https://gta7.sebland.com/",

@@ -5,6 +5,7 @@
   "name": "Trudering open world",
   "place": "Munich-Trudering",
   "country": ["DE"],
+  "kind": "district",
   "summary": "A Munich district with surveyed buildings and trees",
   "center": {
     "lat": 48.1232,

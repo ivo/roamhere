@@ -5,6 +5,7 @@
   "name": "Naon City",
   "place": "Pordenone",
   "country": ["IT"],
+  "kind": "city",
   "summary": "The whole town, street by street, on foot, by car or by Vespa",
   "center": {
     "lat": 45.956,

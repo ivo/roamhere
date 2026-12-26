@@ -5,6 +5,7 @@
   "name": "Penn Simulator",
   "place": "Philadelphia",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The whole campus of the University of Pennsylvania at full scale, in the look of a PlayStation 2",
   "center": {
     "lat": 39.9522,

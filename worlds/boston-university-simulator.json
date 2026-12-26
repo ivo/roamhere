@@ -5,6 +5,7 @@
   "name": "Boston University Simulator",
   "place": "Boston",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The Charles River Campus through all seasons, from dawn to night",
   "center": {
     "lat": 42.3505,

@@ -5,6 +5,7 @@
   "name": "UofT World",
   "place": "Toronto",
   "country": ["CA"],
+  "kind": "campus",
   "summary": "The St. George campus of the University of Toronto at full scale, with other players and snowball fights",
   "center": {
     "lat": 43.6629,

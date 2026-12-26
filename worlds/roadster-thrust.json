@@ -5,6 +5,7 @@
   "name": "Roadster Thrust",
   "place": "Madrid",
   "country": ["ES"],
+  "kind": "city",
   "summary": "Stunt driving on the Gran Vía, in one HTML file",
   "center": {
     "lat": 40.4168,

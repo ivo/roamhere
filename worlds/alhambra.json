@@ -7,6 +7,7 @@
   "country": [
     "ES"
   ],
+  "kind": "site",
   "summary": "Fly over the hill as an eagle, or walk through the palaces as a cat",
   "center": {
     "lat": 37.1761,

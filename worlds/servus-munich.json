@@ -7,6 +7,7 @@
   "country": [
     "DE"
   ],
+  "kind": "city",
   "summary": "Walk around Marienplatz and watch the surfers at the Eisbach wave, or fly over the roofs",
   "center": {
     "lat": 48.1372,

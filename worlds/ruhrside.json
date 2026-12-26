@@ -5,6 +5,7 @@
   "name": "Ruhrside",
   "place": "Mülheim an der Ruhr",
   "country": ["DE"],
+  "kind": "city",
   "summary": "The whole city by foot, car, boat and plane, with mini-games",
   "center": {
     "lat": 51.4273,

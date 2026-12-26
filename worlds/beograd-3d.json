@@ -7,6 +7,7 @@
   "country": [
     "RS"
   ],
+  "kind": "city",
   "summary": "All 17 municipalities of Belgrade. Look at the city from above, or press Pešice and walk its streets",
   "center": {
     "lat": 44.8178,

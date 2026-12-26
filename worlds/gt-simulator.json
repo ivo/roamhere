@@ -5,6 +5,7 @@
   "name": "GT Simulator",
   "place": "Atlanta",
   "country": ["US"],
+  "kind": "campus",
   "summary": "Georgia Tech at full scale, on foot or in the Ramblin’ Wreck",
   "center": {
     "lat": 33.7756,

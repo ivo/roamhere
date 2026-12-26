@@ -7,6 +7,7 @@
   "country": [
     "IN"
   ],
+  "kind": "city",
   "summary": "Drive or cycle through the streets of Chennai, from Marina Beach to Chennai Central",
   "center": {
     "lat": 13.05,

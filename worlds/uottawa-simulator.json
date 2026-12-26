@@ -7,6 +7,7 @@
   "country": [
     "CA"
   ],
+  "kind": "campus",
   "summary": "The campus of the University of Ottawa on foot or by bike, with a game of tag",
   "center": {
     "lat": 45.4231,

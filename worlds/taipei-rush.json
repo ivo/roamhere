@@ -5,6 +5,7 @@
   "name": "Taipei Rush",
   "place": "Taipei",
   "country": ["TW"],
+  "kind": "city",
   "summary": "Scooter open world, formerly known as Taipei GTA",
   "center": {
     "lat": 25.0375,

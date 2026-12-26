@@ -5,6 +5,7 @@
   "name": "Procedural San Juan",
   "place": "San Juan",
   "country": ["PR"],
+  "kind": "city",
   "summary": "The city from public data, on foot, by car, by bicycle or in the air",
   "center": {
     "lat": 18.3842,

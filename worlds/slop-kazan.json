@@ -7,6 +7,7 @@
   "country": [
     "RU"
   ],
+  "kind": "city",
   "summary": "Drive a taxi towards the Kremlin, or walk, cycle and fly along the Kazanka",
   "center": {
     "lat": 55.7963,

@@ -7,6 +7,7 @@
   "country": [
     "MA"
   ],
+  "kind": "city",
   "summary": "Ride from the Hassan II Mosque to the Art Deco boulevards and find ten places",
   "center": {
     "lat": 33.5951,

@@ -5,6 +5,7 @@
   "name": "Michigan Simulator",
   "place": "Ann Arbor",
   "country": ["US"],
+  "kind": "campus",
   "summary": "Ann Arbor in the snow, from North Campus to the Big House, with a golf course",
   "center": {
     "lat": 42.278,

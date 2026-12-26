@@ -5,6 +5,7 @@
   "name": "Grand Tourer: Insular Peninsula",
   "place": "Manly Vale, Sydney",
   "country": ["AU"],
+  "kind": "district",
   "summary": "Split-screen driving for up to four players on the streets of the suburb",
   "center": {
     "lat": -33.7847,

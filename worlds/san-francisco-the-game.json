@@ -5,6 +5,7 @@
   "name": "San Francisco: The Game",
   "place": "San Francisco",
   "country": ["US"],
+  "kind": "city",
   "summary": "Climb buildings and drive cars",
   "center": {
     "lat": 37.7879,

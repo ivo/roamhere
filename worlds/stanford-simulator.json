@@ -5,6 +5,7 @@
   "name": "Stanford Simulator",
   "place": "Stanford",
   "country": ["US"],
+  "kind": "campus",
   "summary": "University campus on foot and by bike, from the Oval to Hoover Tower",
   "center": {
     "lat": 37.4292,

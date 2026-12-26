@@ -5,6 +5,7 @@
   "name": "Subotica 3D Explorer",
   "place": "Subotica",
   "country": ["RS"],
+  "kind": "city",
   "summary": "The square around City Hall on foot, refined from field photos",
   "center": {
     "lat": 46.1005,

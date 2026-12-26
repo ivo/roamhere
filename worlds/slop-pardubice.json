@@ -7,6 +7,7 @@
   "country": [
     "CZ"
   ],
+  "kind": "city",
   "summary": "Start on foot at the Green Gate and see the centre of a Czech town",
   "center": {
     "lat": 50.0379,

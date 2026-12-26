@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "campus",
   "summary": "The campus in Queens with eight sights",
   "center": {
     "lat": 40.7214,

@@ -7,6 +7,7 @@
   "country": [
     "CI"
   ],
+  "kind": "city",
   "summary": "Drive a taxi, motorbike or gbaka minibus through all ten communes of Abidjan, then take off and fly over the lagoon",
   "center": {
     "lat": 5.324,

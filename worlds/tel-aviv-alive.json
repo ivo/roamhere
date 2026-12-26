@@ -5,6 +5,7 @@
   "name": "Tel Aviv, Alive",
   "place": "Tel Aviv",
   "country": ["IL"],
+  "kind": "city",
   "summary": "Come down to Dizengoff Square as a person, a street cat, a crow or a cockroach",
   "center": {
     "lat": 32.078,

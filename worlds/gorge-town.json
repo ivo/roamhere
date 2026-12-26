@@ -5,6 +5,7 @@
   "name": "Gorge Town",
   "place": "Ithaca",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The Cornell campus building by building, with objectives and other players",
   "center": {
     "lat": 42.4534,

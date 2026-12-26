@@ -7,6 +7,7 @@
   "country": [
     "NZ"
   ],
+  "kind": "city",
   "summary": "Take on missions in the centre of Auckland, on foot or in any car",
   "center": {
     "lat": -36.8485,

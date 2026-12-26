@@ -5,6 +5,7 @@
   "name": "Cherwell Valley Motor Club",
   "place": "North Oxfordshire",
   "country": ["GB"],
+  "kind": "region",
   "summary": "Classic cars on village roads, with multiplayer races",
   "center": {
     "lat": 52.0602,

@@ -5,6 +5,7 @@
   "name": "worldhood",
   "place": "Helsinki and Tampere",
   "country": ["FI"],
+  "kind": "city",
   "summary": "Helsinki, Espoo and Tampere by car, bicycle and e-scooter, with a guide to add your own city",
   "center": {
     "lat": 60.168,

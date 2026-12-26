@@ -5,6 +5,7 @@
   "name": "Drive Thru MNL",
   "place": "Metro Manila",
   "country": ["PH"],
+  "kind": "city",
   "summary": "Low-poly driving game",
   "center": {
     "lat": 14.5904,

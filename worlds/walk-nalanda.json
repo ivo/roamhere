@@ -5,6 +5,7 @@
   "name": "Walk Nālandā",
   "place": "Rajgir",
   "country": ["IN"],
+  "kind": "site",
   "summary": "The old monastery university in the year 680, with sources for each building",
   "center": {
     "lat": 25.1357,

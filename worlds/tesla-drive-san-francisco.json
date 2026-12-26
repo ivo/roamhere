@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "city",
   "summary": "Drive a Model Y from Marina Boulevard through San Francisco at sunset",
   "center": {
     "lat": 37.8062,

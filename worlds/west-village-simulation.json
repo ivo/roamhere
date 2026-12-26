@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "district",
   "summary": "Start at Village Cigars on Christopher Street, walk the West Village and leap over the rooftops, or take the 1 train",
   "center": {
     "lat": 40.7338,

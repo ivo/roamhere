@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "city",
   "summary": "Walk along the platform, board a train and ride along or drive it yourself. Choose any line and station on the map",
   "center": {
     "lat": 40.7347,

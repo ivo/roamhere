@@ -5,6 +5,7 @@
   "name": "Altenburg.world",
   "place": "Altenburg",
   "country": ["DE"],
+  "kind": "city",
   "summary": "The Christmas market, the castle and the island zoo, now and in past centuries",
   "center": {
     "lat": 50.985,

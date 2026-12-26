@@ -5,6 +5,7 @@
   "name": "Block Shanghai",
   "place": "Shanghai",
   "country": ["CN"],
+  "kind": "city",
   "summary": "Block-style city with the real metro network",
   "center": {
     "lat": 31.2313,

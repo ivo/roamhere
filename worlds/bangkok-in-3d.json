@@ -7,6 +7,7 @@
   "country": [
     "TH"
   ],
+  "kind": "city",
   "summary": "Fly a jet-powered tuk-tuk over the whole city, from Wat Arun to the Skytrain at Siam, in sun, rain or storm",
   "center": {
     "lat": 13.7457,

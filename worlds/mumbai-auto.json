@@ -7,6 +7,7 @@
   "country": [
     "IN"
   ],
+  "kind": "district",
   "summary": "Drive an auto-rickshaw through Bandra West, pick people up and drop them off",
   "center": {
     "lat": 19.044,

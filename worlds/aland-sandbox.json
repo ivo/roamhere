@@ -5,6 +5,7 @@
   "name": "Åland Sandbox",
   "place": "Mariehamn",
   "country": ["FI"],
+  "kind": "city",
   "summary": "Mariehamn, Sviby and the archipelago by car, by scooter and on foot",
   "center": {
     "lat": 60.0973,

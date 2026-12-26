@@ -7,6 +7,7 @@
   "country": [
     "IR"
   ],
+  "kind": "city",
   "summary": "Drive around Azadi Square to Ekbatan, or walk and cycle there",
   "center": {
     "lat": 35.6997,

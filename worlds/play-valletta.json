@@ -5,6 +5,7 @@
   "name": "Play Valletta",
   "place": "Valletta",
   "country": ["MT"],
+  "kind": "city",
   "summary": "Free walk and guided routes",
   "center": {
     "lat": 35.899,

@@ -7,6 +7,7 @@
   "country": [
     "AU"
   ],
+  "kind": "city",
   "summary": "Walk, drive or fly through a New South Wales town that is being rebuilt block by block",
   "center": {
     "lat": -28.811,

@@ -7,6 +7,7 @@
   "country": [
     "NL"
   ],
+  "kind": "country",
   "summary": "Walk or drive down any street in the Netherlands, past every building, mill and church",
   "center": {
     "lat": 52.1326,

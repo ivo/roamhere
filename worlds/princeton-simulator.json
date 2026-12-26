@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "campus",
   "summary": "The Princeton campus on foot, by bike or in the air, alone or with others",
   "center": {
     "lat": 40.3431,

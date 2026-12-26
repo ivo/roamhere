@@ -5,6 +5,7 @@
   "name": "Up the Hill",
   "place": "Hamilton, New York",
   "country": ["US"],
+  "kind": "campus",
   "summary": "A walk through Colgate University in autumn, with 13 flames to light",
   "center": {
     "lat": 42.8178,

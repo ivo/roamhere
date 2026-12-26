@@ -5,6 +5,7 @@
   "name": "Grand Theft Auto: Vibe City",
   "place": "Singapore",
   "country": ["SG"],
+  "kind": "city",
   "summary": "The centre on foot, by car, by boat and in the air, with a story",
   "center": {
     "lat": 1.2868,

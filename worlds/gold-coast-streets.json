@@ -5,6 +5,7 @@
   "name": "Gold Coast Streets",
   "place": "Gold Coast",
   "country": ["AU"],
+  "kind": "city",
   "summary": "Surfers Paradise in detail, plus the wider coast",
   "center": {
     "lat": -28.0024,

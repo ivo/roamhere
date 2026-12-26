@@ -7,6 +7,7 @@
   "country": [
     "ES"
   ],
+  "kind": "city",
   "summary": "Fly over the city as a gull and land where you like",
   "center": {
     "lat": 43.3183,

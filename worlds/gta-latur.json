@@ -5,6 +5,7 @@
   "name": "GTA Latur",
   "place": "Latur",
   "country": ["IN"],
+  "kind": "city",
   "summary": "Drive an auto-rickshaw through the city",
   "center": {
     "lat": 18.3553,

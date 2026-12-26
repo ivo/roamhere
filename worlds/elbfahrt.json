@@ -5,6 +5,7 @@
   "name": "Elbfahrt",
   "place": "Hamburg",
   "country": ["DE"],
+  "kind": "city",
   "summary": "The city on foot, by car and on the water, with jobs and multiplayer for up to six",
   "center": {
     "lat": 53.5502,

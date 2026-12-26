@@ -5,6 +5,7 @@
   "name": "Luoyang City",
   "place": "Luoyang",
   "country": ["CN"],
+  "kind": "city",
   "summary": "City at 1:1. Contributors can claim tasks",
   "center": {
     "lat": 34.6197,

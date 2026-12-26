@@ -5,6 +5,7 @@
   "name": "Real World: New York City",
   "place": "New York",
   "country": ["US"],
+  "kind": "city",
   "summary": "All five boroughs on foot, by car, by subway and by bus",
   "center": {
     "lat": 40.758,

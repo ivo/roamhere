@@ -5,6 +5,7 @@
   "name": "Campus Walk",
   "place": "Baton Rouge",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The main campus of LSU on foot, by scooter or by bike, with the real walking times",
   "center": {
     "lat": 30.4133,

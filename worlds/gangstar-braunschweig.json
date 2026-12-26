@@ -5,6 +5,7 @@
   "name": "Gangstar Braunschweig",
   "place": "Braunschweig",
   "country": ["DE"],
+  "kind": "city",
   "summary": "The Oker island by car and on foot, with lions to find",
   "center": {
     "lat": 52.2647,

@@ -7,6 +7,7 @@
   "country": [
     "SG"
   ],
+  "kind": "city",
   "summary": "Cycle through Chinatown, sit on the top deck of a bus or fly over Marina Bay, by day and night",
   "center": {
     "lat": 1.2809,

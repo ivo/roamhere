@@ -5,6 +5,7 @@
   "name": "Pune Open City",
   "place": "Pune",
   "country": ["IN"],
+  "kind": "city",
   "summary": "Central Pune with traffic and monsoon",
   "center": {
     "lat": 18.5214,

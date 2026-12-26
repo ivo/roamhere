@@ -5,6 +5,7 @@
   "name": "LA TwoPointFive",
   "place": "Los Angeles",
   "country": ["US"],
+  "kind": "region",
   "summary": "All of Los Angeles County in the look of a 1993 shooter, without enemies",
   "center": {
     "lat": 34.048,

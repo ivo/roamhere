@@ -5,6 +5,7 @@
   "name": "Neon Strip",
   "place": "Las Vegas",
   "country": ["US"],
+  "kind": "district",
   "summary": "One block of the Strip around the lake, on foot and by car",
   "center": {
     "lat": 36.1126,

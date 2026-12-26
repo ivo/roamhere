@@ -5,6 +5,7 @@
   "name": "Street Stories: Kochi",
   "place": "Kochi",
   "country": ["IN"],
+  "kind": "district",
   "summary": "Fort Kochi and Mattancherry on foot, on the last day of the year",
   "center": {
     "lat": 9.9658,

@@ -5,6 +5,7 @@
   "name": "Santa Sleigh Delivery",
   "place": "Winnipeg",
   "country": ["CA"],
+  "kind": "city",
   "summary": "Winter delivery game, on the road and in the air",
   "center": {
     "lat": 49.8955,

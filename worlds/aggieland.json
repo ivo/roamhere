@@ -5,6 +5,7 @@
   "name": "Aggieland",
   "place": "College Station",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of Texas A&M University with Kyle Field, on foot, on a scooter or in the air",
   "center": {
     "lat": 30.6187,

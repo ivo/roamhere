@@ -5,6 +5,7 @@
   "name": "Late for Class",
   "place": "Urbana-Champaign",
   "country": ["US"],
+  "kind": "campus",
   "summary": "Skate across the University of Illinois campus. Race the clock to class or explore at your own pace in Free Roam",
   "center": { "lat": 40.1074, "lon": -88.2272 },
   "play": "https://lateforclassgame.com/",

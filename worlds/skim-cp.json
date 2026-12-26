@@ -5,6 +5,7 @@
   "name": "Skim CP",
   "place": "New Delhi",
   "country": ["IN"],
+  "kind": "district",
   "summary": "Wingsuit flights and walks at Connaught Place",
   "center": {
     "lat": 28.6139,

@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "city",
   "summary": "You are a cat. Climb out of the window and roam all five boroughs over fire escapes and streets, alone or with friends",
   "center": {
     "lat": 40.7128,

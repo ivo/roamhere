@@ -7,6 +7,7 @@
   "country": [
     "CA"
   ],
+  "kind": "city",
   "summary": "Cycle, walk, drive or fly from the lake to Eglinton, or ride the streetcar and the subway",
   "center": {
     "lat": 43.6437,

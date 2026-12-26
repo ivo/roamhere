@@ -7,6 +7,7 @@
   "country": [
     "SG"
   ],
+  "kind": "city",
   "summary": "Drive a city bus on eight real routes, or roam the centre freely by bus and on foot",
   "center": {
     "lat": 1.3031,

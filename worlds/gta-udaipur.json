@@ -5,6 +5,7 @@
   "name": "GTA Udaipur",
   "place": "Udaipur",
   "country": ["IN"],
+  "kind": "city",
   "summary": "The whole city at full size",
   "center": {
     "lat": 24.5787,

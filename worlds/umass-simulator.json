@@ -5,6 +5,7 @@
   "name": "UMass Simulator",
   "place": "Amherst",
   "country": ["US"],
+  "kind": "campus",
   "summary": "An autumn trip through the campus of UMass and the centre of Amherst, on foot or by bike",
   "center": {
     "lat": 42.3868,

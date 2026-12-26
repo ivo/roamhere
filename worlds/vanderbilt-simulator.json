@@ -5,6 +5,7 @@
   "name": "Vanderbilt Simulator",
   "place": "Nashville",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of Vanderbilt University, with side quests",
   "center": {
     "lat": 36.1447,

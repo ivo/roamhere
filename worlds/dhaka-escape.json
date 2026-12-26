@@ -5,6 +5,7 @@
   "name": "Dhaka Escape",
   "place": "Dhaka",
   "country": ["BD"],
+  "kind": "city",
   "summary": "Co-op survival on the streets of all of Dhaka",
   "center": {
     "lat": 23.7644,

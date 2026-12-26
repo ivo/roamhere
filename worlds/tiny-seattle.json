@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "city",
   "summary": "Pick a spot on the map and fly over the city as an eagle, or race scooters across the University of Washington campus",
   "center": {
     "lat": 47.6097,

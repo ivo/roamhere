@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "campus",
   "summary": "A day at the University of Florida, on foot or on a moped, with a ball to throw on the plaza",
   "center": {
     "lat": 29.6436,

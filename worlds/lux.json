@@ -5,6 +5,7 @@
   "name": "LUX",
   "place": "Luxembourg City",
   "country": ["LU"],
+  "kind": "city",
   "summary": "The city with its gorges and staircases",
   "center": {
     "lat": 49.6098,

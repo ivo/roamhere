@@ -7,6 +7,7 @@
   "country": [
     "DE"
   ],
+  "kind": "city",
   "summary": "Walk the snowy lanes around the Plönlein on a winter evening",
   "center": {
     "lat": 49.3747,

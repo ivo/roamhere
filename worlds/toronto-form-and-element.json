@@ -7,6 +7,7 @@
   "country": [
     "CA"
   ],
+  "kind": "city",
   "summary": "Pick a corner on the map of Toronto and walk from there, by day or by night",
   "center": {
     "lat": 43.6525,

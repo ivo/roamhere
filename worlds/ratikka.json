@@ -5,6 +5,7 @@
   "name": "Ratikka",
   "place": "Helsinki",
   "country": ["FI"],
+  "kind": "city",
   "summary": "Tram, metro and train simulator with real timetables. You can get off and walk",
   "center": {
     "lat": 60.1666,

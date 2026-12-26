@@ -5,6 +5,7 @@
   "name": "Slop New York",
   "place": "New York",
   "country": ["US"],
+  "kind": "city",
   "summary": "Manhattan by foot, car, bicycle and helicopter. The base for many other cities",
   "center": {
     "lat": 40.758,

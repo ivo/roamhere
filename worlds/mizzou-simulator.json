@@ -5,6 +5,7 @@
   "name": "Mizzou Simulator",
   "place": "Columbia, Missouri",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The University of Missouri and the centre of Columbia, in the ink style of a comic",
   "center": {
     "lat": 38.9404,

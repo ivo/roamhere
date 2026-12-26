@@ -5,6 +5,7 @@
   "name": "Yale Simulator",
   "place": "New Haven",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The Yale campus on foot, by bike or in the air, with 38 places to find",
   "center": {
     "lat": 41.3163,

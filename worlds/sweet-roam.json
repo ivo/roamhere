@@ -5,6 +5,7 @@
   "name": "Sweet Roam",
   "place": "Seoul",
   "country": ["KR"],
+  "kind": "district",
   "summary": "Walk between the hanok alleys of Bukchon and Gwanghwamun, in the light and weather of Seoul right now",
   "center": {
     "lat": 37.5833,

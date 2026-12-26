@@ -5,6 +5,7 @@
   "name": "Crosstown",
   "place": "New York",
   "country": ["US"],
+  "kind": "city",
   "summary": "Drive, fly and walk through Manhattan, from the Flatiron to Harlem. Early preview",
   "center": {
     "lat": 40.758,

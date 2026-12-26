@@ -5,6 +5,7 @@
   "name": "Chicago Streets",
   "place": "Chicago",
   "country": ["US"],
+  "kind": "city",
   "summary": "Downtown as a toy diorama",
   "center": {
     "lat": 41.8756,

@@ -5,6 +5,7 @@
   "name": "The Quad",
   "place": "Urbana-Champaign",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of the University of Illinois with other players",
   "center": {
     "lat": 40.1074,

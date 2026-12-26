@@ -5,6 +5,7 @@
   "name": "Ba Son 3D",
   "place": "Ho Chi Minh City",
   "country": ["VN"],
+  "kind": "district",
   "summary": "Two kilometres around Ba Son Bridge, on foot or in flight",
   "center": {
     "lat": 10.787,

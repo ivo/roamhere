@@ -7,6 +7,7 @@
   "country": [
     "AT"
   ],
+  "kind": "city",
   "summary": "Explore all of Vienna on foot, by car, tram, boat or helicopter, with a story in German",
   "center": {
     "lat": 48.203,

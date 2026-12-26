@@ -5,6 +5,7 @@
   "name": "Manifest",
   "place": "New York",
   "country": ["US"],
+  "kind": "city",
   "summary": "Ride a fixed-gear bike through Manhattan, Brooklyn and Queens. Pick your own route, deliver parcels or race down Broadway",
   "center": { "lat": 40.77344, "lon": -73.98221 },
   "play": "https://ktc.rfne.org/",

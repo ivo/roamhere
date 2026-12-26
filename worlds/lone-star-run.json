@@ -5,6 +5,7 @@
   "name": "Lone Star Run",
   "place": "Austin",
   "country": ["US"],
+  "kind": "city",
   "summary": "Downtown on foot and by car, with missions",
   "center": {
     "lat": 30.2649,

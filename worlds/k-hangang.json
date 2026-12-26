@@ -5,6 +5,7 @@
   "name": "K-Hangang",
   "place": "Seoul",
   "country": ["KR"],
+  "kind": "site",
   "summary": "Shared walk in Yeouido Hangang Park",
   "center": {
     "lat": 37.5667,

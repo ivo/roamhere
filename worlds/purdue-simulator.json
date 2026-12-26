@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "campus",
   "summary": "The Purdue campus in the weather of today, with tasks for the first night",
   "center": {
     "lat": 40.4237,

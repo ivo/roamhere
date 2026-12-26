@@ -7,6 +7,7 @@
   "country": [
     "IL"
   ],
+  "kind": "city",
   "summary": "Deliver food by scooter against the clock, with traffic, police and grumpy pedestrians, or explore on foot",
   "center": {
     "lat": 32.0745,

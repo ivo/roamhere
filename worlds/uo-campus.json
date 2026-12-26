@@ -5,6 +5,7 @@
   "name": "UO Campus",
   "place": "Eugene",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The University of Oregon and its street trees, on foot, by bike, by scooter or in the air",
   "center": {
     "lat": 44.0448,

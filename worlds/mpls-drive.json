@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "city",
   "summary": "Pick up riders, run orders and race along the parkways, or just drive",
   "center": {
     "lat": 44.9778,

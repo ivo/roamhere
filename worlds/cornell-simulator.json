@@ -5,6 +5,7 @@
   "name": "Cornell Simulator",
   "place": "Ithaca",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The Cornell campus with McGraw Tower, the gorges and a tray for the snowy slope",
   "center": {
     "lat": 42.4534,

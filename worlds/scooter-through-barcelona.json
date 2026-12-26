@@ -7,6 +7,7 @@
   "country": [
     "ES"
   ],
+  "kind": "city",
   "summary": "Explore Barcelona by scooter, bike or car or on foot, between the ring roads and the sea",
   "center": {
     "lat": 41.3822,

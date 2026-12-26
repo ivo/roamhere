@@ -5,6 +5,7 @@
   "name": "USC Simulator",
   "place": "Los Angeles",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of the University of Southern California, on foot or on an electric scooter",
   "center": {
     "lat": 34.0224,

@@ -5,6 +5,7 @@
   "name": "Khokana Village Atlas",
   "place": "Khokana",
   "country": ["NP"],
+  "kind": "city",
   "summary": "The historic centre on foot, with a temple and an oil workshop",
   "center": {
     "lat": 27.6358,

@@ -5,6 +5,7 @@
   "name": "Georgetown Simulator",
   "place": "Washington",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The Georgetown campus with the clock tower of Healy Hall and the Exorcist Steps",
   "center": {
     "lat": 38.9076,

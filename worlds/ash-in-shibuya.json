@@ -5,6 +5,7 @@
   "name": "Ash in Shibuya",
   "place": "Shibuya, Tokyo",
   "country": ["JP"],
+  "kind": "district",
   "summary": "Cross the street with the crowds at Shibuya Scramble, explore on foot, race through the streets or take the train to Shinsen",
   "center": { "lat": 35.6595, "lon": 139.70056 },
   "play": "https://ash-in-shibuya.vercel.app/",

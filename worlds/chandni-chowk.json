@@ -5,6 +5,7 @@
   "name": "Cycling through Chandni Chowk",
   "place": "Chandni Chowk, Delhi",
   "country": ["IN"],
+  "kind": "district",
   "summary": "Ride through Old Delhi as day turns to night and ring your bell to get past a cow",
   "center": { "lat": 28.65124, "lon": 77.22912 },
   "play": "https://claude.ai/artifact/F83rhFHoZC4Ley8QqRsowg",

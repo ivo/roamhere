@@ -5,6 +5,7 @@
   "name": "Bike Lisbon",
   "place": "Lisbon",
   "country": ["PT"],
+  "kind": "city",
   "summary": "Ride a share bike over the hills of central Lisbon and along the river in Belém",
   "center": {
     "lat": 38.7076,

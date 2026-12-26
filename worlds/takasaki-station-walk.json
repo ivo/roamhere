@@ -7,6 +7,7 @@
   "country": [
     "JP"
   ],
+  "kind": "site",
   "summary": "Walk the station deck and the bus terminal as yourself or as a cat-shaped daruma",
   "center": {
     "lat": 36.3224,

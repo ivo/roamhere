@@ -7,6 +7,7 @@
   "country": [
     "PL"
   ],
+  "kind": "city",
   "summary": "Swing between the towers around the Palace of Culture, or run through the streets",
   "center": {
     "lat": 52.2318,

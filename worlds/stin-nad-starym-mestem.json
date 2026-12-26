@@ -5,6 +5,7 @@
   "name": "Stín nad Starým Městem",
   "place": "Prague",
   "country": ["CZ"],
+  "kind": "city",
   "summary": "Tailing game in a replica of central Prague. Demo, also on phones",
   "center": {
     "lat": 50.0875,

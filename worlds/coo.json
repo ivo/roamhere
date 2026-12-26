@@ -5,6 +5,7 @@
   "name": "COO",
   "place": "Toronto",
   "country": ["CA"],
+  "kind": "city",
   "summary": "Play a pigeon over downtown Toronto",
   "center": {
     "lat": 43.6535,

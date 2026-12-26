@@ -5,6 +5,7 @@
   "name": "Bay Run",
   "place": "San Francisco",
   "country": ["US"],
+  "kind": "city",
   "summary": "Explore on foot or by car",
   "center": {
     "lat": 37.7879,

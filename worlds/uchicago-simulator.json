@@ -5,6 +5,7 @@
   "name": "UChicago Simulator",
   "place": "Chicago",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The University of Chicago and Hyde Park, on foot or by bike, with 142 places to find",
   "center": {
     "lat": 41.7886,

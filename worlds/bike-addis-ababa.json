@@ -5,6 +5,7 @@
   "name": "Bike Addis Ababa",
   "place": "Addis Ababa",
   "country": ["ET"],
+  "kind": "city",
   "summary": "Ride a motorbike or a bicycle along Bole Road, from Meskel Square to the airport",
   "center": {
     "lat": 9.0107,

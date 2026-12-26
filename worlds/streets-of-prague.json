@@ -5,6 +5,7 @@
   "name": "Streets of Prague",
   "place": "Prague",
   "country": ["CZ"],
+  "kind": "city",
   "summary": "Explore Prague on foot, by car, tram or metro. Choose first or third person on the start screen for eye level",
   "center": {
     "lat": 50.087,

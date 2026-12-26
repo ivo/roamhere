@@ -7,6 +7,7 @@
   "country": [
     "NL"
   ],
+  "kind": "city",
   "summary": "Drive, cycle, sail or paraglide in the city centre of Groningen, built from open data",
   "center": {
     "lat": 53.2194,

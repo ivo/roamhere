@@ -5,6 +5,7 @@
   "name": "UT Dallas Simulator",
   "place": "Richardson",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus and the area around it, on foot, by bike, on a skateboard or in the air",
   "center": {
     "lat": 32.9858,

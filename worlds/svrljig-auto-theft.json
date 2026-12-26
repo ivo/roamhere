@@ -5,6 +5,7 @@
   "name": "Svrljig Auto Theft",
   "place": "Svrljig",
   "country": ["RS"],
+  "kind": "city",
   "summary": "The whole town, street by street, with missions",
   "center": {
     "lat": 43.414,

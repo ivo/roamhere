@@ -5,6 +5,7 @@
   "name": "Yamanote Train Simulator",
   "place": "Tokyo",
   "country": ["JP"],
+  "kind": "city",
   "summary": "Drive an E235 train on Tokyo’s Yamanote Line. Start at any of 30 stations and follow the fixed loop in either direction",
   "center": { "lat": 35.6896, "lon": 139.7006 },
   "play": "https://yamanotetrainsim.z11.web.core.windows.net/",

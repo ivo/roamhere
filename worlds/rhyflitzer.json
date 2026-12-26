@@ -5,6 +5,7 @@
   "name": "Rhyflitzer",
   "place": "Hochrhein (Bad Säckingen, Stein)",
   "country": ["DE", "CH"],
+  "kind": "region",
   "summary": "Arcade racer through towns on both banks of the Rhine",
   "center": {
     "lat": 47.553,

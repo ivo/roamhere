@@ -5,6 +5,7 @@
   "name": "GT Vigo",
   "place": "Vigo",
   "country": ["ES"],
+  "kind": "city",
   "summary": "City and estuary with ships, ferries and missions",
   "center": {
     "lat": 42.1986,

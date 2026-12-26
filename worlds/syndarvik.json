@@ -5,6 +5,7 @@
   "name": "Sýndarvík",
   "place": "Reykjavík",
   "country": ["IS"],
+  "kind": "city",
   "summary": "The capital area by car, boat, plane and helicopter, and on foot",
   "center": {
     "lat": 64.1466,

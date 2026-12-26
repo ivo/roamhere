@@ -7,6 +7,7 @@
   "country": [
     "GB"
   ],
+  "kind": "city",
   "summary": "Ride a hire bike through the city centre past trams and red-brick buildings, by day or night. Find eight stops or just cruise",
   "center": {
     "lat": 53.478,

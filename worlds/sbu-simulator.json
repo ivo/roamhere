@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "campus",
   "summary": "The West Campus of Stony Brook University on foot, by scooter or in the air",
   "center": {
     "lat": 40.9126,

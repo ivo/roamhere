@@ -7,6 +7,7 @@
   "country": [
     "VN"
   ],
+  "kind": "city",
   "summary": "Walk, ride a scooter or drive through Ho Chi Minh City with its real shops, current time and weather",
   "center": {
     "lat": 10.7798,

@@ -7,6 +7,7 @@
   "country": [
     "ZW"
   ],
+  "kind": "city",
   "summary": "Drive a kombi and pick up passengers, walk past the street vendors or fly over the city",
   "center": {
     "lat": -17.8292,

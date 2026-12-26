@@ -5,6 +5,7 @@
   "name": "Sete Colinas",
   "place": "Lisbon",
   "country": ["PT"],
+  "kind": "city",
   "summary": "Full-size Lisbon by car and on foot, with live Portuguese radio. The first visit loads about 300 MB",
   "center": {
     "lat": 38.7078,

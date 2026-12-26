@@ -7,6 +7,7 @@
   "country": [
     "IN"
   ],
+  "kind": "city",
   "summary": "Plan a metro trip, then walk the streets or drive an auto past Vidhana Soudha and Lalbagh",
   "center": {
     "lat": 12.9796,

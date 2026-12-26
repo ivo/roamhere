@@ -5,6 +5,7 @@
   "name": "Tokyo Taxi",
   "place": "Tokyo",
   "country": ["JP"],
+  "kind": "city",
   "summary": "Taxi shifts or free roam on surveyed city data",
   "center": {
     "lat": 35.6769,

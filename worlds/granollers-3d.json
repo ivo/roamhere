@@ -7,6 +7,7 @@
   "country": [
     "ES"
   ],
+  "kind": "city",
   "summary": "The portfolio of a developer as a town. Visit the office first, then walk through the streets and find 8 secrets",
   "center": {
     "lat": 41.6081,

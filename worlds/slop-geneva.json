@@ -7,6 +7,7 @@
   "country": [
     "CH"
   ],
+  "kind": "city",
   "summary": "Cycle over the Pont du Mont-Blanc, with trams on the real timetable",
   "center": {
     "lat": 46.2059,

@@ -7,6 +7,7 @@
   "country": [
     "DE"
   ],
+  "kind": "site",
   "summary": "Walk across the Oktoberfest on the Theresienwiese, by day or at night",
   "center": {
     "lat": 48.1314,

@@ -5,6 +5,7 @@
   "name": "Hood Sandbox",
   "place": "Atlanta",
   "country": ["US"],
+  "kind": "city",
   "summary": "Metro Atlanta on foot and by car",
   "center": {
     "lat": 33.7545,

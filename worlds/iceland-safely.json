@@ -5,6 +5,7 @@
   "name": "Iceland, safely",
   "place": "Iceland (whole country)",
   "country": ["IS"],
+  "kind": "country",
   "summary": "Take a hire car anywhere in Iceland at true scale. You’ll need a computer with a keyboard",
   "center": {
     "lat": 64.9631,

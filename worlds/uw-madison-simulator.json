@@ -5,6 +5,7 @@
   "name": "UW–Madison Simulator",
   "place": "Madison",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The University of Wisconsin in the snow, on foot, by bike or with a jetpack",
   "center": {
     "lat": 43.0766,

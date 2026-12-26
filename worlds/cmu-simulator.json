@@ -5,6 +5,7 @@
   "name": "CMU Simulator",
   "place": "Pittsburgh",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of Carnegie Mellon University, with a fence to paint and a buggy to push",
   "center": {
     "lat": 40.4433,

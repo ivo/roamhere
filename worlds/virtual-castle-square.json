@@ -5,6 +5,7 @@
   "name": "Virtual Castle Square",
   "place": "Warsaw",
   "country": ["PL"],
+  "kind": "site",
   "summary": "Castle Square on a winter evening, on foot, with a story and shared walks",
   "center": {
     "lat": 52.2477,

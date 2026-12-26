@@ -5,6 +5,7 @@
   "name": "EIU Campus Walk",
   "place": "Charleston, Illinois",
   "country": ["US"],
+  "kind": "campus",
   "summary": "Eastern Illinois University on foot, by bike or on a skateboard, with the history of its buildings",
   "center": {
     "lat": 39.4818,

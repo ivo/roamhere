@@ -5,6 +5,7 @@
   "name": "MIT Simulator",
   "place": "Cambridge",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus at full scale, with the Infinite Corridor, the Great Dome and the Harvard Bridge",
   "center": {
     "lat": 42.3601,

@@ -5,6 +5,7 @@
   "name": "McGill Simulator",
   "place": "Montréal",
   "country": ["CA"],
+  "kind": "campus",
   "summary": "A winter evening at McGill University, with snowball fights and 88 places to find",
   "center": {
     "lat": 45.5048,

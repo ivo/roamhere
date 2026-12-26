@@ -5,6 +5,7 @@
   "name": "PKU Simulator 燕园情",
   "place": "Beijing",
   "country": ["CN"],
+  "kind": "campus",
   "summary": "The campus of Peking University around Weiming Lake, made by students and former students",
   "center": {
     "lat": 39.9928,

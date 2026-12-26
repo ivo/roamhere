@@ -5,6 +5,7 @@
   "name": "Caltech Explorer",
   "place": "Pasadena, California",
   "country": ["US"],
+  "kind": "campus",
   "summary": "Walk, cycle, drive or fly over the Caltech campus as a beaver",
   "center": {
     "lat": 34.1377,

@@ -5,6 +5,7 @@
   "name": "Ride Around SF",
   "place": "San Francisco",
   "country": ["US"],
+  "kind": "city",
   "summary": "Ride an electric scooter down Lombard Street or hop off and explore San Francisco on foot",
   "center": { "lat": 37.8021, "lon": -122.4195 },
   "play": "https://ridearoundsf.com/",

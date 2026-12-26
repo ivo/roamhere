@@ -5,6 +5,7 @@
   "name": "Carleton Campus Simulator",
   "place": "Ottawa",
   "country": ["CA"],
+  "kind": "campus",
   "summary": "The campus of Carleton University, with buildings that you can enter",
   "center": {
     "lat": 45.3876,

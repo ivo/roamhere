@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "city",
   "summary": "Drive a pickup through Austin, where the buildings are measured by laser scan and an invented radio station plays",
   "center": {
     "lat": 30.261,

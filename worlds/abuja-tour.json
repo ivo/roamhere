@@ -7,6 +7,7 @@
   "country": [
     "NG"
   ],
+  "kind": "city",
   "summary": "Take a green taxi past Aso Rock, or walk, cycle and fly through the city",
   "center": {
     "lat": 9.0579,

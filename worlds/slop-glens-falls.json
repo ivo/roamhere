@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "city",
   "summary": "Drive, cycle or walk through a small New York town that is inspired by 1993",
   "center": {
     "lat": 43.3095,

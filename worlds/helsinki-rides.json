@@ -5,6 +5,7 @@
   "name": "Helsinki Rides",
   "place": "Helsinki",
   "country": ["FI"],
+  "kind": "city",
   "summary": "Central Helsinki on foot and by car",
   "center": {
     "lat": 60.1666,

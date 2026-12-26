@@ -5,6 +5,7 @@
   "name": "Bejaurr",
   "place": "Seria",
   "country": ["BN"],
+  "kind": "region",
   "summary": "The coast road from Seria to Jerudong by car",
   "center": {
     "lat": 4.6064,

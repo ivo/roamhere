@@ -7,6 +7,7 @@
   "country": [
     "MT"
   ],
+  "kind": "country",
   "summary": "Drive the streets of Malta at 1:1, get out and walk, and listen to the radio. An early version, needs a browser with WebGPU",
   "center": {
     "lat": 35.9,

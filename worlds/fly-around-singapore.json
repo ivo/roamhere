@@ -7,6 +7,7 @@
   "country": [
     "SG"
   ],
+  "kind": "city",
   "summary": "Walk or fly around the whole of Singapore, from Marina Bay to Changi Airport",
   "center": {
     "lat": 1.2836,

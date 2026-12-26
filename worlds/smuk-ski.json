@@ -8,6 +8,7 @@
     "SI",
     "AT"
   ],
+  "kind": "region",
   "summary": "Ski real runs in 37 ski areas, in the weather that each one has now",
   "center": {
     "lat": 46.2994,

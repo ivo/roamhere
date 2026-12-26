@@ -5,6 +5,7 @@
   "name": "Kentucky State University 3D Campus",
   "place": "Frankfort, Kentucky",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus in flight or on foot, with routes between buildings",
   "center": {
     "lat": 38.2004,

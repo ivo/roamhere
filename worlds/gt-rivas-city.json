@@ -5,6 +5,7 @@
   "name": "GT: Rivas City",
   "place": "Rivas-Vaciamadrid",
   "country": ["ES"],
+  "kind": "city",
   "summary": "On foot and by car, alone or together",
   "center": {
     "lat": 40.3536,

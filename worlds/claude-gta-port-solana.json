@@ -5,6 +5,7 @@
   "name": "Claude GTA (Port Solana)",
   "place": "Miami",
   "country": ["US"],
+  "kind": "city",
   "summary": "Real-scale Miami, built by parallel agents",
   "center": {
     "lat": 25.7742,

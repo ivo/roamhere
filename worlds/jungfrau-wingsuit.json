@@ -7,6 +7,7 @@
   "country": [
     "CH"
   ],
+  "kind": "region",
   "summary": "Fly a wingsuit past the cliffs of Lauterbrunnen. You’ll need a powerful computer and a keyboard",
   "center": {
     "lat": 46.5368,

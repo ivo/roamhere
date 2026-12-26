@@ -5,6 +5,7 @@
   "name": "Northeastern Simulator",
   "place": "Boston",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The Boston campus of Northeastern University with the weather of today",
   "center": {
     "lat": 42.3398,

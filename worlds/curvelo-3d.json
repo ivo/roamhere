@@ -5,6 +5,7 @@
   "name": "Curvelo 3D",
   "place": "Curvelo",
   "country": ["BR"],
+  "kind": "city",
   "summary": "Walk through the historic centre",
   "center": {
     "lat": -18.7541,

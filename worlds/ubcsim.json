@@ -5,6 +5,7 @@
   "name": "UBC Simulator",
   "place": "Vancouver",
   "country": ["CA"],
+  "kind": "campus",
   "summary": "The Point Grey campus with friends. You can also fish",
   "center": {
     "lat": 49.2606,

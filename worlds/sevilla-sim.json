@@ -7,6 +7,7 @@
   "country": [
     "ES"
   ],
+  "kind": "city",
   "summary": "Walk or cycle from the cathedral to Triana, or take a horse carriage",
   "center": {
     "lat": 37.3861,

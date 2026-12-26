@@ -5,6 +5,7 @@
   "name": "NEFU Campus Explorer",
   "place": "Harbin",
   "country": ["CN"],
+  "kind": "campus",
   "summary": "The campus of Northeast Forestry University on foot, with interiors",
   "center": {
     "lat": 45.7216,

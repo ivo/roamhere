@@ -5,6 +5,7 @@
   "name": "Kuznechnoe",
   "place": "Kuznechnoye",
   "country": ["RU"],
+  "kind": "city",
   "summary": "Walk through the settlement, alone or with a friend",
   "center": {
     "lat": 61.1132,

@@ -5,6 +5,7 @@
   "name": "Vapi Hustle",
   "place": "Vapi and Daman",
   "country": ["IN"],
+  "kind": "region",
   "summary": "About 200 km² of real streets",
   "center": {
     "lat": 20.3735,

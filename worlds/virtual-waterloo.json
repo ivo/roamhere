@@ -5,6 +5,7 @@
   "name": "Virtual Waterloo",
   "place": "Waterloo",
   "country": ["CA"],
+  "kind": "campus",
   "summary": "The University of Waterloo with geese, a phone and other players",
   "center": {
     "lat": 43.4723,

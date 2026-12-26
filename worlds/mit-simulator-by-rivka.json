@@ -5,6 +5,7 @@
   "name": "MIT Simulator",
   "place": "Cambridge",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus around Killian Court, with activities and walls that you can climb",
   "center": {
     "lat": 42.3601,

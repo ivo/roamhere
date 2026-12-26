@@ -7,6 +7,7 @@
   "country": [
     "KH"
   ],
+  "kind": "site",
   "summary": "Walk or fly through Angkor and move the year from 800 to today. Each temple rises when its king built it",
   "center": {
     "lat": 13.4125,

@@ -5,6 +5,7 @@
   "name": "Northwestern Simulator",
   "place": "Evanston",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus on Lake Michigan with the weather of today, on foot, by bike or with a jetpack",
   "center": {
     "lat": 42.0565,

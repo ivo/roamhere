@@ -7,6 +7,7 @@
   "country": [
     "BR"
   ],
+  "kind": "city",
   "summary": "Walk, drive, ride or fly through the city, from the old centre to Moinhos de Vento. Takes over a minute to load",
   "center": {
     "lat": -30.0277,

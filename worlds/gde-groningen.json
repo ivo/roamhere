@@ -5,6 +5,7 @@
   "name": "GDE Groningen",
   "place": "Groningen",
   "country": ["NL"],
+  "kind": "city",
   "summary": "Low-poly open-world crime comedy. 18+",
   "center": {
     "lat": 53.2191,

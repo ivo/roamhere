@@ -5,6 +5,7 @@
   "name": "Grand Theft Sochi",
   "place": "Sochi",
   "country": ["RU"],
+  "kind": "city",
   "summary": "Coastal strip of Greater Sochi",
   "center": {
     "lat": 43.5855,

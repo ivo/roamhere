@@ -7,6 +7,7 @@
   "country": [
     "IN"
   ],
+  "kind": "city",
   "summary": "Drive an old Padmini taxi along Marine Drive and through the streets of South Mumbai",
   "center": {
     "lat": 18.943,

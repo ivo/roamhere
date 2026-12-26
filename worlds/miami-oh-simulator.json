@@ -5,6 +5,7 @@
   "name": "Miami OH Simulator",
   "place": "Oxford, Ohio",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The university campus and the streets of Uptown, with other players",
   "center": {
     "lat": 39.5103,

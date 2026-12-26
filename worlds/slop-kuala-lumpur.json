@@ -7,6 +7,7 @@
   "country": [
     "MY"
   ],
+  "kind": "city",
   "summary": "Take a red taxi past KLCC to Bukit Bintang and Chinatown, or walk, cycle and fly",
   "center": {
     "lat": 3.1579,

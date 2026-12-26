@@ -5,6 +5,7 @@
   "name": "Toshkent 3D",
   "place": "Tashkent",
   "country": ["UZ"],
+  "kind": "city",
   "summary": "Walk or fly over the whole city",
   "center": {
     "lat": 41.3123,

@@ -5,6 +5,7 @@
   "name": "Barockstadt Solothurn",
   "place": "Solothurn",
   "country": ["CH"],
+  "kind": "city",
   "summary": "The old town and the cathedral on foot, in four languages",
   "center": {
     "lat": 47.2083,

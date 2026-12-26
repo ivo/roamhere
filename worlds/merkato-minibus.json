@@ -5,6 +5,7 @@
   "name": "Merkato Minibus",
   "place": "Addis Ababa",
   "country": ["ET"],
+  "kind": "district",
   "summary": "Drive a share taxi through Merkato",
   "center": {
     "lat": 9.0,

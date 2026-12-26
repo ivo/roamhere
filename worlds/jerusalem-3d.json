@@ -8,6 +8,7 @@
     "IL",
     "PS"
   ],
+  "kind": "city",
   "summary": "Cycle through the lanes of the Old City and out to Mahane Yehuda, or cross the city as an eagle",
   "center": {
     "lat": 31.7767,

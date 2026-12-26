@@ -5,6 +5,7 @@
   "name": "Dahod Drive",
   "place": "Dahod",
   "country": ["IN"],
+  "kind": "city",
   "summary": "Drive through the town with a map, route guidance and weather",
   "center": {
     "lat": 22.8367,

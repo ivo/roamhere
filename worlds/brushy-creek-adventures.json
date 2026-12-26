@@ -5,6 +5,7 @@
   "name": "Brushy Creek Adventures",
   "place": "Brushy Creek",
   "country": ["US"],
+  "kind": "site",
   "summary": "A gentle walk for children, alone or together",
   "center": {
     "lat": 30.5089,

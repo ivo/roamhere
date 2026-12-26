@@ -5,6 +5,7 @@
   "name": "Atlas",
   "place": "Bengaluru",
   "country": ["IN"],
+  "kind": "city",
   "summary": "The city and its outskirts on foot, in flight and by auto rickshaw",
   "center": {
     "lat": 12.9116,

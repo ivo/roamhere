@@ -5,6 +5,7 @@
   "name": "Pocket Mumbai",
   "place": "Mumbai",
   "country": ["IN"],
+  "kind": "city",
   "summary": "Miniature city with local trains and buses",
   "center": {
     "lat": 19.055,

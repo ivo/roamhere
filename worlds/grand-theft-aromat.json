@@ -7,6 +7,7 @@
   "country": [
     "CH"
   ],
+  "kind": "city",
   "summary": "Walk, drive, ride trams and fly through the whole city of Zurich, or cross to the lakes between Lucerne and Zug",
   "center": {
     "lat": 47.3668,

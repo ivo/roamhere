@@ -5,6 +5,7 @@
   "name": "Purdue After Rain",
   "place": "West Lafayette",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The Purdue campus, Chauncey Village and the airport, with snowball fights",
   "center": {
     "lat": 40.4237,

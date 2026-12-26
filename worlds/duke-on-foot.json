@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "campus",
   "summary": "Walk or run across East and West Campus, take the scooter or a hoverboard, and step into the chapel. Needs a browser with WebGPU",
   "center": {
     "lat": 36.0014,

@@ -7,6 +7,7 @@
   "country": [
     "NL"
   ],
+  "kind": "campus",
   "summary": "Walk or cycle through the TU Delft campus, climb the Library roof and mind the geese",
   "center": {
     "lat": 52.0005,

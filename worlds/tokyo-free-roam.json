@@ -5,6 +5,7 @@
   "name": "Tokyo Free Roam",
   "place": "Tokyo",
   "country": ["JP"],
+  "kind": "city",
   "summary": "Five districts from surveyed data, with other players",
   "center": {
     "lat": 35.6769,

@@ -5,6 +5,7 @@
   "name": "Penn State Simulator",
   "place": "State College",
   "country": ["US"],
+  "kind": "campus",
   "summary": "University campus on foot and by bike",
   "center": {
     "lat": 40.7945,

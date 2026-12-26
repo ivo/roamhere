@@ -7,6 +7,7 @@
   "country": [
     "IN"
   ],
+  "kind": "city",
   "summary": "Walk the old city, drive a rickshaw, take a boat on the Sabarmati or ride the metro, at any time of day",
   "center": {
     "lat": 23.0245,

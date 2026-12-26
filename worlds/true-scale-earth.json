@@ -7,6 +7,7 @@
   "country": [
     "CA"
   ],
+  "kind": "city",
   "summary": "Ride an e-bike or walk along the seawall, take a boat out or fly a seaplane from Coal Harbour",
   "center": {
     "lat": 49.289,

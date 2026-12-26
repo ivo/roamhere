@@ -7,7 +7,8 @@
   "country": [
     "ZA"
   ],
-  "summary": "Walk the Waterfront, drive along the coast or fly over Table Mountain. For players aged 18 and over",
+  "kind": "city",
+  "summary": "Walk the Waterfront, drive along the coast or fly over Table Mountain. 18+",
   "center": {
     "lat": -33.9045,
     "lon": 18.4205

@@ -7,6 +7,7 @@
   "country": [
     "ID"
   ],
+  "kind": "city",
   "summary": "Ride a folding bike around the main square of Madiun, with a group at your side",
   "center": {
     "lat": -7.6298,

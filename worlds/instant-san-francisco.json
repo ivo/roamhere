@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "city",
   "summary": "Ride a bike or a skateboard over the real hills, or cross the city as a sea lion",
   "center": {
     "lat": 37.7749,

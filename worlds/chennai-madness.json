@@ -7,6 +7,7 @@
   "country": [
     "IN"
   ],
+  "kind": "city",
   "summary": "Race an auto, a bus or a lorry through an arcade version of Chennai, from Anna Salai to Marina Beach",
   "center": {
     "lat": 13.064,

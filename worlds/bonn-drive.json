@@ -5,6 +5,7 @@
   "name": "Bonn Drive",
   "place": "Bonn",
   "country": ["DE"],
+  "kind": "city",
   "summary": "Jobs, races and police chases in the real Bonn, in the look of 1986",
   "center": {
     "lat": 50.7353,

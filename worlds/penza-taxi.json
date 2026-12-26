@@ -5,6 +5,7 @@
   "name": "Penza Taxi",
   "place": "Penza",
   "country": ["RU"],
+  "kind": "city",
   "summary": "Taxi game on real relief",
   "center": {
     "lat": 53.1953,

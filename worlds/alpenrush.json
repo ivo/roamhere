@@ -5,6 +5,7 @@
   "name": "Alpenrush",
   "place": "St. Gallen",
   "country": ["CH"],
+  "kind": "city",
   "summary": "Old town on foot or by car",
   "center": {
     "lat": 47.4256,

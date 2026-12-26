@@ -5,6 +5,7 @@
   "name": "Yavatmal: Postal Ground",
   "place": "Yavatmal",
   "country": ["IN"],
+  "kind": "city",
   "summary": "A sunset loop by car, by motorbike and on foot",
   "center": {
     "lat": 20.3888,

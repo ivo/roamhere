@@ -7,6 +7,7 @@
   "country": [
     "CN"
   ],
+  "kind": "city",
   "summary": "Walk or fly through the mountain city, from Hongyadong over the river to Chaotianmen",
   "center": {
     "lat": 29.5637,

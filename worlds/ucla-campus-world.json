@@ -5,6 +5,7 @@
   "name": "UCLA Campus World",
   "place": "Los Angeles",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of UCLA with other players and the stories of its buildings",
   "center": {
     "lat": 34.0699,

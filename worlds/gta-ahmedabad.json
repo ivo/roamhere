@@ -7,6 +7,7 @@
   "country": [
     "IN"
   ],
+  "kind": "city",
   "summary": "Explore the city on foot, by bicycle, scooter or rickshaw, or take the Metro and the BRTS",
   "center": {
     "lat": 23.0225,

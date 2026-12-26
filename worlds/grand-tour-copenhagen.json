@@ -7,6 +7,7 @@
   "country": [
     "DK"
   ],
+  "kind": "city",
   "summary": "Drive, bike or walk around central Copenhagen, then switch the same streets to the year 1760",
   "center": {
     "lat": 55.6798,

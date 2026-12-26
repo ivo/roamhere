@@ -5,6 +5,7 @@
   "name": "Ride around Jaipur",
   "place": "Jaipur",
   "country": ["IN"],
+  "kind": "city",
   "summary": "Ride a scooter from Johari Bazaar past the Hawa Mahal and up to the forts of Nahargarh and Amber",
   "center": {
     "lat": 26.9223,

@@ -5,6 +5,7 @@
   "name": "GTA Alcorcón",
   "place": "Alcorcón",
   "country": ["ES"],
+  "kind": "city",
   "summary": "The town by car, bicycle or on foot, with traffic, trains and the metro",
   "center": {
     "lat": 40.3458,

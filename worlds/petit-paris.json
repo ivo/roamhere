@@ -7,6 +7,7 @@
   "country": [
     "FR"
   ],
+  "kind": "city",
   "summary": "Paris in miniature. Drive a taxi along the Seine or fly, with other players",
   "center": {
     "lat": 48.8606,

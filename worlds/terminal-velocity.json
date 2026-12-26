@@ -5,6 +5,7 @@
   "name": "Terminal Velocity",
   "place": "Stockholm",
   "country": ["SE"],
+  "kind": "city",
   "summary": "Driving and walking in a generated Stockholm",
   "center": {
     "lat": 59.3251,

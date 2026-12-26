@@ -5,6 +5,7 @@
   "name": "Ohio State Simulator",
   "place": "Columbus",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The Oval, the Long Walk and the stadium, on foot, by bike or with a jetpack",
   "center": {
     "lat": 40.0067,

@@ -5,6 +5,7 @@
   "name": "Rain City",
   "place": "Vancouver",
   "country": ["CA"],
+  "kind": "city",
   "summary": "Cars, bikes and walking. Prototype",
   "center": {
     "lat": 49.2609,

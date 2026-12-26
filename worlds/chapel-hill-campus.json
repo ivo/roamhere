@@ -7,6 +7,7 @@
   "country": [
     "US"
   ],
+  "kind": "campus",
   "summary": "From Franklin Street to South Campus on foot, by bike or by car, with a campus hunt",
   "center": {
     "lat": 35.9049,

@@ -7,6 +7,7 @@
   "country": [
     "CN"
   ],
+  "kind": "city",
   "summary": "Take taxi fares over the Yangtze bridge, or go on foot, by scooter or by helicopter",
   "center": {
     "lat": 30.5803,

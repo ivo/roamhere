@@ -5,6 +5,7 @@
   "name": "Dawg Daze",
   "place": "Seattle",
   "country": ["US"],
+  "kind": "campus",
   "summary": "Red Square, the Quad and the University District, with a list of things to do",
   "center": {
     "lat": 47.6553,

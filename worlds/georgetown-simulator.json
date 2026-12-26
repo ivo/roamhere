@@ -5,6 +5,7 @@
   "name": "Georgetown Simulator",
   "place": "Washington",
   "country": ["US"],
+  "kind": "campus",
   "summary": "The campus of Georgetown University with 17 landmarks, on foot or on a scooter",
   "center": {
     "lat": 38.9076,

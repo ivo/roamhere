@@ -5,6 +5,7 @@
   "name": "Berlin Life 3D",
   "place": "Berlin",
   "country": ["DE"],
+  "kind": "city",
   "summary": "A day in Berlin: walk, drive, ride the S-Bahn, visit cafés",
   "center": {
     "lat": 52.5174,

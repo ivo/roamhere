@@ -5,6 +5,7 @@
   "name": "GTV 7",
   "place": "Austria (whole country)",
   "country": ["AT"],
+  "kind": "country",
   "summary": "Explore and drive through Austria. Needs a strong computer",
   "center": {
     "lat": 47.594,
