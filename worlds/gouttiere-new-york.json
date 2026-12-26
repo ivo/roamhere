@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "gouttiere-new-york",
+  "checked": "2026-12-26",
+  "name": "Gouttière",
+  "place": "New York",
+  "country": [
+    "US"
+  ],
+  "summary": "You are a cat. Climb out of the window and roam all five boroughs over fire escapes and streets, alone or with friends",
+  "center": {
+    "lat": 40.7128,
+    "lon": -74.006
+  },
+  "play": "https://gouttiere.freudix.studio/",
+  "links": [
+    {
+      "title": "FRΞUDIX on X",
+      "url": "https://x.com/freudix_/status/2136593486401143117"
+    }
+  ],
+  "makers": [
+    {
+      "name": "freudix",
+      "url": "https://x.com/freudix_"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "NYC Open Data",
+    "MTA"
+  ],
+  "tags": [
+    "walk",
+    "transit",
+    "multiplayer"
+  ]
+}

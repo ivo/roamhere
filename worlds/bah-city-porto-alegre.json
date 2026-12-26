@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "bah-city-porto-alegre",
+  "checked": "2026-12-26",
+  "name": "Bah City",
+  "place": "Porto Alegre",
+  "country": [
+    "BR"
+  ],
+  "summary": "Walk, drive, ride or fly through the city, from the old centre to Moinhos de Vento. Takes over a minute to load",
+  "center": {
+    "lat": -30.0277,
+    "lon": -51.2287
+  },
+  "play": "https://bahcity.jogada.studio/",
+  "links": [
+    {
+      "title": "Tiago Chilanti on X",
+      "url": "https://x.com/tiagochilanti/status/2120289810845995483"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Tiago Chilanti",
+      "url": "https://x.com/tiagochilanti"
+    }
+  ],
+  "ads": "Sponsors such as Fruki, Macromix and Rissul appear in the game, and companies can book advertising in it",
+  "data": [
+    "OpenStreetMap",
+    "City of Porto Alegre lidar"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "missions"
+  ]
+}
