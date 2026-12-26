@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "lismore-1-1",
+  "checked": "2026-12-26",
+  "name": "Lismore 1:1",
+  "place": "Lismore",
+  "country": [
+    "AU"
+  ],
+  "summary": "Walk, drive or fly through a New South Wales town that is being rebuilt block by block",
+  "center": {
+    "lat": -28.811,
+    "lon": 153.279
+  },
+  "play": "https://lolitemaultes.github.io/lismore-map/",
+  "links": [
+    {
+      "title": "Lismore 1 on GitHub",
+      "url": "https://github.com/lolitemaultes/lismore-map"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Leslie Moulatt",
+      "url": "https://github.com/lolitemaultes"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/lolitemaultes/lismore-map",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Mapillary",
+    "NSW laser survey 2023"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

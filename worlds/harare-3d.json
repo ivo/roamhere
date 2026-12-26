@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "harare-3d",
+  "checked": "2026-12-26",
+  "name": "Harare3D",
+  "place": "Harare",
+  "country": [
+    "ZW"
+  ],
+  "summary": "Drive a kombi and pick up passengers, walk past the street vendors or fly over the city",
+  "center": {
+    "lat": -17.8292,
+    "lon": 31.0522
+  },
+  "play": "https://simandebvu.github.io/harare/",
+  "links": [
+    {
+      "title": "Harare3D on GitHub",
+      "url": "https://github.com/simandebvu/harare"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Shingirayi Innocent Mandebvu",
+      "url": "https://github.com/simandebvu"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/simandebvu/harare",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "fly",
+    "missions"
+  ]
+}

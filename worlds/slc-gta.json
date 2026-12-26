@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "slc-gta",
+  "checked": "2026-12-26",
+  "name": "SLC GTA",
+  "place": "Salt Lake City",
+  "country": [
+    "US"
+  ],
+  "summary": "Start on State Street below the Utah State Capitol, by car, on foot or with a drone",
+  "center": {
+    "lat": 40.7735,
+    "lon": -111.8882
+  },
+  "play": "https://slcgta.dev",
+  "links": [
+    {
+      "title": "SLC GTA on GitHub",
+      "url": "https://github.com/masonearl/slcgta"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mason",
+      "url": "https://github.com/masonearl"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/masonearl/slcgta",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "USGS 3DEP"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "fly"
+  ]
+}

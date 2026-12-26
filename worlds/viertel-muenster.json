@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "viertel-muenster",
+  "checked": "2026-12-26",
+  "name": "Viertel",
+  "place": "Münster",
+  "country": [
+    "DE"
+  ],
+  "summary": "Walk from the Schloss to Prinzipalmarkt, or take any car or bicycle on the way",
+  "center": {
+    "lat": 51.9636,
+    "lon": 7.613
+  },
+  "play": "https://schwarzfischer1776.github.io/viertel/play/",
+  "links": [
+    {
+      "title": "Viertel on GitHub",
+      "url": "https://github.com/schwarzfischer1776/viertel"
+    }
+  ],
+  "makers": [
+    {
+      "name": "schwarzfischer1776",
+      "url": "https://github.com/schwarzfischer1776"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/schwarzfischer1776/viertel",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Geobasis NRW",
+    "City of Münster"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike"
+  ]
+}

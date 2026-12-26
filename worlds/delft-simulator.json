@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "delft-simulator",
+  "checked": "2026-12-26",
+  "name": "Delft Simulator",
+  "place": "Delft",
+  "country": [
+    "NL"
+  ],
+  "summary": "Walk or cycle through the TU Delft campus, climb the Library roof and mind the geese",
+  "center": {
+    "lat": 52.0005,
+    "lon": 4.3735
+  },
+  "play": "https://delftsimulator.com",
+  "links": [
+    {
+      "title": "Delft Simulator on GitHub",
+      "url": "https://github.com/rspanu27/delft-simulator"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Raul-Alexandru Spanu",
+      "url": "https://github.com/rspanu27"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/rspanu27/delft-simulator",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "multiplayer"
+  ]
+}

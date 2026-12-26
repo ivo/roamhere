@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "abuja-tour",
+  "checked": "2026-12-26",
+  "name": "Abuja Tour",
+  "place": "Abuja",
+  "country": [
+    "NG"
+  ],
+  "summary": "Take a green taxi past Aso Rock, or walk, cycle and fly through the city",
+  "center": {
+    "lat": 9.0579,
+    "lon": 7.4951
+  },
+  "play": "https://abujatour.site/",
+  "links": [
+    {
+      "title": "James Harrison on X",
+      "url": "https://x.com/0xkodesage/status/2113449044206920085"
+    }
+  ],
+  "makers": [
+    {
+      "name": "James Harrison",
+      "url": "https://x.com/0xkodesage"
+    }
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

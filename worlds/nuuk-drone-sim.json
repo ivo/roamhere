@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "nuuk-drone-sim",
+  "checked": "2026-12-26",
+  "name": "Nuuk Drone Sim",
+  "place": "Nuuk",
+  "country": [
+    "GL"
+  ],
+  "summary": "Fly a drone over the real Nuuk fjord, with the sun where it stands there right now",
+  "center": {
+    "lat": 64.1814,
+    "lon": -51.6941
+  },
+  "play": "https://jorj2026.github.io/nuuk-drone/",
+  "links": [
+    {
+      "title": "Nuuk Drone Sim on GitHub",
+      "url": "https://github.com/JORJ2026/nuuk-drone"
+    }
+  ],
+  "makers": [
+    {
+      "name": "JORJ2026",
+      "url": "https://github.com/JORJ2026"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/JORJ2026/nuuk-drone",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Copernicus DEM"
+  ],
+  "tags": [
+    "fly"
+  ]
+}

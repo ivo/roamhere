@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "lahore-open-world",
+  "checked": "2026-12-26",
+  "name": "Lahore: The Open World",
+  "place": "Lahore",
+  "country": [
+    "PK"
+  ],
+  "summary": "Walk and drive through the real city, carry passengers in a rickshaw or deliver food",
+  "center": {
+    "lat": 31.5925,
+    "lon": 74.3095
+  },
+  "play": "https://lahore3d.vercel.app",
+  "links": [
+    {
+      "title": "Lahore on GitHub",
+      "url": "https://github.com/rayanjalil/Lahore3D"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Muhammad Rayan Jalil",
+      "url": "https://github.com/rayanjalil"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/rayanjalil/Lahore3D",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

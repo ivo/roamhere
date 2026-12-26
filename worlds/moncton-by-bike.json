@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "moncton-by-bike",
+  "checked": "2026-12-26",
+  "name": "Moncton by Bike",
+  "place": "Moncton",
+  "country": [
+    "CA"
+  ],
+  "summary": "Ride a bike down Main Street, along the river and through Centennial Park",
+  "center": {
+    "lat": 46.0878,
+    "lon": -64.7782
+  },
+  "play": "https://ryanwinchester.github.io/bikemoncton/",
+  "links": [
+    {
+      "title": "Moncton by Bike on GitHub",
+      "url": "https://github.com/ryanwinchester/bikemoncton"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ryan Winchester",
+      "url": "https://github.com/ryanwinchester"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/ryanwinchester/bikemoncton",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ]
+}
