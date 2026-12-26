@@ -1,22 +1,22 @@
 {
   "roamhere": "0.1",
   "id": "scooter-through-barcelona",
-  "checked": "2026-12-23",
-  "name": "Scooter through Barcelona",
+  "checked": "2026-12-26",
+  "name": "SimBarna",
   "place": "Barcelona",
   "country": [
     "ES"
   ],
-  "summary": "Ride an electric scooter anywhere in Barcelona between the Ronda de Dalt and the sea",
+  "summary": "Explore Barcelona by scooter, bike or car or on foot, between the ring roads and the sea",
   "center": {
     "lat": 41.3822,
     "lon": 2.16
   },
-  "play": "https://bike-through-barcelona.algernon.workers.dev/",
+  "play": "https://simbarna.com/",
   "links": [
     {
       "title": "The maker on Hacker News",
-      "url": "https://news.ycombinator.com/item?id=51019808"
+      "url": "https://news.ycombinator.com/item?id=51027485"
     }
   ],
   "makers": [
@@ -33,6 +33,8 @@
     "Mapillary"
   ],
   "tags": [
-    "drive"
+    "drive",
+    "bike",
+    "walk"
   ]
 }

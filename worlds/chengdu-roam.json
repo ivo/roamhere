@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "chengdu-roam",
+  "checked": "2026-12-26",
+  "name": "Chengdu Roam",
+  "place": "Chengdu",
+  "country": [
+    "CN"
+  ],
+  "summary": "Walk, climb and drive through a hand-painted Chengdu, from Tianfu Square to Chunxi Road and Daci Temple",
+  "center": {
+    "lat": 30.6574,
+    "lon": 104.0658
+  },
+  "play": "https://studio.nodebudget.dev/play/chengdu-roam/city.html?lang=en",
+  "links": [
+    {
+      "title": "About the game",
+      "url": "https://studio.nodebudget.dev/games/chengdu-roam/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "NodeBudget Studio",
+      "url": "https://studio.nodebudget.dev/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike"
+  ]
+}

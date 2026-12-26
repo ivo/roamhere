@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-patna",
+  "checked": "2026-12-26",
+  "name": "Ride Patna",
+  "place": "Patna",
+  "country": [
+    "IN"
+  ],
+  "summary": "Drive the real roads around Gandhi Maidan, with the sky and weather of Patna right now",
+  "center": {
+    "lat": 25.6186,
+    "lon": 85.1445
+  },
+  "play": "https://ridepatna.fun/",
+  "ads": "The game menu offers advertising",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive"
+  ]
+}

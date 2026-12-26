@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-tour-copenhagen",
+  "checked": "2026-12-26",
+  "name": "Grand Tour Copenhagen",
+  "place": "Copenhagen",
+  "country": [
+    "DK"
+  ],
+  "summary": "Drive, bike or walk around central Copenhagen, then switch the same streets to the year 1760",
+  "center": {
+    "lat": 55.6798,
+    "lon": 12.5912
+  },
+  "play": "https://gtcopenhagen.com/",
+  "links": [
+    {
+      "title": "How Daniel built it",
+      "url": "https://danielsfita.com/blog/posts/open-world-copenhagen-claude-code.html"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Daniel Șfița",
+      "url": "https://danielsfita.com/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Københavns Kommune"
+  ],
+  "tags": [
+    "drive",
+    "bike",
+    "walk",
+    "missions",
+    "history"
+  ]
+}

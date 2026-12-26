@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "nyc-explorer-new-amsterdam",
+  "checked": "2026-12-26",
+  "name": "NYC Explorer",
+  "place": "Lower Manhattan, New York",
+  "country": [
+    "US"
+  ],
+  "summary": "Walk the streets of New Amsterdam in 1653 for free. Three later eras are part of a paid upgrade",
+  "center": {
+    "lat": 40.704,
+    "lon": -74.0125
+  },
+  "play": "https://nyceras.com/",
+  "data": [
+    "Castello Plan"
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

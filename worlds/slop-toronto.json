@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-toronto",
+  "checked": "2026-12-26",
+  "name": "Slop Toronto",
+  "place": "Toronto",
+  "country": [
+    "CA"
+  ],
+  "summary": "Cycle, walk, drive or fly from the lake to Eglinton, or ride the streetcar and the subway",
+  "center": {
+    "lat": 43.6437,
+    "lon": -79.3656
+  },
+  "play": "https://sloptoronto.ca/explore",
+  "links": [
+    {
+      "title": "Slop Toronto on GitHub",
+      "url": "https://github.com/johnfewell/slop-toronto"
+    }
+  ],
+  "makers": [
+    {
+      "name": "johnfewell",
+      "url": "https://github.com/johnfewell"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "City of Toronto Open Data"
+  ],
+  "tags": [
+    "bike",
+    "walk",
+    "drive",
+    "fly",
+    "transit"
+  ]
+}
