@@ -1,0 +1,31 @@
+{
+  "roamhere": "0.1",
+  "id": "tesla-drive-san-francisco",
+  "checked": "2026-12-26",
+  "name": "Tesla Drive · San Francisco",
+  "place": "San Francisco",
+  "country": [
+    "US"
+  ],
+  "summary": "Drive a Model Y from Marina Boulevard through San Francisco at sunset",
+  "center": {
+    "lat": 37.8062,
+    "lon": -122.437
+  },
+  "play": "https://sf-model-y-drive.marinatrajk.chatgpt.site/",
+  "makers": [
+    {
+      "name": "Marina",
+      "url": "https://x.com/marinatrajk"
+    }
+  ],
+  "links": [
+    {
+      "title": "Marina on X",
+      "url": "https://x.com/marinatrajk/status/2135860293972701200"
+    }
+  ],
+  "tags": [
+    "drive"
+  ]
+}

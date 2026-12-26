@@ -21,5 +21,17 @@
     "walk",
     "drive",
     "transit"
+  ],
+  "makers": [
+    {
+      "name": "Aristobal",
+      "url": "https://x.com/owlbot_ai"
+    }
+  ],
+  "links": [
+    {
+      "title": "Aristobal on X",
+      "url": "https://x.com/owlbot_ai/status/2134045176385425460"
+    }
   ]
 }

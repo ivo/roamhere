@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "caen-memoire-de-pierre",
+  "checked": "2026-12-26",
+  "name": "Caen, mémoire de pierre",
+  "place": "Caen",
+  "country": [
+    "FR"
+  ],
+  "summary": "Explore all of Caen in Normandy on foot, by bike or in the air, and step into 16 eras of its past",
+  "center": {
+    "lat": 49.1829,
+    "lon": -0.3707
+  },
+  "play": "https://caen-memoire-de-pierre.vercel.app/",
+  "makers": [
+    {
+      "name": "Will Roger",
+      "url": "https://x.com/WillRogS"
+    }
+  ],
+  "data": [
+    "IGN BD TOPO",
+    "IGN LiDAR HD",
+    "IGN BD ORTHO"
+  ],
+  "links": [
+    {
+      "title": "Will Roger on X",
+      "url": "https://x.com/WillRogS/status/2136070265922830454"
+    }
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "missions",
+    "history"
+  ]
+}
