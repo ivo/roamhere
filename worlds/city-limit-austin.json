@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "city-limit-austin",
+  "checked": "2026-12-26",
+  "name": "City Limit",
+  "place": "Austin",
+  "country": [
+    "US"
+  ],
+  "summary": "Drive a pickup through Austin, where the buildings are measured by laser scan and an invented radio station plays",
+  "center": {
+    "lat": 30.261,
+    "lon": -97.745
+  },
+  "play": "https://city-limit.vercel.app/",
+  "links": [
+    {
+      "title": "Diego Prozzi on X",
+      "url": "https://x.com/diegoprozzi/status/2136599923516944802"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Diego Prozzi",
+      "url": "https://x.com/diegoprozzi"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "USGS",
+    "City of Austin",
+    "Mapterhorn"
+  ],
+  "tags": [
+    "drive"
+  ]
+}

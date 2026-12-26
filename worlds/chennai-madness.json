@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "chennai-madness",
+  "checked": "2026-12-26",
+  "name": "Chennai Madness",
+  "place": "Chennai",
+  "country": [
+    "IN"
+  ],
+  "summary": "Race an auto, a bus or a lorry through an arcade version of Chennai, from Anna Salai to Marina Beach",
+  "center": {
+    "lat": 13.064,
+    "lon": 80.264
+  },
+  "play": "https://cm.gln.me/",
+  "links": [
+    {
+      "title": "Lakshmi Narayanan G on X",
+      "url": "https://x.com/glnarayanan/status/2136689462424048108"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Lakshmi Narayanan G",
+      "url": "https://x.com/glnarayanan"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

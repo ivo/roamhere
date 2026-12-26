@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-theft-aromat",
+  "checked": "2026-12-26",
+  "name": "Grand Theft Aromat",
+  "place": "Zurich",
+  "country": [
+    "CH"
+  ],
+  "summary": "Walk, drive, ride trams and fly through the whole city of Zurich, or cross to the lakes between Lucerne and Zug",
+  "center": {
+    "lat": 47.3668,
+    "lon": 8.5452
+  },
+  "play": "https://janisch.me/grand-theft-aromat/",
+  "links": [
+    {
+      "title": "Maximilian Janisch on X",
+      "url": "https://x.com/MaximilianJani/status/2136856729216541172"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Maximilian Janisch",
+      "url": "https://janisch.me/"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "swisstopo",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "boat",
+    "fly"
+  ]
+}

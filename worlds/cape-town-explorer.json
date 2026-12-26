@@ -1,0 +1,45 @@
+{
+  "roamhere": "0.1",
+  "id": "cape-town-explorer",
+  "checked": "2026-12-26",
+  "name": "Cape Town Explorer",
+  "place": "Cape Town",
+  "country": [
+    "ZA"
+  ],
+  "summary": "Walk the Waterfront, drive along the coast or fly over Table Mountain. For players aged 18 and over",
+  "center": {
+    "lat": -33.9045,
+    "lon": 18.4205
+  },
+  "play": "https://explorer.capetown/",
+  "links": [
+    {
+      "title": "Roelof Loots on X",
+      "url": "https://x.com/RoelofLoots/status/2136748208739282996"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Roelof Loots",
+      "url": "https://x.com/RoelofLoots"
+    }
+  ],
+  "engine": "three.js",
+  "ads": "The game offers a page for businesses and counts clicks on them if you allow it",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Microsoft Building Footprints",
+    "City of Cape Town",
+    "Google Open Buildings",
+    "Mapzen Terrain Tiles"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "boat",
+    "missions"
+  ]
+}

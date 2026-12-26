@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "bangalore-metro-3d",
+  "checked": "2026-12-26",
+  "name": "Bangalore Metro 3D",
+  "place": "Bengaluru",
+  "country": [
+    "IN"
+  ],
+  "summary": "Plan a metro trip, then walk the streets or drive an auto past Vidhana Soudha and Lalbagh",
+  "center": {
+    "lat": 12.9796,
+    "lon": 77.5907
+  },
+  "play": "https://bangalore-metro.pages.dev/",
+  "links": [
+    {
+      "title": "Prabhat GP on X",
+      "url": "https://x.com/prabhat_pgp/status/2136723387200548962"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Prabhat GP",
+      "url": "https://x.com/prabhat_pgp"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "transit"
+  ]
+}

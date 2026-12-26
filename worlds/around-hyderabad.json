@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "around-hyderabad",
+  "checked": "2026-12-26",
+  "name": "Around Hyderabad",
+  "place": "Hyderabad",
+  "country": [
+    "IN"
+  ],
+  "summary": "Cycle, drive or walk from Charminar to the Financial District, alone on missions or with other players",
+  "center": {
+    "lat": 17.4185,
+    "lon": 78.3445
+  },
+  "play": "https://aroundhyd.com/",
+  "links": [
+    {
+      "title": "Vaibhav Pandey on X",
+      "url": "https://x.com/thatssovaibhav/status/2136762523764596753"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Vyom",
+      "url": "https://x.com/HelloVyom"
+    }
+  ],
+  "ads": "A mission leads to a sponsor's billboard",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "SRTM",
+    "Copernicus DEM",
+    "ESA WorldCover"
+  ],
+  "tags": [
+    "bike",
+    "drive",
+    "walk",
+    "multiplayer",
+    "missions"
+  ]
+}

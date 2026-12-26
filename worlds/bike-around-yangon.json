@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "bike-around-yangon",
+  "checked": "2026-12-26",
+  "name": "Bike Around Yangon",
+  "place": "Yangon",
+  "country": [
+    "MM"
+  ],
+  "summary": "Cycle down Sule Pagoda Road and through the side streets, or let the bike take you on a tour",
+  "center": {
+    "lat": 16.7795,
+    "lon": 96.1582
+  },
+  "play": "https://bikearoundyangon.com/",
+  "links": [
+    {
+      "title": "Prabhat GP on X",
+      "url": "https://x.com/prabhat_pgp/status/2136731736382046642"
+    }
+  ],
+  "makers": [
+    {
+      "name": "gnotnuk",
+      "url": "https://x.com/gnotnuk"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "ALOS World 3D"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

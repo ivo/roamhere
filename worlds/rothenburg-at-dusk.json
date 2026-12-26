@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "rothenburg-at-dusk",
+  "checked": "2026-12-26",
+  "name": "Rothenburg at Dusk",
+  "place": "Rothenburg ob der Tauber",
+  "country": [
+    "DE"
+  ],
+  "summary": "Walk the snowy lanes around the Plönlein on a winter evening",
+  "center": {
+    "lat": 49.3747,
+    "lon": 10.1795
+  },
+  "play": "https://lab-rothenburg.brettr7388.workers.dev/",
+  "links": [
+    {
+      "title": "Prabhat GP on X",
+      "url": "https://x.com/prabhat_pgp/status/2136731736382046642"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Bro7388",
+      "url": "https://x.com/Bro7388"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

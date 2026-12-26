@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "drive-around-sf",
+  "checked": "2026-12-26",
+  "name": "Drive Around SF",
+  "place": "North Beach, San Francisco",
+  "country": [
+    "US"
+  ],
+  "summary": "Drive and drift past the shopfronts of North Beach, freely or against the clock",
+  "center": {
+    "lat": 37.7993,
+    "lon": -122.4084
+  },
+  "play": "https://drivearoundsf.com/",
+  "links": [
+    {
+      "title": "Kashish Gupta on X",
+      "url": "https://x.com/kashgupta_/status/2136885953864065475"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kashish Gupta",
+      "url": "https://x.com/kashgupta_"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "DataSF",
+    "Mapzen Terrain Tiles"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

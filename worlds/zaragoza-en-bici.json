@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "zaragoza-en-bici",
+  "checked": "2026-12-26",
+  "name": "Zaragoza en bici",
+  "place": "Zaragoza",
+  "country": [
+    "ES"
+  ],
+  "summary": "Take a hire bike from the Plaza del Pilar through the old town, over the Ebro and into five more neighbourhoods",
+  "center": {
+    "lat": 41.6565,
+    "lon": -0.8786
+  },
+  "play": "https://zaragoza.arbyswift.com/",
+  "links": [
+    {
+      "title": "Rafa Marcén on X",
+      "url": "https://x.com/arafo93/status/2136793405611229655"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rafa Marcén",
+      "url": "https://x.com/arafo93"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Instituto Geográfico Nacional",
+    "City of Zaragoza",
+    "Spanish cadastre"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

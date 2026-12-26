@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "dead-downtown",
+  "checked": "2026-12-26",
+  "name": "Dead Downtown",
+  "place": "Cidade Baixa, Porto Alegre",
+  "country": [
+    "BR"
+  ],
+  "summary": "Get along Rua Lima e Silva at night while zombies and a mutant street dog come at you. Bloody",
+  "center": {
+    "lat": -30.0388,
+    "lon": -51.2218
+  },
+  "play": "https://dead-downtown.vercel.app/",
+  "links": [
+    {
+      "title": "Alex Aguiar on X",
+      "url": "https://x.com/oaleques/status/2136621509439266871"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Alex Aguiar",
+      "url": "https://x.com/oaleques"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}
