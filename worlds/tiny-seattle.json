@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "tiny-seattle",
+  "checked": "2026-12-26",
+  "name": "Tiny Seattle",
+  "place": "Seattle",
+  "country": [
+    "US"
+  ],
+  "summary": "Pick a spot on the map and fly over the city as an eagle, or race scooters across the University of Washington campus",
+  "center": {
+    "lat": 47.6097,
+    "lon": -122.3422
+  },
+  "play": "https://tinyseattle.com/",
+  "links": [
+    {
+      "title": "Jeka on X",
+      "url": "https://x.com/Jeka/status/2136626123350192570"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jeka",
+      "url": "https://x.com/Jeka"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "USGS lidar",
+    "City of Seattle",
+    "King County"
+  ],
+  "tags": [
+    "fly",
+    "drive"
+  ]
+}
