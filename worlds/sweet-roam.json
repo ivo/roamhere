@@ -1,19 +1,19 @@
 {
   "roamhere": "0.1",
   "id": "sweet-roam",
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "name": "Sweet Roam",
   "place": "Seoul",
   "country": ["KR"],
   "kind": "district",
-  "summary": "Walk between the hanok alleys of Bukchon and Gwanghwamun, in the light and weather of Seoul right now",
+  "summary": "Walk through Bukchon, Seochon and Jongno 3-ga in the weather of Seoul right now, and take the subway",
   "center": {
     "lat": 37.5833,
     "lon": 126.9834
   },
   "play": "https://sweetroam.com/",
   "links": [
-    { "title": "project7 on X", "url": "https://x.com/heyproject7/status/2135835551534137500" }
+    { "title": "project7 on X", "url": "https://x.com/heyproject7/status/2136916360982589506" }
   ],
   "makers": [
     { "name": "project7", "url": "https://x.com/heyproject7" }
@@ -21,5 +21,5 @@
   "engine": "three.js",
   "ai": "Claude Opus 5.6, GPT-6.3 Astra",
   "data": ["OpenStreetMap", "Mapzen Terrain Tiles", "MET Norway"],
-  "tags": ["walk"]
+  "tags": ["walk", "transit"]
 }

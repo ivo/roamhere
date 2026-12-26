@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "bereli-adam",
+  "checked": "2026-12-27",
+  "name": "Bereli Adam",
+  "place": "Istanbul",
+  "country": [
+    "TR"
+  ],
+  "kind": "city",
+  "summary": "Run and swing between the houses on both sides of the Bosphorus, or work as a taxi driver. In Turkish",
+  "center": {
+    "lat": 41.0475,
+    "lon": 29.024
+  },
+  "play": "https://istanbul.creavit.studio/",
+  "links": [
+    {
+      "title": "Onur Aslan on X",
+      "url": "https://x.com/aslanon/status/2136890004760568095"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Onur Aslan",
+      "url": "https://x.com/aslanon"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Mapzen Terrain Tiles",
+    "GHSL"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "multiplayer",
+    "missions"
+  ]
+}

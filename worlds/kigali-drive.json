@@ -1,14 +1,14 @@
 {
   "roamhere": "0.1",
   "id": "kigali-drive",
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "name": "Kigali Drive",
   "place": "Kigali",
   "country": [
     "RW"
   ],
   "kind": "city",
-  "summary": "Drive through the hills of Kigali, starting on KN 5 Road beside the Convention Centre",
+  "summary": "Drive through the hills of Kigali in busy traffic, with speed limits, police and fines",
   "center": {
     "lat": -1.954,
     "lon": 30.0932
@@ -23,7 +23,7 @@
   "links": [
     {
       "title": "Thierry Iranzi on X",
-      "url": "https://x.com/troywrlds/status/2135414379407442252"
+      "url": "https://x.com/troywrlds/status/2136941023221690709"
     }
   ],
   "engine": "three.js",

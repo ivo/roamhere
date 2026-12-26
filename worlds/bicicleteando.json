@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "bicicleteando",
+  "checked": "2026-12-27",
+  "name": "Bicicleteando",
+  "place": "Buenos Aires",
+  "country": [
+    "AR"
+  ],
+  "kind": "city",
+  "summary": "Ride a bicycle or motorbike from any address in Buenos Aires, or deliver against the clock. In Spanish",
+  "center": {
+    "lat": -34.5697,
+    "lon": -58.4117
+  },
+  "play": "https://bicicleteando.vercel.app/",
+  "links": [
+    {
+      "title": "Levi on X",
+      "url": "https://x.com/leviquemero/status/2136641489023402368"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Buenos Aires Data"
+  ],
+  "tags": [
+    "bike",
+    "drive",
+    "missions"
+  ]
+}

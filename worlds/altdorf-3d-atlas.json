@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "altdorf-3d-atlas",
+  "checked": "2026-12-27",
+  "name": "Altdorf 3D Atlas",
+  "place": "Altdorf bei Nürnberg",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "Walk through the old town past the town hall and the church, or fly over the roofs",
+  "center": {
+    "lat": 49.3853,
+    "lon": 11.3573
+  },
+  "play": "https://altdorf-city-atlas-3d.blackhc.chatgpt.site/",
+  "links": [
+    {
+      "title": "Andreas Kirsch on X",
+      "url": "https://x.com/BlackHC/status/2136952716291174842"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Andreas Kirsch",
+      "url": "https://x.com/BlackHC"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Bayerische Vermessungsverwaltung"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

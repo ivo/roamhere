@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "zwolle-op-het-ijs",
+  "checked": "2026-12-27",
+  "name": "Zwolle op het ijs",
+  "place": "Zwolle",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Skate the frozen canals around the old town, under the bridges and past the boats. In Dutch",
+  "center": {
+    "lat": 52.5145,
+    "lon": 6.095
+  },
+  "play": "https://zwolleschaatsen.nl/",
+  "links": [
+    {
+      "title": "Erik Bouwhuis on X",
+      "url": "https://x.com/erikbouwhuis/status/2136818398730375292"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Erik Bouwhuis",
+      "url": "https://x.com/erikbouwhuis"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "Kadaster / PDOK",
+    "AHN"
+  ],
+  "tags": [
+    "missions"
+  ]
+}

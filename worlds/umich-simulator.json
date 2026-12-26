@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "umich-simulator",
+  "checked": "2026-12-27",
+  "name": "UMich Simulator",
+  "place": "Ann Arbor",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Central Campus of the University of Michigan on foot, by scooter, golf cart or jetpack",
+  "center": {
+    "lat": 42.2769,
+    "lon": -83.7381
+  },
+  "play": "https://umichsim.com/",
+  "links": [
+    {
+      "title": "Spencer Smith on X",
+      "url": "https://x.com/Spencer7Smith/status/2136916445124518060"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Spencer Smith",
+      "url": "https://x.com/Spencer7Smith"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "USGS 3DEP",
+    "NAIP"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

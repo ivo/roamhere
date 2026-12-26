@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "little-zurich",
+  "checked": "2026-12-27",
+  "name": "Little Zürich",
+  "place": "Zurich",
+  "country": [
+    "CH"
+  ],
+  "kind": "city",
+  "summary": "Drive the trams and buses of Zurich by the real timetable, or get around on foot and by air",
+  "center": {
+    "lat": 47.3722,
+    "lon": 8.5388
+  },
+  "play": "https://littlezurich.edgarcosta.ch/",
+  "links": [
+    {
+      "title": "Edgar Costa on X",
+      "url": "https://x.com/_edgarcosta/status/2136925867653959919"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Edgar Costa",
+      "url": "https://x.com/_edgarcosta"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "ZVV",
+    "VBZ"
+  ],
+  "tags": [
+    "transit",
+    "walk",
+    "fly"
+  ]
+}
