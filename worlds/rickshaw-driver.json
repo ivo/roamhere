@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "rickshaw-driver",
+  "checked": "2026-12-27",
+  "name": "Rickshaw Driver",
+  "place": "Pune",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Drive an auto-rickshaw through Pune, pick people up, haggle over the fare and mind the cows",
+  "center": {
+    "lat": 18.5195,
+    "lon": 73.8553
+  },
+  "play": "https://rickshawdriver.com/",
+  "links": [
+    {
+      "title": "Citylights, games in Indian cities",
+      "url": "https://citylights.sayjavajava.com/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Andreas"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions",
+    "multiplayer"
+  ]
+}
