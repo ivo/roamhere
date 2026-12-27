@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "taif",
+  "checked": "2026-12-27",
+  "name": "Taif",
+  "place": "Taif",
+  "country": [
+    "SA"
+  ],
+  "kind": "city",
+  "summary": "Walk or drive from Al Hada down to Taif, do missions and mind the speed cameras. In Arabic",
+  "center": {
+    "lat": 21.279,
+    "lon": 40.408
+  },
+  "play": "https://taif-game.netlify.app",
+  "links": [
+    {
+      "title": "Mohammed Alshehri on X",
+      "url": "https://x.com/engmfsh/status/2136937272742474150"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mohammed Alshehri",
+      "url": "https://x.com/engmfsh"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Mapzen Terrain Tiles"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}
