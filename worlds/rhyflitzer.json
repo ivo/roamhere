@@ -21,7 +21,7 @@
   ],
   "engine": "three.js",
   "data": ["OpenStreetMap", "swisstopo", "LGL Baden-Württemberg"],
-  "tags": ["walk", "drive", "multiplayer", "missions", "history"],
+  "tags": ["walk", "drive", "multiplayer", "missions"],
   "source": {
     "url": "https://github.com/freaxnx01/game-rhyflitzer",
     "licence": "MIT"

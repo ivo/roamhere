@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-san-francisco",
+  "checked": "2026-12-27",
+  "name": "Slop San Francisco",
+  "place": "San Francisco",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "The downtown streets on foot, by car or by bike, and a flight over the foggy bay",
+  "center": {
+    "lat": 37.789,
+    "lon": -122.401
+  },
+  "play": "https://unable12.github.io/slop-sanfrancisco/",
+  "makers": [
+    {
+      "name": "@unable0_",
+      "url": "https://x.com/unable0_"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/unable12/slop-sanfrancisco",
+    "licence": "MIT"
+  }
+}

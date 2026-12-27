@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "caltech-simulator",
+  "checked": "2026-12-27",
+  "name": "Caltech Simulator",
+  "place": "Pasadena",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "The Caltech campus at real size, on foot or in flight",
+  "center": {
+    "lat": 34.1377,
+    "lon": -118.1253
+  },
+  "play": "https://www.caltechsimulator.com/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Richard Feng",
+      "url": "https://x.com/richard____feng"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

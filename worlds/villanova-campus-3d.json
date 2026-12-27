@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "villanova-campus-3d",
+  "checked": "2026-12-27",
+  "name": "Villanova Campus 3D",
+  "place": "Villanova",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Walk or fly around the campus, or take a guided tour",
+  "center": {
+    "lat": 40.037,
+    "lon": -75.343
+  },
+  "play": "https://villanova-3d-xi.vercel.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Christian Marinas",
+      "url": "https://x.com/cmarinas0"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

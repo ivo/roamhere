@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-madrid",
+  "checked": "2026-12-27",
+  "name": "Slop Madrid",
+  "place": "Madrid",
+  "country": [
+    "ES"
+  ],
+  "kind": "district",
+  "summary": "The historic centre with Sol, Gran Vía and Cibeles on foot, by car, by bike or in the air",
+  "center": {
+    "lat": 40.4169,
+    "lon": -3.7035
+  },
+  "play": "https://germanpadua.github.io/slop-madrid/",
+  "makers": [
+    {
+      "name": "germanpadua",
+      "url": "https://github.com/germanpadua"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/germanpadua/slop-madrid",
+    "licence": "MIT"
+  }
+}

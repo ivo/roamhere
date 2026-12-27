@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "sfu-simulator",
+  "checked": "2026-12-27",
+  "name": "SFU Simulator",
+  "place": "Burnaby",
+  "country": [
+    "CA"
+  ],
+  "kind": "campus",
+  "summary": "Raccoons took ten of your things. Walk, bike or skydive to get them back",
+  "center": {
+    "lat": 49.2781,
+    "lon": -122.9199
+  },
+  "play": "https://sfusimulator.com/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kuldip K"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "missions"
+  ]
+}

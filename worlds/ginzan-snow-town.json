@@ -1,0 +1,26 @@
+{
+  "roamhere": "0.1",
+  "id": "ginzan-snow-town",
+  "checked": "2026-12-27",
+  "name": "Ginzan: Snow Town at Night",
+  "place": "Obanazawa",
+  "country": [
+    "JP"
+  ],
+  "kind": "district",
+  "summary": "Light the lamps along the river of the hot spring town and pack snowballs",
+  "center": {
+    "lat": 38.5706,
+    "lon": 140.5306
+  },
+  "play": "https://meek-squirrel-7afdd1.netlify.app/",
+  "links": [
+    {
+      "title": "Ginzan on VibeGamer",
+      "url": "https://vibegamer.io/game/ginzan-snow-town"
+    }
+  ],
+  "tags": [
+    "walk"
+  ]
+}

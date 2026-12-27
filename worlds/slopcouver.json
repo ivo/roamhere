@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "slopcouver",
+  "checked": "2026-12-27",
+  "name": "Slopcouver",
+  "place": "Vancouver",
+  "country": [
+    "CA"
+  ],
+  "kind": "city",
+  "summary": "Downtown on foot, by car or bike, in a kayak or as a goose",
+  "center": {
+    "lat": 49.2827,
+    "lon": -123.1207
+  },
+  "play": "https://slopcouver.ca/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "@slopcouver",
+      "url": "https://x.com/slopcouver"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "boat"
+  ]
+}

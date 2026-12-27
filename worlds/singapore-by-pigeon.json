@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "singapore-by-pigeon",
+  "checked": "2026-12-27",
+  "name": "Singapore, by pigeon",
+  "place": "Singapore",
+  "country": [
+    "SG"
+  ],
+  "kind": "city",
+  "summary": "Fly through the real streets of Singapore as a pigeon",
+  "center": {
+    "lat": 1.286,
+    "lon": 103.853
+  },
+  "play": "https://sgpigeon.com/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Lim Jian Yang",
+      "url": "https://x.com/jianyanglim01"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "fly"
+  ]
+}

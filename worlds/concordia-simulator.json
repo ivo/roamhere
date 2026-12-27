@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "concordia-simulator",
+  "checked": "2026-12-27",
+  "name": "Concordia Simulator",
+  "place": "Montreal",
+  "country": [
+    "CA"
+  ],
+  "kind": "campus",
+  "summary": "Both Concordia campuses, with a shuttle between them and challenges to finish",
+  "center": {
+    "lat": 45.4971,
+    "lon": -73.5788
+  },
+  "play": "https://concordia-simulator.concordiauniversity.workers.dev/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Levon Kadehjian"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

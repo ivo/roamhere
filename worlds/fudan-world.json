@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "fudan-world",
+  "checked": "2026-12-27",
+  "name": "Fudan World",
+  "place": "Shanghai",
+  "country": [
+    "CN"
+  ],
+  "kind": "campus",
+  "summary": "The Handan campus of Fudan University on foot, by bike or in flight. In Chinese",
+  "center": {
+    "lat": 31.2989,
+    "lon": 121.5036
+  },
+  "play": "https://realhansguo-ai.github.io/fudan-world/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Hans Guo 郭浩伯"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/realhansguo-ai/fudan-world",
+    "licence": "no licence"
+  }
+}

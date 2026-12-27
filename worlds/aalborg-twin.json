@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "aalborg-twin",
+  "checked": "2026-12-27",
+  "name": "Aalborg Twin",
+  "place": "Aalborg",
+  "country": [
+    "DK"
+  ],
+  "kind": "city",
+  "summary": "The old town and the harbour front on foot, by car or by bike. In Danish and English",
+  "center": {
+    "lat": 57.0488,
+    "lon": 9.9217
+  },
+  "play": "https://askonring.github.io/aalborg-twin/",
+  "makers": [
+    {
+      "name": "askonring",
+      "url": "https://github.com/askonring"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "ads": "Logo of the sponsor Ramboll",
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/askonring/aalborg-twin",
+    "licence": "MIT"
+  }
+}

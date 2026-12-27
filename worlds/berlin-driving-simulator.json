@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "berlin-driving-simulator",
+  "checked": "2026-12-27",
+  "name": "Berlin Driving Simulator",
+  "place": "Berlin",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "The streets inside the Ringbahn on foot, by car, by bike or in the air",
+  "center": {
+    "lat": 52.517,
+    "lon": 13.3889
+  },
+  "play": "https://www.aaronjcunningham.com/play/berlin",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "@Aaron_1337",
+      "url": "https://x.com/Aaron_1337"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}

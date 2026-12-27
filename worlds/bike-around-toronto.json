@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "bike-around-toronto",
+  "checked": "2026-12-27",
+  "name": "Bike Around Toronto",
+  "place": "Toronto",
+  "country": [
+    "CA"
+  ],
+  "kind": "city",
+  "summary": "Ride through downtown, Chinatown and out to the Islands",
+  "center": {
+    "lat": 43.6535,
+    "lon": -79.3839
+  },
+  "play": "https://bikearoundtoronto.com",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "@simplysneville",
+      "url": "https://x.com/simplysneville"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

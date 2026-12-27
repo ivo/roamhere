@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-utrecht",
+  "checked": "2026-12-27",
+  "name": "Slop Utrecht",
+  "place": "Utrecht",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "The whole street map on foot, by car, by bike, by cargo bike or in the air",
+  "center": {
+    "lat": 52.088,
+    "lon": 5.12
+  },
+  "play": "https://bertt.github.io/slop-utrecht/",
+  "makers": [
+    {
+      "name": "@berttemme",
+      "url": "https://x.com/berttemme"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/bertt/slop-utrecht",
+    "licence": "MIT"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "euc-thrills-sf",
+  "checked": "2026-12-27",
+  "name": "SF Spin-off: EUC Thrills",
+  "place": "San Francisco",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Ride an electric unicycle over the hills of San Francisco",
+  "center": {
+    "lat": 37.793,
+    "lon": -122.396
+  },
+  "play": "https://vibezzzcoder.github.io/euc-sanfrancisco/",
+  "makers": [
+    {
+      "name": "VibezZzCoder",
+      "url": "https://github.com/vibezzzcoder"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ],
+  "source": {
+    "url": "https://github.com/VibezZzCoder/euc-sanfrancisco",
+    "licence": "MIT"
+  }
+}

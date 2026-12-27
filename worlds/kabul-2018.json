@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "kabul-2018",
+  "checked": "2026-12-27",
+  "name": "Kabul 2018: Streets of Afghanistan",
+  "place": "Kabul",
+  "country": [
+    "AF"
+  ],
+  "kind": "district",
+  "summary": "Walk past the bakeries of Mandawi Bazaar or drive a yellow taxi",
+  "center": {
+    "lat": 34.517,
+    "lon": 69.179
+  },
+  "play": "https://game.tamimdostyar.com",
+  "links": [
+    {
+      "title": "Kabul 2018 on VibeGamer",
+      "url": "https://vibegamer.io/game/gta-afghanistan"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Tamim Dostyar"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive"
+  ]
+}

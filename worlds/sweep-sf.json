@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "sweep-sf",
+  "checked": "2026-12-27",
+  "name": "Sweep SF",
+  "place": "San Francisco",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Drive a cleaning truck to the city's real street-cleaning reports",
+  "center": {
+    "lat": 37.7694,
+    "lon": -122.427
+  },
+  "play": "https://sweepsf.nicolas.dev/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nicolas Grenié",
+      "url": "https://x.com/picsoung"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

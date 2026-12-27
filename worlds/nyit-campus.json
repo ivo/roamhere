@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "nyit-campus",
+  "checked": "2026-12-27",
+  "name": "NYIT Campus",
+  "place": "Old Westbury",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "The Long Island campus on foot or by bike, with 17 places to find",
+  "center": {
+    "lat": 40.813,
+    "lon": -73.605
+  },
+  "play": "https://collegeworld-nine.vercel.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Vighanesh Gaund"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "soma-drive",
+  "checked": "2026-12-27",
+  "name": "SoMa Drive",
+  "place": "San Francisco",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Drive a sports car along the Embarcadero and around South Park",
+  "center": {
+    "lat": 37.7815,
+    "lon": -122.392
+  },
+  "play": "https://www.hashimkhawaja.com/drive-around-soma",
+  "links": [
+    {
+      "title": "SoMa Drive on VibeGamer",
+      "url": "https://vibegamer.io/game/soma-drive"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Hashim Khawaja",
+      "url": "https://www.hashimkhawaja.com/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive"
+  ]
+}

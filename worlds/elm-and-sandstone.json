@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "elm-and-sandstone",
+  "checked": "2026-12-27",
+  "name": "Elm & Sandstone",
+  "place": "Melbourne",
+  "country": [
+    "AU"
+  ],
+  "kind": "campus",
+  "summary": "The University of Melbourne in autumn, on foot or by bike",
+  "center": {
+    "lat": -37.7983,
+    "lon": 144.961
+  },
+  "play": "https://unimelb-campus-tour.vercel.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ishan Deshpande"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

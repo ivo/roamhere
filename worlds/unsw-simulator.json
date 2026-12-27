@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "unsw-simulator",
+  "checked": "2026-12-27",
+  "name": "UNSW Simulator",
+  "place": "Sydney",
+  "country": [
+    "AU"
+  ],
+  "kind": "campus",
+  "summary": "The Kensington campus on foot, with landmarks to find",
+  "center": {
+    "lat": -33.9173,
+    "lon": 151.2313
+  },
+  "play": "https://unsw-simulator.vercel.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "dabeastry"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

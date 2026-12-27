@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "republica-zombie-tucuman",
+  "checked": "2026-12-27",
+  "name": "República Zombie",
+  "place": "San Miguel de Tucumán",
+  "country": [
+    "AR"
+  ],
+  "kind": "district",
+  "summary": "Hold Plaza Independencia against waves of zombies. In Spanish",
+  "center": {
+    "lat": -26.8304,
+    "lon": -65.2038
+  },
+  "play": "https://josemarindelafuente.github.io/Republica-Zombie-Tucuman/",
+  "makers": [
+    {
+      "name": "josemarindelafuente",
+      "url": "https://github.com/josemarindelafuente"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ],
+  "source": {
+    "url": "https://github.com/josemarindelafuente/Republica-Zombie-Tucuman",
+    "licence": "MIT"
+  }
+}

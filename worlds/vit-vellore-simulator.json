@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "vit-vellore-simulator",
+  "checked": "2026-12-27",
+  "name": "VIT Vellore Simulator",
+  "place": "Vellore",
+  "country": [
+    "IN"
+  ],
+  "kind": "campus",
+  "summary": "The VIT campus on foot or by bike, with 33 places to find",
+  "center": {
+    "lat": 12.9692,
+    "lon": 79.1559
+  },
+  "play": "https://thanmayroobanathans.github.io/vit-sim/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "S Thanmay Rooba Nathan"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ],
+  "source": {
+    "url": "https://github.com/thanmayroobanathans/vit-sim",
+    "licence": "MIT"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "almaty-by-bicycle",
+  "checked": "2026-12-27",
+  "name": "Almaty by Bicycle",
+  "place": "Almaty",
+  "country": [
+    "KZ"
+  ],
+  "kind": "city",
+  "summary": "The whole city on a bike, from the flats up into the mountains",
+  "center": {
+    "lat": 43.259,
+    "lon": 76.953
+  },
+  "play": "https://almaty-2026.sskd.tech/?lang=en",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "etozhealkhipce",
+      "url": "https://github.com/etozhealkhipce"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

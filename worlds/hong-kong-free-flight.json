@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "hong-kong-free-flight",
+  "checked": "2026-12-27",
+  "name": "Hong Kong Free Flight",
+  "place": "Hong Kong",
+  "country": [
+    "HK"
+  ],
+  "kind": "city",
+  "summary": "Walk Temple Street, drive through Mong Kok, cross the harbour by boat, or fly",
+  "center": {
+    "lat": 22.305,
+    "lon": 114.17
+  },
+  "play": "https://aaronbuilder.com/hk",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "boat"
+  ]
+}

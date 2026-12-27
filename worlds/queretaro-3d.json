@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "queretaro-3d",
+  "checked": "2026-12-27",
+  "name": "Querétaro 3D",
+  "place": "Querétaro",
+  "country": [
+    "MX"
+  ],
+  "kind": "city",
+  "summary": "Drive past the aqueduct and through the historic centre in a pickup, a car or a bus. In Spanish",
+  "center": {
+    "lat": 20.5931,
+    "lon": -100.38
+  },
+  "play": "https://queretaro-en-3d.vercel.app/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Isaac Capitanachi",
+      "url": "https://github.com/isaaccapitanachi"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "AWS Terrain Tiles"
+  ],
+  "tags": [
+    "drive"
+  ]
+}

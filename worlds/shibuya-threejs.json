@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "shibuya-threejs",
+  "checked": "2026-12-27",
+  "name": "Shibuya Three.js",
+  "place": "Tokyo",
+  "country": [
+    "JP"
+  ],
+  "kind": "district",
+  "summary": "Wait for green at the scramble crossing, then walk, take a taxi, cycle or fly on",
+  "center": {
+    "lat": 35.6595,
+    "lon": 139.7005
+  },
+  "play": "https://shibuya.kumodeck.app/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "@sara_kumodeck",
+      "url": "https://x.com/sara_kumodeck"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "PLATEAU",
+    "OpenStreetMap"
+  ],
+  "ads": "Banner of the host KUMODeck",
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}

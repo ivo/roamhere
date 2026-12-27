@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "leigh-simulator",
+  "checked": "2026-12-27",
+  "name": "Leigh Simulator",
+  "place": "San José",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Walk the quad of Leigh High School, shoot hoops and meet friends",
+  "center": {
+    "lat": 37.2527,
+    "lon": -121.9427
+  },
+  "play": "https://leigh-simulator.vercel.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mateo Sosa",
+      "url": "https://x.com/mateososaa04"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "multiplayer"
+  ]
+}

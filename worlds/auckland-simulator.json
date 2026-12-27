@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "auckland-simulator",
+  "checked": "2026-12-27",
+  "name": "Auckland Simulator",
+  "place": "Auckland",
+  "country": [
+    "NZ"
+  ],
+  "kind": "campus",
+  "summary": "The city campus on foot, by car, bike or scooter, or in a glider",
+  "center": {
+    "lat": -36.8523,
+    "lon": 174.7691
+  },
+  "play": "https://campus.akldev.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Chethan Vasthaw Tippani"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-barcelona",
+  "checked": "2026-12-27",
+  "name": "Slop Barcelona",
+  "place": "Barcelona",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "The Eixample, the old town and the port on foot, by taxi, by bike or in the air. In Spanish",
+  "center": {
+    "lat": 41.3917,
+    "lon": 2.1649
+  },
+  "play": "https://biko8.github.io/slop-barcelona/",
+  "makers": [
+    {
+      "name": "biko8",
+      "url": "https://github.com/biko8"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/biko8/slop-barcelona",
+    "licence": "MIT"
+  }
+}

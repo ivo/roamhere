@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "simulador-unal-bogota",
+  "checked": "2026-12-27",
+  "name": "Simulador UNAL Bogotá",
+  "place": "Bogotá",
+  "country": [
+    "CO"
+  ],
+  "kind": "campus",
+  "summary": "The Ciudad Universitaria on foot or by bike. In Spanish",
+  "center": {
+    "lat": 4.6382,
+    "lon": -74.084
+  },
+  "play": "https://unal-simulator.vercel.app/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Camilo",
+      "url": "https://x.com/itscamilox"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

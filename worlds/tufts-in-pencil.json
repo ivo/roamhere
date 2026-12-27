@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "tufts-in-pencil",
+  "checked": "2026-12-27",
+  "name": "Tufts Simulator by Susie Li",
+  "place": "Medford",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "A snowy Tufts drawn in coloured pencil, on foot, on wheels or on an elephant",
+  "center": {
+    "lat": 42.4075,
+    "lon": -71.119
+  },
+  "play": "https://susiesyli.com/tuftssim/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Susie S.Y. Li",
+      "url": "https://x.com/susiesyli_"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

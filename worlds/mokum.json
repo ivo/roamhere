@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "mokum",
+  "checked": "2026-12-27",
+  "name": "Mokum",
+  "place": "Amsterdam",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Open world along the canals on foot, by boat, or in the water",
+  "center": {
+    "lat": 52.3676,
+    "lon": 4.885
+  },
+  "play": "https://jack.here/mokum",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jack",
+      "url": "https://x.com/itsjack"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "3DBAG",
+    "PDOK"
+  ],
+  "tags": [
+    "walk",
+    "boat",
+    "missions"
+  ]
+}

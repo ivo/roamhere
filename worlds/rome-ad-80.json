@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "rome-ad-80",
+  "checked": "2026-12-27",
+  "name": "Rome, AD 80",
+  "place": "Rome",
+  "country": [
+    "IT"
+  ],
+  "kind": "city",
+  "summary": "Walk through ancient Rome on the opening day of the Colosseum",
+  "center": {
+    "lat": 41.8902,
+    "lon": 12.4922
+  },
+  "play": "https://evanbuilds68.github.io/rome/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Evan",
+      "url": "https://x.com/evanbuilds68"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "pripyat-1986",
+  "checked": "2026-12-27",
+  "name": "Pripyat, 25 April 1986",
+  "place": "Pripyat",
+  "country": [
+    "UA"
+  ],
+  "kind": "city",
+  "summary": "Walk through the town on the day before the accident, then turn the years to today",
+  "center": {
+    "lat": 51.4045,
+    "lon": 30.0542
+  },
+  "play": "https://pripyat.ohscene.com/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "@0xnickonchain",
+      "url": "https://x.com/0xnickonchain"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

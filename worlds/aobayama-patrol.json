@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "aobayama-patrol",
+  "checked": "2026-12-27",
+  "name": "Kenichi's Aobayama Patrol",
+  "place": "Sendai",
+  "country": [
+    "JP"
+  ],
+  "kind": "campus",
+  "summary": "Chase bears off the Aobayama campus of Tohoku University, or just walk around. In Japanese",
+  "center": {
+    "lat": 38.258,
+    "lon": 140.835
+  },
+  "play": "https://kenichi-aobayama-pc.pages.dev/",
+  "links": [
+    {
+      "title": "Kenichi's Aobayama Patrol on VibeGamer",
+      "url": "https://vibegamer.io/game/aobayama-patrol"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

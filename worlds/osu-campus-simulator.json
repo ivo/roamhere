@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "osu-campus-simulator",
+  "checked": "2026-12-27",
+  "name": "OSU Campus Simulator",
+  "place": "Columbus",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Ohio State on foot, with a jetpack or in a glider",
+  "center": {
+    "lat": 40.0067,
+    "lon": -83.0305
+  },
+  "play": "https://osu.badatala.com/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ankit Badatala"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

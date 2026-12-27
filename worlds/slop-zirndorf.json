@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-zirndorf",
+  "checked": "2026-12-27",
+  "name": "Slop Zirndorf",
+  "place": "Zirndorf",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "The small town in Middle Franconia on foot, by car, by bike or in the air",
+  "center": {
+    "lat": 49.4424,
+    "lon": 10.9541
+  },
+  "play": "https://zirndorf.nullzwo.dev/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Danny02",
+      "url": "https://github.com/Danny02"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}

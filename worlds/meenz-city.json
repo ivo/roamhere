@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "meenz-city",
+  "checked": "2026-12-27",
+  "name": "Meenz City",
+  "place": "Mainz",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "From the cathedral over the bridge to Kastel, with jobs and the police. In the local dialect",
+  "center": {
+    "lat": 49.999,
+    "lon": 8.274
+  },
+  "play": "https://rheinbot.github.io/meenz-city/",
+  "makers": [
+    {
+      "name": "rheinbot",
+      "url": "https://github.com/rheinbot"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ],
+  "source": {
+    "url": "https://github.com/rheinbot/meenz-city",
+    "licence": "AGPL-3.0"
+  }
+}

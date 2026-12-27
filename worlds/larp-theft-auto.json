@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "larp-theft-auto",
+  "checked": "2026-12-27",
+  "name": "Larp Theft Auto: The 6",
+  "place": "Toronto",
+  "country": [
+    "CA"
+  ],
+  "kind": "city",
+  "summary": "From the Humber Bay Arch Bridge to Sugar Beach, with seven parody characters",
+  "center": {
+    "lat": 43.642,
+    "lon": -79.365
+  },
+  "play": "https://gta-the-6.onrender.com/explore.html",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "seifos",
+      "url": "https://x.com/seifos"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}

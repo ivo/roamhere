@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "drive-boston",
+  "checked": "2026-12-27",
+  "name": "DriveBoston",
+  "place": "Boston",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "From Fenway to Downtown and Chinatown by car, motorbike or helicopter, or on foot",
+  "center": {
+    "lat": 42.3503,
+    "lon": -71.078
+  },
+  "play": "https://markleary.github.io/drive-boston/",
+  "makers": [
+    {
+      "name": "markleary",
+      "url": "https://github.com/markleary"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/markleary/drive-boston",
+    "licence": "no licence"
+  }
+}

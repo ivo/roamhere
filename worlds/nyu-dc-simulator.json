@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "nyu-dc-simulator",
+  "checked": "2026-12-27",
+  "name": "NYU DC Simulator",
+  "place": "Washington",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "NYU Washington, DC and the streets of downtown on foot",
+  "center": {
+    "lat": 38.904,
+    "lon": -77.03
+  },
+  "play": "https://notnyudc.com/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Linhua Zhou",
+      "url": "https://x.com/LinhuaZhouappx"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

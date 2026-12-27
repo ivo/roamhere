@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-seattle",
+  "checked": "2026-12-27",
+  "name": "Slop Seattle",
+  "place": "Seattle",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "From Elliott Bay to Green Lake on foot, by car, by bike or by helicopter",
+  "center": {
+    "lat": 47.6205,
+    "lon": -122.3493
+  },
+  "play": "https://treycausey.github.io/slop-seattle/",
+  "makers": [
+    {
+      "name": "treycausey",
+      "url": "https://github.com/treycausey"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/treycausey/slop-seattle",
+    "licence": "MIT"
+  }
+}

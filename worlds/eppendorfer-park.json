@@ -1,0 +1,28 @@
+{
+  "roamhere": "0.1",
+  "id": "eppendorfer-park",
+  "checked": "2026-12-27",
+  "name": "Eppendorfer Park",
+  "place": "Hamburg",
+  "country": [
+    "DE"
+  ],
+  "kind": "site",
+  "summary": "Stroll through the park with other players, race bikes and try the park games",
+  "center": {
+    "lat": 53.588,
+    "lon": 9.979
+  },
+  "play": "https://eppendorferpark.com",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "multiplayer"
+  ]
+}

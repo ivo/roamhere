@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "baku-metro",
+  "checked": "2026-12-27",
+  "name": "Baku Metro",
+  "place": "Baku",
+  "country": [
+    "AZ"
+  ],
+  "kind": "city",
+  "summary": "Walk through 21 metro stations, ride the trains and drive one yourself",
+  "center": {
+    "lat": 40.379,
+    "lon": 49.83
+  },
+  "play": "https://metro.ulamagames.org/",
+  "links": [
+    {
+      "title": "Baku Metro on VibeGamer",
+      "url": "https://vibegamer.io/game/baku-metro"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ulama Games"
+    }
+  ],
+  "tags": [
+    "walk",
+    "transit"
+  ]
+}

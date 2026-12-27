@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "jaipur-3d",
+  "checked": "2026-12-27",
+  "name": "Jaipur 3D",
+  "place": "Jaipur",
+  "country": [
+    "IN"
+  ],
+  "kind": "district",
+  "summary": "Past the Hawa Mahal in an auto-rickshaw, on a scooter, in a cycle rickshaw or a car",
+  "center": {
+    "lat": 26.9239,
+    "lon": 75.8267
+  },
+  "play": "https://janigam.github.io/jaipur/",
+  "makers": [
+    {
+      "name": "JaNigam",
+      "url": "https://github.com/janigam"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Microsoft Building Footprints"
+  ],
+  "tags": [
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/JaNigam/jaipur",
+    "licence": "no licence"
+  }
+}

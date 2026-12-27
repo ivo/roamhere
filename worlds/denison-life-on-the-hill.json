@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "denison-life-on-the-hill",
+  "checked": "2026-12-27",
+  "name": "Life on the Hill",
+  "place": "Granville",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Denison University in four seasons, with student stories and places to find",
+  "center": {
+    "lat": 40.0747,
+    "lon": -82.525
+  },
+  "play": "https://denison-life-on-the-hill.lazizbek-5249.chatgpt.site/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Shokhijakhon Rasulov"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "missions"
+  ]
+}

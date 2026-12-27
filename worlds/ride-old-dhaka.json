@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-old-dhaka",
+  "checked": "2026-12-27",
+  "name": "Ride Old Dhaka",
+  "place": "Dhaka",
+  "country": [
+    "BD"
+  ],
+  "kind": "district",
+  "summary": "Fly over Old Dhaka, land on a bike and ride its narrow streets",
+  "center": {
+    "lat": 23.7104,
+    "lon": 90.4074
+  },
+  "play": "https://prince4331.github.io/ride-old-dhaka/",
+  "makers": [
+    {
+      "name": "prince4331",
+      "url": "https://github.com/prince4331"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/prince4331/ride-old-dhaka",
+    "licence": "no licence"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "drive-slovenia",
+  "checked": "2026-12-27",
+  "name": "Drive Slovenia",
+  "place": "Slovenia (whole country)",
+  "country": [
+    "SI"
+  ],
+  "kind": "country",
+  "summary": "The roads of the whole country by car, from Ljubljana to the Vršič Pass",
+  "center": {
+    "lat": 46.05,
+    "lon": 14.508
+  },
+  "play": "https://driveslovenia.com/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Tina Mrak",
+      "url": "https://x.com/TinaMrak"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "multiplayer"
+  ]
+}

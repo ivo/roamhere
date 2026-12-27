@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "qala-drive",
+  "checked": "2026-12-27",
+  "name": "Qala Drive",
+  "place": "Astana",
+  "country": [
+    "KZ"
+  ],
+  "kind": "city",
+  "summary": "Eight cars on the real streets of Astana, alone or online. In Russian",
+  "center": {
+    "lat": 51.128,
+    "lon": 71.43
+  },
+  "play": "https://qaladrive.github.io/",
+  "makers": [
+    {
+      "name": "qaladrive",
+      "url": "https://github.com/qaladrive"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "multiplayer"
+  ],
+  "source": {
+    "url": "https://github.com/qaladrive/qaladrive.github.io",
+    "licence": "own terms"
+  }
+}

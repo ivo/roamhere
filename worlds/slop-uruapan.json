@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-uruapan",
+  "checked": "2026-12-27",
+  "name": "Slop Uruapan",
+  "place": "Uruapan",
+  "country": [
+    "MX"
+  ],
+  "kind": "city",
+  "summary": "The historic centre and the city on foot, by car, by bike or by helicopter. In Spanish",
+  "center": {
+    "lat": 19.4211,
+    "lon": -102.0638
+  },
+  "play": "https://riantorres1975.github.io/slop-uruapan/",
+  "makers": [
+    {
+      "name": "riantorres1975",
+      "url": "https://github.com/riantorres1975"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/riantorres1975/slop-uruapan",
+    "licence": "MIT"
+  }
+}

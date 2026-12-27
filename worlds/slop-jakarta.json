@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-jakarta",
+  "checked": "2026-12-27",
+  "name": "Slop Jakarta",
+  "place": "Jakarta",
+  "country": [
+    "ID"
+  ],
+  "kind": "city",
+  "summary": "The streets of Jakarta by taxi, by bike, by helicopter or on foot",
+  "center": {
+    "lat": -6.2,
+    "lon": 106.83
+  },
+  "play": "https://jakarta.brianrianrehan.com/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "brianrianrehan",
+      "url": "https://github.com/brianrianrehan"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}

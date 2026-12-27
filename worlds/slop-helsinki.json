@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-helsinki",
+  "checked": "2026-12-27",
+  "name": "Slop Helsinki",
+  "place": "Helsinki",
+  "country": [
+    "FI"
+  ],
+  "kind": "city",
+  "summary": "The city on foot, by car, by bike, by cargo bike or in the air",
+  "center": {
+    "lat": 60.169,
+    "lon": 24.9475
+  },
+  "play": "https://kinotus.github.io/slop-helsinki/",
+  "makers": [
+    {
+      "name": "kinotus",
+      "url": "https://github.com/kinotus"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/kinotus/slop-helsinki",
+    "licence": "MIT"
+  }
+}

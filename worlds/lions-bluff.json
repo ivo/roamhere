@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "lions-bluff",
+  "checked": "2026-12-27",
+  "name": "Lions Bluff",
+  "place": "Los Angeles",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Loyola Marymount University and Playa del Rey on a summer evening",
+  "center": {
+    "lat": 33.97,
+    "lon": -118.417
+  },
+  "play": "https://octaviompcareer-lab.github.io/LMU-Simulator/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Octavio Mora"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "USGS 3DEP"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/octaviompcareer-lab/LMU-Simulator",
+    "licence": "MIT"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "zhb-gta",
+  "checked": "2026-12-27",
+  "name": "ZHB GTA",
+  "place": "Zaheerabad",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "The whole town by car or motorbike, with the highway and the railway station",
+  "center": {
+    "lat": 17.681,
+    "lon": 77.607
+  },
+  "play": "https://zhb-gta.vercel.app/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "vishaldev24",
+      "url": "https://github.com/vishaldev24"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "drive"
+  ]
+}

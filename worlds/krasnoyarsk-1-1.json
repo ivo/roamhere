@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "krasnoyarsk-1-1",
+  "checked": "2026-12-27",
+  "name": "Krasnoyarsk 1:1",
+  "place": "Krasnoyarsk",
+  "country": [
+    "RU"
+  ],
+  "kind": "city",
+  "summary": "Walk through 76,000 buildings and along the Yenisei. In Russian",
+  "center": {
+    "lat": 56.0134,
+    "lon": 92.8728
+  },
+  "play": "https://r1aven15.github.io/krasnoyarsk-3d/",
+  "makers": [
+    {
+      "name": "r1aven15",
+      "url": "https://github.com/r1aven15"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ],
+  "source": {
+    "url": "https://github.com/r1aven15/krasnoyarsk-3d",
+    "licence": "no licence"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "michigan-simulator-blue-bus",
+  "checked": "2026-12-27",
+  "name": "Michigan Simulator with the Blue Bus",
+  "place": "Ann Arbor",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "The campus and Ann Arbor on foot, by bike, with a jetpack or on the Blue Bus",
+  "center": {
+    "lat": 42.277,
+    "lon": -83.74
+  },
+  "play": "https://michigan-simulator.vercel.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "No Time For Puts",
+      "url": "https://x.com/HopeIsNotaHedge"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "transit"
+  ]
+}

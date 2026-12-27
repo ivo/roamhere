@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "london-loop",
+  "checked": "2026-12-27",
+  "name": "London Loop",
+  "place": "London",
+  "country": [
+    "GB"
+  ],
+  "kind": "city",
+  "summary": "From Paddington to Tower Bridge on foot, in a black cab or as a bus driver",
+  "center": {
+    "lat": 51.508,
+    "lon": -0.1281
+  },
+  "play": "https://nelsonchris1.github.io/london-loop/",
+  "makers": [
+    {
+      "name": "@Nelson_christof",
+      "url": "https://x.com/Nelson_christof"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit"
+  ],
+  "source": {
+    "url": "https://github.com/Nelsonchris1/london-loop",
+    "licence": "MIT"
+  }
+}

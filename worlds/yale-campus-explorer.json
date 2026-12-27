@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "yale-campus-explorer",
+  "checked": "2026-12-27",
+  "name": "Yale Simulator by Sasha F",
+  "place": "New Haven",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Yale on foot, by bike or in flight, with a shuttle and eight challenges",
+  "center": {
+    "lat": 41.311,
+    "lon": -72.927
+  },
+  "play": "https://yale-campus-explorer.vercel.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sasha F"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "transit",
+    "missions"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "sjsu-simulator",
+  "checked": "2026-12-27",
+  "name": "SJSU Simulator",
+  "place": "San José",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "San José State on foot, by bike or scooter, or in flight, with over 60 landmarks",
+  "center": {
+    "lat": 37.3352,
+    "lon": -121.8811
+  },
+  "play": "https://sjsu-simulator.pages.dev/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kanan Ibadzade",
+      "url": "https://x.com/kanan_ibadzade"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "multiplayer"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "srm-simulator",
+  "checked": "2026-12-27",
+  "name": "SRM Simulator",
+  "place": "Chennai",
+  "country": [
+    "IN"
+  ],
+  "kind": "campus",
+  "summary": "Get to your 8 AM class at SRM Kattankulathur before the bell",
+  "center": {
+    "lat": 12.8218,
+    "lon": 80.044
+  },
+  "play": "https://srm.airak.in/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Aira Salish"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Copernicus DEM"
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

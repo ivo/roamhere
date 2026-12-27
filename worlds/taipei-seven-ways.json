@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "taipei-seven-ways",
+  "checked": "2026-12-27",
+  "name": "Slop Taipei by sc0Vu",
+  "place": "Taipei",
+  "country": [
+    "TW"
+  ],
+  "kind": "city",
+  "summary": "Taipei on foot, by bike or car, in a plane, a UFO or a rocket",
+  "center": {
+    "lat": 25.0375,
+    "lon": 121.5637
+  },
+  "play": "https://sc0vu.github.io/slop-taipei/",
+  "makers": [
+    {
+      "name": "sc0Vu",
+      "url": "https://github.com/sc0vu"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/sc0Vu/slop-taipei",
+    "licence": "MIT"
+  }
+}

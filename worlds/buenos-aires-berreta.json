@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "buenos-aires-berreta",
+  "checked": "2026-12-27",
+  "name": "Buenos Aires Berreta",
+  "place": "Buenos Aires",
+  "country": [
+    "AR"
+  ],
+  "kind": "city",
+  "summary": "The whole city by car, on foot, by bike or in the air, or on a bus or train. In Spanish",
+  "center": {
+    "lat": -34.6083,
+    "lon": -58.3712
+  },
+  "play": "https://msantelli.github.io/slop-buenosaires/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "@mesantelli",
+      "url": "https://x.com/mesantelli"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "transit"
+  ]
+}

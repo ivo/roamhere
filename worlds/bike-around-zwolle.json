@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "bike-around-zwolle",
+  "checked": "2026-12-27",
+  "name": "Fietsen door Zwolle",
+  "place": "Zwolle",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Cycle through Zwolle in its current weather, from any street. In Dutch",
+  "center": {
+    "lat": 52.5126,
+    "lon": 6.0936
+  },
+  "play": "https://fietsendoorzwolle.nl/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Joachim Bosman"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

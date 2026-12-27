@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-singapore",
+  "checked": "2026-12-27",
+  "name": "Slop Singapore",
+  "place": "Singapore",
+  "country": [
+    "SG"
+  ],
+  "kind": "city",
+  "summary": "Walk, drive, cycle or fly from Raffles Quay and Marina Boulevard",
+  "center": {
+    "lat": 1.283,
+    "lon": 103.8515
+  },
+  "play": "https://zz85.github.io/slop-singapore/",
+  "makers": [
+    {
+      "name": "@BlurSpline",
+      "url": "https://x.com/BlurSpline"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/zz85/slop-singapore",
+    "licence": "MIT"
+  }
+}

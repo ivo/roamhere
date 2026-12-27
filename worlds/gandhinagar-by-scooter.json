@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "gandhinagar-by-scooter",
+  "checked": "2026-12-27",
+  "name": "Gandhinagar by Scooter",
+  "place": "Gandhinagar",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Ride a kick scooter through the green streets of the city",
+  "center": {
+    "lat": 23.223,
+    "lon": 72.65
+  },
+  "play": "https://www.oneandthree.in/playground/gandhinagar/scooter",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "@neo_007",
+      "url": "https://x.com/neo_007"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

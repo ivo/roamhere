@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "shanghai-roam",
+  "checked": "2026-12-27",
+  "name": "Shanghai Roam",
+  "place": "Shanghai",
+  "country": [
+    "CN"
+  ],
+  "kind": "city",
+  "summary": "All 16 districts of Shanghai on foot, by taxi, by bike or in the air. In Chinese",
+  "center": {
+    "lat": 31.2389,
+    "lon": 121.487
+  },
+  "play": "https://shanghai.datiaomao.com/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "YakirLove",
+      "url": "https://github.com/YakirLove"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}

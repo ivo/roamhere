@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "asia-university-simulator",
+  "checked": "2026-12-27",
+  "name": "Asia University Simulator",
+  "place": "Taichung",
+  "country": [
+    "TW"
+  ],
+  "kind": "campus",
+  "summary": "The campus on foot or in flight, with 16 landmark stamps. In Chinese",
+  "center": {
+    "lat": 24.0463,
+    "lon": 120.687
+  },
+  "play": "https://asia-university-simulator.vercel.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Chi-Liang Yu"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

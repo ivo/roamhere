@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "rpi-simulator",
+  "checked": "2026-12-27",
+  "name": "RPI Simulator",
+  "place": "Troy",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "The campus in the fall, in step with the time, sun and moon in Troy",
+  "center": {
+    "lat": 42.7298,
+    "lon": -73.6789
+  },
+  "play": "https://rpi-simulator.vercel.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Gavin Cheung",
+      "url": "https://x.com/gav_cheung"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "multiplayer"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "rutgers-simulator",
+  "checked": "2026-12-27",
+  "name": "Rutgers Simulator",
+  "place": "New Brunswick",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "College Avenue on foot or by bike, starting at Scott Hall",
+  "center": {
+    "lat": 40.5008,
+    "lon": -74.4474
+  },
+  "play": "https://rutgers-simulator.netlify.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Shehryar",
+      "url": "https://x.com/Shehryr_Mdassir"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

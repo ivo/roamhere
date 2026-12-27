@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "greenwich-simulator",
+  "checked": "2026-12-27",
+  "name": "Greenwich Simulator",
+  "place": "London",
+  "country": [
+    "GB"
+  ],
+  "kind": "campus",
+  "summary": "The University of Greenwich among the old naval buildings, in its current weather",
+  "center": {
+    "lat": 51.4826,
+    "lon": -0.0077
+  },
+  "play": "https://hitanshu8141.github.io/greenwichsimulator/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Hitanshu Ketan"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ],
+  "source": {
+    "url": "https://github.com/hitanshu8141/greenwichsimulator",
+    "licence": "no licence"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "roamhere": "0.1",
+  "id": "new-amsterdam-simulator",
+  "checked": "2026-12-27",
+  "name": "New Amsterdam Simulator",
+  "place": "Lower Manhattan, New York",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Walk the streets of 1660, then slide to the same spot in New York today",
+  "center": {
+    "lat": 40.704,
+    "lon": -74.013
+  },
+  "play": "https://newamsterdamsimulator.com/",
+  "makers": [
+    {
+      "name": "@levelsio",
+      "url": "https://x.com/levelsio"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "history"
+  ]
+}

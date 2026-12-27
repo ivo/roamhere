@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "spring-in-jeonju",
+  "checked": "2026-12-27",
+  "name": "Spring in Jeonju",
+  "place": "Jeonju",
+  "country": [
+    "KR"
+  ],
+  "kind": "city",
+  "summary": "Walk through the old walled city among peach blossoms. In Korean and English",
+  "center": {
+    "lat": 35.814,
+    "lon": 127.148
+  },
+  "play": "https://stockmarke.itch.io/spring-in-jeonju",
+  "links": [
+    {
+      "title": "Spring in Jeonju on VibeGamer",
+      "url": "https://vibegamer.io/game/jeonju-city-wall"
+    }
+  ],
+  "makers": [
+    {
+      "name": "stockmarke",
+      "url": "https://stockmarke.itch.io/"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

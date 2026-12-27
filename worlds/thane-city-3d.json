@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "thane-city-3d",
+  "checked": "2026-12-27",
+  "name": "Thane City 3D",
+  "place": "Thane",
+  "country": [
+    "IN"
+  ],
+  "kind": "district",
+  "summary": "From Brahmand to Ghodbunder Road on foot or by car, with missions",
+  "center": {
+    "lat": 19.244,
+    "lon": 72.969
+  },
+  "play": "https://jiwadongare-svg.github.io/thane-city-3d/",
+  "makers": [
+    {
+      "name": "jiwadongare-svg",
+      "url": "https://github.com/jiwadongare-svg"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ],
+  "source": {
+    "url": "https://github.com/jiwadongare-svg/thane-city-3d",
+    "licence": "no licence"
+  }
+}

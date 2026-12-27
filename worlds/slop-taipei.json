@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-taipei",
+  "checked": "2026-12-27",
+  "name": "Slop Taipei",
+  "place": "Taipei",
+  "country": [
+    "TW"
+  ],
+  "kind": "city",
+  "summary": "From Ximending to Taipei 101 on foot, by taxi, scooter or helicopter. In Chinese",
+  "center": {
+    "lat": 25.041,
+    "lon": 121.54
+  },
+  "play": "https://shwang1979.github.io/slop-taipei/",
+  "makers": [
+    {
+      "name": "shwang1979",
+      "url": "https://github.com/shwang1979"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/shwang1979/slop-taipei",
+    "licence": "MIT"
+  }
+}

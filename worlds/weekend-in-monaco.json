@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "weekend-in-monaco",
+  "checked": "2026-12-27",
+  "name": "A Weekend in Monaco",
+  "place": "Monaco",
+  "country": [
+    "MC"
+  ],
+  "kind": "city",
+  "summary": "You are a race driver with a weekend off: walk, shop, drive and take a yacht out",
+  "center": {
+    "lat": 43.7384,
+    "lon": 7.4246
+  },
+  "play": "https://1maxcole1-cmyk.github.io/a-weekend-in-monaco/",
+  "makers": [
+    {
+      "name": "1maxcole1-cmyk",
+      "url": "https://github.com/1maxcole1-cmyk"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "missions"
+  ],
+  "source": {
+    "url": "https://github.com/1maxcole1-cmyk/a-weekend-in-monaco",
+    "licence": "MIT"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "manchester-simulator",
+  "checked": "2026-12-27",
+  "name": "Manchester Simulator",
+  "place": "Manchester",
+  "country": [
+    "GB"
+  ],
+  "kind": "campus",
+  "summary": "The University of Manchester and Oxford Road on foot or by bike, with missions",
+  "center": {
+    "lat": 53.4668,
+    "lon": -2.2339
+  },
+  "play": "https://ammar-lby.github.io/uom-simulator/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ammar Alnwylaty"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "missions"
+  ],
+  "source": {
+    "url": "https://github.com/ammar-lby/uom-simulator",
+    "licence": "no licence"
+  }
+}

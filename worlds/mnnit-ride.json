@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "mnnit-ride",
+  "checked": "2026-12-27",
+  "name": "MNNIT Ride",
+  "place": "Prayagraj",
+  "country": [
+    "IN"
+  ],
+  "kind": "campus",
+  "summary": "Cycle around the MNNIT Allahabad campus and find 65 places",
+  "center": {
+    "lat": 25.492,
+    "lon": 81.864
+  },
+  "play": "https://mnnit-ride-seven.vercel.app/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Vatsal",
+      "url": "https://x.com/vatsal_mr56220"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

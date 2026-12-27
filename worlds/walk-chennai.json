@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "walk-chennai",
+  "checked": "2026-12-27",
+  "name": "Walk Chennai",
+  "place": "Chennai",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Walk around the temple tank in Mylapore, talk to people and buy things",
+  "center": {
+    "lat": 13.0337,
+    "lon": 80.269
+  },
+  "play": "https://1chennai-open-world--krsysdpn.onslate.in/",
+  "links": [
+    {
+      "title": "3D World Simulations",
+      "url": "https://terrablocks.de/worldsims/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "@guerilla__squad",
+      "url": "https://x.com/guerilla__squad"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "walk",
+    "drive"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-toronto-hustle",
+  "checked": "2026-12-27",
+  "name": "Slop Toronto by aalghooneh",
+  "place": "Toronto",
+  "country": [
+    "CA"
+  ],
+  "kind": "city",
+  "summary": "Downtown from the harbour to Bloor Street, with cab fares and courier jobs",
+  "center": {
+    "lat": 43.6487,
+    "lon": -79.3777
+  },
+  "play": "https://aalghooneh.github.io/slop-toronto/",
+  "makers": [
+    {
+      "name": "aalghooneh",
+      "url": "https://github.com/aalghooneh"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "missions"
+  ],
+  "source": {
+    "url": "https://github.com/aalghooneh/slop-toronto",
+    "licence": "MIT"
+  }
+}

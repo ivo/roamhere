@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-shenzhen",
+  "checked": "2026-12-27",
+  "name": "Slop Shenzhen",
+  "place": "Shenzhen",
+  "country": [
+    "CN"
+  ],
+  "kind": "city",
+  "summary": "Around the Civic Center on foot, by bike, by car or as a drone. In Chinese",
+  "center": {
+    "lat": 22.5431,
+    "lon": 114.0579
+  },
+  "play": "https://slop.sztechsafari.com/",
+  "makers": [
+    {
+      "name": "skyh24",
+      "url": "https://github.com/skyh24"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/skyh24/slop-shenzhen",
+    "licence": "MIT"
+  }
+}

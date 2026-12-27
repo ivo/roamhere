@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-shanghai",
+  "checked": "2026-12-27",
+  "name": "Slop Shanghai",
+  "place": "Shanghai",
+  "country": [
+    "CN"
+  ],
+  "kind": "district",
+  "summary": "The Bund, Lujiazui and the Huangpu, with a taxi and small jobs",
+  "center": {
+    "lat": 31.24,
+    "lon": 121.49
+  },
+  "play": "https://peihannnn.github.io/slop-shanghai/",
+  "makers": [
+    {
+      "name": "peihannnn",
+      "url": "https://github.com/peihannnn"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ],
+  "source": {
+    "url": "https://github.com/peihannnn/slop-shanghai",
+    "licence": "no licence"
+  }
+}

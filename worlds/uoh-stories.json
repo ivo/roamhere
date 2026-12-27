@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "uoh-stories",
+  "checked": "2026-12-27",
+  "name": "UOH Stories",
+  "place": "Hyderabad",
+  "country": [
+    "IN"
+  ],
+  "kind": "campus",
+  "summary": "The University of Hyderabad on foot or by bike, among its rocks and lakes",
+  "center": {
+    "lat": 17.4569,
+    "lon": 78.3265
+  },
+  "play": "https://uoh-game.vercel.app/",
+  "links": [
+    {
+      "title": "Campus Simulators",
+      "url": "https://stanfordsimulator.com/world/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jetmax"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

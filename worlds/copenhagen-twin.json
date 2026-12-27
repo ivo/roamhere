@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "copenhagen-twin",
+  "checked": "2026-12-27",
+  "name": "Copenhagen Twin",
+  "place": "Copenhagen",
+  "country": [
+    "DK"
+  ],
+  "kind": "district",
+  "summary": "The Lakes and inner Nørrebro on foot, by car, bike or boat",
+  "center": {
+    "lat": 55.687,
+    "lon": 12.563
+  },
+  "play": "https://martincollignon.github.io/copenhagen-twin/",
+  "makers": [
+    {
+      "name": "martincollignon",
+      "url": "https://github.com/martincollignon"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "boat"
+  ],
+  "source": {
+    "url": "https://github.com/martincollignon/copenhagen-twin",
+    "licence": "MIT"
+  }
+}

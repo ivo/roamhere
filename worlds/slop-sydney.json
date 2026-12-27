@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-sydney",
+  "checked": "2026-12-27",
+  "name": "Sydney",
+  "place": "Sydney",
+  "country": [
+    "AU"
+  ],
+  "kind": "city",
+  "summary": "Drive over the Harbour Bridge, walk the city centre, or fly around the Opera House",
+  "center": {
+    "lat": -33.8615,
+    "lon": 151.211
+  },
+  "play": "https://syd.maize.live/",
+  "makers": [
+    {
+      "name": "@RadWebGame",
+      "url": "https://x.com/RadWebGame"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ],
+  "source": {
+    "url": "https://github.com/doublependu/m-sydney",
+    "licence": "GPL-3.0"
+  }
+}
