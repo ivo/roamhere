@@ -6,7 +6,7 @@
   "place": "Melbourne",
   "country": ["AU"],
   "kind": "city",
-  "summary": "Walk, drive, take the tram or fly over the city",
+  "summary": "Start as a dog, then walk, drive, take the tram or fly over the city",
   "center": {
     "lat": -37.8136,
     "lon": 144.9631

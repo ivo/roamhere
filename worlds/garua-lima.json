@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "garua-lima",
+  "checked": "2026-12-27",
+  "name": "GARÚA",
+  "place": "Miraflores, Lima",
+  "country": [
+    "PE"
+  ],
+  "kind": "district",
+  "summary": "Roam the district above the Pacific on foot, by taxi or by paraglider, or play a story at night. For a fast computer",
+  "center": {
+    "lat": -12.1211,
+    "lon": -77.0297
+  },
+  "play": "https://garua-lima.pages.dev/",
+  "links": [
+    {
+      "title": "Adam Rosler on X",
+      "url": "https://x.com/adam_rosler/status/2137214499513917593"
+    },
+    {
+      "title": "How it was made",
+      "url": "https://x.com/adam_rosler/status/2136941826288574517"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Adam Rosler",
+      "url": "https://x.com/adam_rosler"
+    }
+  ],
+  "engine": "Own WebGPU engine",
+  "ai": "Claude Opus 5.6, Astra 6.3, Gemini",
+  "data": [
+    "Municipality of Miraflores"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "missions"
+  ]
+}

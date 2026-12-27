@@ -14,5 +14,5 @@
   "engine": "three.js",
   "data": ["OpenStreetMap"],
   "ads": "The creator offers advertising space on in-game billboards",
-  "tags": ["walk", "drive", "transit"]
+  "tags": ["walk", "drive", "transit", "missions"]
 }

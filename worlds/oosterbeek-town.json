@@ -38,6 +38,7 @@
     "drive",
     "fly",
     "transit",
-    "multiplayer"
+    "multiplayer",
+    "missions"
   ]
 }
