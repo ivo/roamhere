@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "tallinn-old-town",
+  "checked": "2026-12-27",
+  "name": "Tallinn Old Town",
+  "place": "Tallinn",
+  "country": [
+    "EE"
+  ],
+  "kind": "district",
+  "summary": "The old town at its true size. Walk, take a bike or fly a drone, meet others, run a race or try the bow",
+  "center": {
+    "lat": 59.437,
+    "lon": 24.7455
+  },
+  "play": "https://city.holdr.eu/",
+  "links": [
+    {
+      "title": "Kalle Raus on X",
+      "url": "https://x.com/KalleRaus/status/2137290687414730767"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kalle Raus",
+      "url": "https://x.com/KalleRaus"
+    }
+  ],
+  "data": [
+    "Estonian Land and Spatial Development Board",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "multiplayer"
+  ]
+}
