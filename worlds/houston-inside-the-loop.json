@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "houston-inside-the-loop",
+  "checked": "2026-12-27",
+  "name": "Houston · Inside the Loop",
+  "place": "Houston",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "The city inside Loop 610 on foot, by car, bike or scooter, or from a helicopter, in any light and weather",
+  "center": {
+    "lat": 29.7604,
+    "lon": -95.3698
+  },
+  "play": "https://houston.vvlabs.net/",
+  "links": [
+    {
+      "title": "Suggestion on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/19"
+    }
+  ],
+  "makers": [
+    {
+      "name": "VV Labs",
+      "url": "https://vvlabs.net/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}
