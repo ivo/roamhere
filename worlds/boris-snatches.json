@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "boris-snatches",
+  "checked": "2026-12-27",
+  "name": "Boris Snatches",
+  "place": "London",
+  "country": [
+    "GB"
+  ],
+  "kind": "city",
+  "summary": "Satire on a hire bike: snatch phones from people who never look up, and lose the police. Based on Boris Bikes",
+  "center": {
+    "lat": 51.5117,
+    "lon": -0.131
+  },
+  "play": "https://boris-snatches.pages.dev/",
+  "links": [
+    {
+      "title": "kreb on X",
+      "url": "https://x.com/kreb_ai/status/2137179643333464468"
+    }
+  ],
+  "makers": [
+    {
+      "name": "kreb",
+      "url": "https://x.com/kreb_ai"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "TfL Open Data"
+  ],
+  "tags": [
+    "bike",
+    "missions"
+  ],
+  "source": {
+    "url": "https://github.com/k-r-e-b/uk-phone-snatcher",
+    "licence": "MIT"
+  }
+}
