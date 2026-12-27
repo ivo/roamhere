@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-escapes-cape-town",
+  "checked": "2026-12-27",
+  "name": "Grand Escapes: Cape Town",
+  "place": "Cape Town",
+  "country": [
+    "ZA"
+  ],
+  "kind": "city",
+  "summary": "Walk, drive, sail and fly around Cape Town, from Camps Bay up to Table Mountain. About 230 MB on the first visit",
+  "center": {
+    "lat": -33.951,
+    "lon": 18.378
+  },
+  "play": "https://luxuryescapes.capetown/grand",
+  "links": [
+    {
+      "title": "Eugene on X",
+      "url": "https://x.com/sudo_eugene/status/2137205516661309927"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Eugene",
+      "url": "https://x.com/sudo_eugene"
+    }
+  ],
+  "ads": "The start page carries the brand of the maker’s travel company, and live radio plays in the vehicles",
+  "data": [
+    "City of Cape Town",
+    "OpenStreetMap",
+    "Google Open Buildings",
+    "Copernicus"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "fly"
+  ]
+}

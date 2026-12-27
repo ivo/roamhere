@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "prague-by-bike",
+  "checked": "2026-12-27",
+  "name": "Prague by bike",
+  "place": "Prague",
+  "country": [
+    "CZ"
+  ],
+  "kind": "district",
+  "summary": "Ride a bike through the Old Town and over Charles Bridge, freely or with a guide, and take it on the tram",
+  "center": {
+    "lat": 50.0875,
+    "lon": 14.4213
+  },
+  "play": "https://prague-by-bike.pages.dev/",
+  "links": [
+    {
+      "title": "Sebastian Pravda on X",
+      "url": "https://x.com/sebpravda/status/2137221302838861908"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sebastian Pravda",
+      "url": "https://x.com/sebpravda"
+    }
+  ],
+  "data": [
+    "IPR Praha",
+    "OpenStreetMap",
+    "PID"
+  ],
+  "tags": [
+    "bike",
+    "transit"
+  ]
+}

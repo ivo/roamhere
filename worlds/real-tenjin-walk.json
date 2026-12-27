@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "real-tenjin-walk",
+  "checked": "2026-12-27",
+  "name": "Real Tenjin Walk",
+  "place": "Tenjin, Fukuoka",
+  "country": [
+    "JP"
+  ],
+  "kind": "district",
+  "summary": "Walk through the centre of Fukuoka by day or night, from Tenjin crossing to Kego Park. In Japanese",
+  "center": {
+    "lat": 33.5911,
+    "lon": 130.3989
+  },
+  "play": "https://real-tenjin-walk.vercel.app/",
+  "links": [
+    {
+      "title": "KORO on X",
+      "url": "https://x.com/korodesign/status/2137226915018850404"
+    }
+  ],
+  "makers": [
+    {
+      "name": "KORO",
+      "url": "https://x.com/korodesign"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "PLATEAU"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

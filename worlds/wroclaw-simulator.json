@@ -8,12 +8,12 @@
     "PL"
   ],
   "kind": "city",
-  "summary": "Explore the whole city by car, bike or tourist cart, or walk and talk to people. Type in any street",
+  "summary": "Explore the whole city by car, bike, tourist cart or helicopter, or walk and talk to people. Type in any street",
   "center": {
     "lat": 51.114,
     "lon": 17.033
   },
-  "play": "https://wroclawsimulator.com",
+  "play": "https://wroclawsimulator.com/en/",
   "links": [
     {
       "title": "Tycu on X",
@@ -33,6 +33,7 @@
   "tags": [
     "walk",
     "drive",
-    "bike"
+    "bike",
+    "fly"
   ]
 }

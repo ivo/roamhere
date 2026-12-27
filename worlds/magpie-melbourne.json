@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "magpie-melbourne",
+  "checked": "2026-12-27",
+  "name": "Asshole Magpie",
+  "place": "Melbourne",
+  "country": [
+    "AU"
+  ],
+  "kind": "district",
+  "summary": "Fly a magpie through the city centre, past Flinders Street Station, and swoop people",
+  "center": {
+    "lat": -37.8178,
+    "lon": 144.9682
+  },
+  "play": "https://hypersquid.com.au/playground/magpie/",
+  "links": [
+    {
+      "title": "AI Gaming on X",
+      "url": "https://x.com/AIVideoGaming/status/2137220714138947825"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Hypersquid",
+      "url": "https://hypersquid.com.au"
+    }
+  ],
+  "data": [
+    "City of Melbourne",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "fly"
+  ]
+}
