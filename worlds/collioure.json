@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "collioure",
+  "checked": "2026-12-27",
+  "name": "Collioure on foot",
+  "place": "Collioure",
+  "country": [
+    "FR"
+  ],
+  "kind": "city",
+  "summary": "The harbour with its bell tower in the sea, the painted houses and the lanes of the Mouré, with a small corgi",
+  "center": {
+    "lat": 42.527,
+    "lon": 3.0852
+  },
+  "play": "https://frenchvillagewalks.com/walk/collioure",
+  "links": [
+    {
+      "title": "Suggestion on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/20"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rémi Pradère",
+      "url": "https://remipradere.com"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "IGN",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

@@ -27,11 +27,11 @@
   "links": [
     {
       "title": "WPI Simulator on GitHub",
-      "url": "https://github.com/doanh280605/wpi-simulator"
+      "url": "https://github.com/d0anh/wpi-simulator"
     }
   ],
   "source": {
-    "url": "https://github.com/doanh280605/wpi-simulator",
+    "url": "https://github.com/d0anh/wpi-simulator",
     "licence": "no licence"
   }
 }
