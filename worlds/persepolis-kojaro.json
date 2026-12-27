@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "persepolis-kojaro",
+  "checked": "2026-12-27",
+  "name": "Persepolis",
+  "place": "Persepolis",
+  "country": [
+    "IR"
+  ],
+  "kind": "site",
+  "summary": "Walk freely through the palaces of 2,500 years ago, take the guided tour, or compare them with today",
+  "center": {
+    "lat": 29.9352,
+    "lon": 52.8914
+  },
+  "play": "https://www.kojaro.com/3d/en/persepolis/",
+  "links": [
+    {
+      "title": "Masoud Yousefnejad on X",
+      "url": "https://x.com/MYousefnejad/status/2136842055695626723"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kojaro",
+      "url": "https://www.kojaro.com/3d/en/"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

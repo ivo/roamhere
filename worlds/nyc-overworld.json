@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "nyc-overworld",
+  "checked": "2026-12-27",
+  "name": "NYC Overworld",
+  "place": "Manhattan, New York",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Walk Manhattan at full scale, ride the subway by the real timetable, or steal a taxi. In pixel art",
+  "center": {
+    "lat": 40.758,
+    "lon": -73.9855
+  },
+  "play": "https://nycoverworld.volkopat.me",
+  "links": [
+    {
+      "title": "DP on X",
+      "url": "https://x.com/volkothoughts/status/2136902184327319957"
+    },
+    {
+      "title": "How it was made",
+      "url": "https://volkopat.me/vibe/nyc-overworld"
+    }
+  ],
+  "makers": [
+    {
+      "name": "DP",
+      "url": "https://x.com/volkothoughts"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "NYC Open Data"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "missions"
+  ]
+}

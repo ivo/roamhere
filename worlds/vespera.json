@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "vespera",
+  "checked": "2026-12-27",
+  "name": "Véspera",
+  "place": "Lisbon",
+  "country": [
+    "PT"
+  ],
+  "kind": "city",
+  "summary": "Walk, ride and sail through Lisbon in the last days before the earthquake of 1755",
+  "center": {
+    "lat": 38.7078,
+    "lon": -9.1366
+  },
+  "play": "https://games.nicks.work/lisboa1755",
+  "links": [
+    {
+      "title": "Prabhat GP’s list on X",
+      "url": "https://x.com/prabhat_pgp/status/2137069580333801754"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nick Shatilo",
+      "url": "https://x.com/nick_shatilo"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "boat",
+    "missions",
+    "history"
+  ]
+}

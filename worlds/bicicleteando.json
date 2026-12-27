@@ -16,8 +16,14 @@
   "play": "https://bicicleteando.vercel.app/",
   "links": [
     {
-      "title": "Levi on X",
-      "url": "https://x.com/leviquemero/status/2136641489023402368"
+      "title": "Nacho Iannella on X",
+      "url": "https://x.com/niachito/status/2136532741437141194"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nacho Iannella",
+      "url": "https://x.com/niachito"
     }
   ],
   "data": [

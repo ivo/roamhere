@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "mogadishu",
+  "checked": "2026-12-27",
+  "name": "Mogadishu",
+  "place": "Mogadishu",
+  "country": [
+    "SO"
+  ],
+  "kind": "city",
+  "summary": "Walk and drive between the ruins and the beach, or take a boat or a helicopter. With weapons",
+  "center": {
+    "lat": 2.0371,
+    "lon": 45.3438
+  },
+  "play": "https://mogadishu.fuckifiknow.ai/",
+  "links": [
+    {
+      "title": "Graham Smith on X",
+      "url": "https://x.com/Im_GrahamSmith/status/2137065520914379232"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Graham Smith",
+      "url": "https://x.com/Im_GrahamSmith"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "fly"
+  ]
+}

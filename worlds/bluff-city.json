@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "bluff-city",
+  "checked": "2026-12-27",
+  "name": "Bluff City",
+  "place": "Memphis",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Explore Downtown Memphis as Dre or Kit, follow the story, or roam freely with other players",
+  "center": {
+    "lat": 35.143,
+    "lon": -90.052
+  },
+  "play": "https://bluffcitygame.com",
+  "links": [
+    {
+      "title": "Memphis Merchants’ & Cotton Exchange on X",
+      "url": "https://x.com/Exchange901/status/2137079338730467529"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Memphis Merchants’ & Cotton Exchange",
+      "url": "https://x.com/Exchange901"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "multiplayer",
+    "missions"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "bike-around-dublin",
+  "checked": "2026-12-27",
+  "name": "Bike around Dublin",
+  "place": "Dublin",
+  "country": [
+    "IE"
+  ],
+  "kind": "city",
+  "summary": "Chase the thief who took your bike through the city centre, race friends, or play as a seagull",
+  "center": {
+    "lat": 53.3438,
+    "lon": -6.2546
+  },
+  "play": "https://bikearounddublin.com",
+  "links": [
+    {
+      "title": "Prabhat GP’s list on X",
+      "url": "https://x.com/prabhat_pgp/status/2137069580333801754"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rohit",
+      "url": "https://x.com/rohitguptap"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Mapzen Terrain Tiles"
+  ],
+  "tags": [
+    "bike",
+    "multiplayer",
+    "missions"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "fenlight",
+  "checked": "2026-12-27",
+  "name": "Fenlight",
+  "place": "Cambridge",
+  "country": [
+    "GB"
+  ],
+  "kind": "city",
+  "summary": "Walk down King’s Parade on an autumn afternoon, borrow a bicycle or take a punt",
+  "center": {
+    "lat": 52.2043,
+    "lon": 0.118
+  },
+  "play": "https://fenlight-chi.vercel.app",
+  "links": [
+    {
+      "title": "emily kelt on X",
+      "url": "https://x.com/emilykelt06/status/2136878540041711998"
+    }
+  ],
+  "makers": [
+    {
+      "name": "emily kelt",
+      "url": "https://x.com/emilykelt06"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Environment Agency"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "boat"
+  ]
+}

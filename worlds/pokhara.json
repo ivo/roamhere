@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "pokhara",
+  "checked": "2026-12-27",
+  "name": "Pokhara",
+  "place": "Pokhara",
+  "country": [
+    "NP"
+  ],
+  "kind": "city",
+  "summary": "Ride a scooter along Lakeside, row on Phewa Lake, or fly and paraglide below the Annapurna range",
+  "center": {
+    "lat": 28.2096,
+    "lon": 83.9596
+  },
+  "play": "https://play-pokhara.vercel.app",
+  "links": [
+    {
+      "title": "Sanjay Pahari on X",
+      "url": "https://x.com/freaktopusWho/status/2136863230647763273"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sanjay Pahari",
+      "url": "https://x.com/freaktopusWho"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/freaktopus/pokhara",
+    "licence": "MIT"
+  },
+  "engine": "Bevy",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike",
+    "walk",
+    "boat",
+    "fly"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "play-jaipur",
+  "checked": "2026-12-27",
+  "name": "जयपुर",
+  "place": "Jaipur",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Walk around Hawa Mahal and the bazaars as Arjun or Diya, fly a kite, or follow the story",
+  "center": {
+    "lat": 26.9239,
+    "lon": 75.8267
+  },
+  "play": "https://playjaipur.vercel.app/",
+  "links": [
+    {
+      "title": "Satish Jalan on X",
+      "url": "https://x.com/SatishJalan52/status/2137103693174669805"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Satish Jalan",
+      "url": "https://x.com/SatishJalan52"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

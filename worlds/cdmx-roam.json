@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "cdmx-roam",
+  "checked": "2026-12-27",
+  "name": "CDMX Roam",
+  "place": "Mexico City",
+  "country": [
+    "MX"
+  ],
+  "kind": "city",
+  "summary": "Walk or drive from Polanco and Reforma to Coyoacán and Ciudad Universitaria, with small missions",
+  "center": {
+    "lat": 19.427,
+    "lon": -99.1677
+  },
+  "play": "https://radar-normativo.com.mx/cdmx-roam",
+  "links": [
+    {
+      "title": "Prabhat GP’s list on X",
+      "url": "https://x.com/prabhat_pgp/status/2137069580333801754"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Quetzali Ramírez Guillen",
+      "url": "https://x.com/QuetzalRG"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "INEGI",
+    "Datos Abiertos CDMX"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

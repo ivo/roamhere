@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "nitj-campus-verse",
+  "checked": "2026-12-27",
+  "name": "NITJ Campus Verse",
+  "place": "Jalandhar",
+  "country": [
+    "IN"
+  ],
+  "kind": "campus",
+  "summary": "Fly over the campus of NIT Jalandhar or walk through it, search for a building and follow the way there",
+  "center": {
+    "lat": 31.396,
+    "lon": 75.535
+  },
+  "play": "https://xceed.nitj.ac.in/campusverse",
+  "links": [
+    {
+      "title": "Prabhat GP’s list on X",
+      "url": "https://x.com/prabhat_pgp/status/2137069580333801754"
+    }
+  ],
+  "makers": [
+    {
+      "name": "XCEED NITJ",
+      "url": "https://xceed.nitj.ac.in/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Esri"
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "multiplayer"
+  ]
+}

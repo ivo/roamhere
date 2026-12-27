@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "shwedagon-pagoda",
+  "checked": "2026-12-27",
+  "name": "Shwedagon Pagoda",
+  "place": "Yangon",
+  "country": [
+    "MM"
+  ],
+  "kind": "site",
+  "summary": "Leave your shoes at the gate and walk around the golden stupa, past the shrines and the pilgrims",
+  "center": {
+    "lat": 16.7983,
+    "lon": 96.1496
+  },
+  "play": "https://shwedagon.myanmars.app/",
+  "links": [
+    {
+      "title": "Saturngod on X",
+      "url": "https://x.com/saturngod/status/2137017558989472086"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Saturngod",
+      "url": "https://x.com/saturngod"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk"
+  ]
+}
