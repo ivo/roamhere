@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "gethu-theru-auto",
+  "checked": "2026-12-27",
+  "name": "Gethu Theru Auto III",
+  "place": "Chennai",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Walk along Marina Beach, take an auto-rickshaw or a car, or start in Anna Nagar or T. Nagar",
+  "center": {
+    "lat": 13.05,
+    "lon": 80.2824
+  },
+  "play": "https://an.ma/gethu/play/",
+  "links": [
+    {
+      "title": "Kishor on X",
+      "url": "https://x.com/_k1sh0r/status/2136792432184619376"
+    }
+  ],
+  "makers": [
+    {
+      "name": "VJ Anma",
+      "url": "https://x.com/vjanma"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive"
+  ]
+}
