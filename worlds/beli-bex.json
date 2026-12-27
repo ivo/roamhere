@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "beli-bex",
+  "checked": "2026-12-27",
+  "name": "BéliBex",
+  "place": "Bex",
+  "country": [
+    "CH"
+  ],
+  "kind": "city",
+  "summary": "Walk through the Swiss village of Bex as a little blue ram, with 16 missions and hidden salt crystals. In French",
+  "center": {
+    "lat": 46.2503,
+    "lon": 7.0107
+  },
+  "play": "https://www.belibex.ch/jeu/",
+  "links": [
+    {
+      "title": "Flo on X",
+      "url": "https://x.com/Fl0/status/2137167301401338295"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Flo",
+      "url": "https://x.com/Fl0"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}
