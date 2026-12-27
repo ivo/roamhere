@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "berlin-wall-1984",
+  "checked": "2026-12-27",
+  "name": "The Berlin Wall, reconstructed",
+  "place": "Berlin",
+  "country": [
+    "DE"
+  ],
+  "kind": "site",
+  "summary": "Walk along 5.3 km of the Wall's western side in June 1984 and read the graffiti. You follow a fixed line",
+  "center": {
+    "lat": 52.5075,
+    "lon": 13.38
+  },
+  "play": "https://mackgrenfell.com/berlin-wall",
+  "links": [
+    {
+      "title": "mack on X",
+      "url": "https://x.com/MackGrenfell/status/2136103754323603925"
+    },
+    {
+      "title": "Suggestion on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/15"
+    }
+  ],
+  "makers": [
+    {
+      "name": "mack",
+      "url": "https://x.com/MackGrenfell"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "tiny-biratnagar",
+  "checked": "2026-12-27",
+  "name": "Tiny Biratnagar",
+  "place": "Biratnagar",
+  "country": [
+    "NP"
+  ],
+  "kind": "city",
+  "summary": "Walk, drive or fly around the city in its current time and weather, and collect stamps at 29 places",
+  "center": {
+    "lat": 26.455,
+    "lon": 87.2718
+  },
+  "play": "https://tinybiratnagar.rusil.me/",
+  "links": [
+    {
+      "title": "Suggestion on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/16"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rusil",
+      "url": "https://github.com/RusilKoirala"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}
