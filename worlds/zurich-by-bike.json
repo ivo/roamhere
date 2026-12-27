@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "zurich-by-bike",
+  "checked": "2026-12-27",
+  "name": "Zürich by Bike",
+  "place": "Zurich",
+  "country": [
+    "CH"
+  ],
+  "kind": "city",
+  "summary": "Cycle through the Old Town and along the Limmat, take a guided tour or drive a tram",
+  "center": {
+    "lat": 47.373,
+    "lon": 8.541
+  },
+  "play": "https://zuri-bike-u9e.caffeine.xyz/",
+  "links": [
+    {
+      "title": "Red on X",
+      "url": "https://x.com/leftonredtweets/status/2137000057006121201"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Red",
+      "url": "https://x.com/leftonredtweets"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "swisstopo"
+  ],
+  "tags": [
+    "bike",
+    "transit",
+    "missions"
+  ],
+  "ads": "The logo of the app builder Caffeine appears in the game"
+}

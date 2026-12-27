@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "umeda-underground",
+  "checked": "2026-12-27",
+  "name": "Umeda Underground Dungeon Navi",
+  "place": "Osaka",
+  "country": [
+    "JP"
+  ],
+  "kind": "district",
+  "summary": "Walk through the maze of underground malls and stations in Umeda, and up to the streets. In Japanese",
+  "center": {
+    "lat": 34.7025,
+    "lon": 135.4985
+  },
+  "play": "https://umeda.zizly.co/",
+  "links": [
+    {
+      "title": "Sumihiro on X",
+      "url": "https://x.com/sumihiro/status/2137028968499024311"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sumihiro",
+      "url": "https://x.com/sumihiro"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "City of Osaka",
+    "GSI Japan"
+  ],
+  "tags": [
+    "walk",
+    "multiplayer"
+  ]
+}
