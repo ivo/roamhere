@@ -1,7 +1,7 @@
 {
   "roamhere": "0.1",
   "id": "chiang-mai-old-town",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "name": "Chiang Mai, Old Town ride",
   "place": "Chiang Mai",
   "country": [
@@ -13,7 +13,7 @@
     "lat": 18.7883,
     "lon": 98.9871
   },
-  "play": "https://chiang-mai-old-town.pages.dev/",
+  "play": "https://chiangmai.win/",
   "links": [
     {
       "title": "Suggestion on GitHub",

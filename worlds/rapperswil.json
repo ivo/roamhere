@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "rapperswil",
+  "checked": "2026-12-27",
+  "name": "Rapperswil",
+  "place": "Rapperswil",
+  "country": [
+    "CH"
+  ],
+  "kind": "city",
+  "summary": "Fly over the harbour, the old town and the castle with a jetpack, or land and walk. You can also dive in the lake",
+  "center": {
+    "lat": 47.2266,
+    "lon": 8.8162
+  },
+  "play": "https://flyrappi.ch",
+  "links": [
+    {
+      "title": "kohli.eth on X",
+      "url": "https://x.com/kohlidoteth/status/2136990565959143851"
+    },
+    {
+      "title": "Suggestion on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/14"
+    }
+  ],
+  "makers": [
+    {
+      "name": "kohli.eth",
+      "url": "https://x.com/kohlidoteth"
+    }
+  ],
+  "data": [
+    "swisstopo",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

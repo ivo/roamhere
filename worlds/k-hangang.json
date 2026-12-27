@@ -1,7 +1,7 @@
 {
   "roamhere": "0.1",
   "id": "k-hangang",
-  "checked": "2026-12-22",
+  "checked": "2026-12-27",
   "name": "K-Hangang",
   "place": "Seoul",
   "country": ["KR"],
@@ -11,7 +11,7 @@
     "lat": 37.5667,
     "lon": 126.9783
   },
-  "play": "https://k-hangang.com/world/",
+  "play": "https://hereriver.com/hangang2/kr",
   "links": [
     { "title": "The maker's story", "url": "https://dev.to/ttx478/i-built-k-hangang-a-peaceful-3d-walk-along-seouls-han-river-4jp0" }
   ],

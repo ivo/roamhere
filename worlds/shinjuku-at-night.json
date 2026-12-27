@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "shinjuku-at-night",
+  "checked": "2026-12-27",
+  "name": "夜の新宿",
+  "place": "Shinjuku, Tokyo",
+  "country": [
+    "JP"
+  ],
+  "kind": "district",
+  "summary": "Walk through Kabukicho in the rain, past the red gate and the bar alleys, by night or by day",
+  "center": {
+    "lat": 35.694,
+    "lon": 139.7013
+  },
+  "play": "https://claude.ai/artifact/C8rbN89TrP7obfhVWoA7ge",
+  "links": [
+    {
+      "title": "nori on X",
+      "url": "https://x.com/00oichan/status/2136720830235361541"
+    }
+  ],
+  "makers": [
+    {
+      "name": "nori",
+      "url": "https://x.com/00oichan"
+    }
+  ],
+  "data": [
+    "PLATEAU",
+    "GSI Japan",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}
