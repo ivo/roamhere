@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "wroclaw-simulator",
+  "checked": "2026-12-27",
+  "name": "Wrocław Simulator",
+  "place": "Wrocław",
+  "country": [
+    "PL"
+  ],
+  "kind": "city",
+  "summary": "Explore the whole city by car, bike or tourist cart, or walk and talk to people. Type in any street",
+  "center": {
+    "lat": 51.114,
+    "lon": 17.033
+  },
+  "play": "https://wroclawsimulator.com",
+  "links": [
+    {
+      "title": "Tycu on X",
+      "url": "https://x.com/Tycudev/status/2136934363485138961"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Tycu",
+      "url": "https://x.com/Tycudev"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "GUGiK"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike"
+  ]
+}

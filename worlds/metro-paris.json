@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "metro-paris",
+  "checked": "2026-12-27",
+  "name": "Métro Paris",
+  "place": "Paris",
+  "country": [
+    "FR"
+  ],
+  "kind": "city",
+  "summary": "Walk along the platform, then ride as a passenger or drive the train on any of the 16 lines",
+  "center": {
+    "lat": 48.863,
+    "lon": 2.287
+  },
+  "play": "https://metro-paris-simulator.openai.chatgpt.site/",
+  "links": [
+    {
+      "title": "Thomas Ricouard on X",
+      "url": "https://x.com/Dimillian/status/2131480908460957867"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Thomas Ricouard",
+      "url": "https://x.com/Dimillian"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "transit"
+  ]
+}
