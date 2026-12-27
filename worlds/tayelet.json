@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "tayelet",
+  "checked": "2026-12-27",
+  "name": "Tayelet",
+  "place": "Tel Aviv",
+  "country": [
+    "IL"
+  ],
+  "kind": "district",
+  "summary": "Cycle along the seafront from the Hilton to Jaffa, by day or at sunset, and look for a gate to 1947",
+  "center": {
+    "lat": 32.0745,
+    "lon": 34.765
+  },
+  "play": "https://tayelet.vercel.app/",
+  "links": [
+    {
+      "title": "Gadi on X",
+      "url": "https://x.com/thereisnogadi/status/2136954215222395125"
+    },
+    {
+      "title": "The gate to 1947",
+      "url": "https://tayelet.vercel.app/1947"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Gadi",
+      "url": "https://x.com/thereisnogadi"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "bike",
+    "history"
+  ]
+}

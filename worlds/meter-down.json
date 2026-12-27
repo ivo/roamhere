@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "meter-down",
+  "checked": "2026-12-27",
+  "name": "Meter Down",
+  "place": "Mumbai",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Drive an auto-rickshaw from Versova to Colaba in a condensed Mumbai, against the clock or freely",
+  "center": {
+    "lat": 19.066,
+    "lon": 72.823
+  },
+  "play": "https://meterdown.kavirkaycee.com",
+  "links": [
+    {
+      "title": "Kavir on X",
+      "url": "https://x.com/kavirkaycee/status/2137055466236629252"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kavir",
+      "url": "https://x.com/kavirkaycee"
+    }
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

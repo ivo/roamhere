@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-theft-ally",
+  "checked": "2026-12-27",
+  "name": "Grand Theft Ally",
+  "place": "Almere",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Walk around the centre of Almere, steal a car and lose the police, or follow the story. In Dutch",
+  "center": {
+    "lat": 52.37,
+    "lon": 5.218
+  },
+  "play": "https://almere.midego.net",
+  "links": [
+    {
+      "title": "Michiel on X",
+      "url": "https://x.com/midego1/status/2137020627639009449"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Michiel",
+      "url": "https://x.com/midego1"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "missions"
+  ]
+}

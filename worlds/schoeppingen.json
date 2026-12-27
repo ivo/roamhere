@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "schoeppingen",
+  "checked": "2026-12-27",
+  "name": "Schöppingen",
+  "place": "Schöppingen",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "Explore a village in the Münsterland on foot, by car, bike or plane, or go back to 1600. In German",
+  "center": {
+    "lat": 52.0967,
+    "lon": 7.2314
+  },
+  "play": "https://schoeppingen.vercel.app",
+  "links": [
+    {
+      "title": "Stefan Hamann on X",
+      "url": "https://x.com/stefan_hamann/status/2137113698141438143"
+    },
+    {
+      "title": "Sources and licences",
+      "url": "https://schoeppingen.vercel.app/QUELLEN.txt"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Stefan Hamann",
+      "url": "https://x.com/stefan_hamann"
+    }
+  ],
+  "data": [
+    "Geobasis NRW",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "history"
+  ]
+}

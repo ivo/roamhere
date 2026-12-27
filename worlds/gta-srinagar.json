@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-srinagar",
+  "checked": "2026-12-27",
+  "name": "GTA Srinagar",
+  "place": "Srinagar",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Walk or drive from Lal Chowk to Zero Bridge, take a bus, or paddle a shikara on Dal Lake",
+  "center": {
+    "lat": 34.0717,
+    "lon": 74.8096
+  },
+  "play": "https://gtasrinagar.com",
+  "links": [
+    {
+      "title": "Faisal on X",
+      "url": "https://x.com/fadingchinar/status/2136853918412067018"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Aadil Matloob"
+    },
+    {
+      "name": "Umair Ul Islam"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat"
+  ]
+}
