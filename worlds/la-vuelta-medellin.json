@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "la-vuelta-medellin",
+  "checked": "2026-12-27",
+  "name": "La Vuelta: Medellín",
+  "place": "Medellín",
+  "country": [
+    "CO"
+  ],
+  "kind": "city",
+  "summary": "A crime story in the Medellín of 1984, 1987, 1993 and 2026, on foot and by car. Ages 16 and up. In Spanish",
+  "center": {
+    "lat": 6.2476,
+    "lon": -75.5709
+  },
+  "play": "https://lavueltamedellin.xyz/",
+  "links": [
+    {
+      "title": "Sebastián Hernández on X",
+      "url": "https://x.com/metambulante_1/status/2137253057654071691"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sebastián Hernández",
+      "url": "https://x.com/metambulante_1"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "drive",
+    "missions",
+    "history"
+  ]
+}
