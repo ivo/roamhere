@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "saint-cirq-lapopie",
+  "checked": "2026-12-27",
+  "name": "Saint-Cirq-Lapopie on foot",
+  "place": "Saint-Cirq-Lapopie",
+  "country": [
+    "FR"
+  ],
+  "kind": "city",
+  "summary": "Lanes, a square and stone steps up to the rock above the river Lot, with a small corgi",
+  "center": {
+    "lat": 44.4647,
+    "lon": 1.67
+  },
+  "play": "https://frenchvillagewalks.com/walk/saint-cirq-lapopie",
+  "links": [
+    {
+      "title": "Suggestion on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/20"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rémi Pradère",
+      "url": "https://remipradere.com"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "IGN",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

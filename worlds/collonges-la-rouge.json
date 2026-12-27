@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "collonges-la-rouge",
+  "checked": "2026-12-27",
+  "name": "Collonges-la-Rouge on foot",
+  "place": "Collonges-la-Rouge",
+  "country": [
+    "FR"
+  ],
+  "kind": "city",
+  "summary": "A village built of red sandstone, from the old gate to the church and Vassinhac manor, with a small corgi",
+  "center": {
+    "lat": 45.0617,
+    "lon": 1.6553
+  },
+  "play": "https://frenchvillagewalks.com/walk/collonges-la-rouge",
+  "links": [
+    {
+      "title": "Suggestion on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/20"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rémi Pradère",
+      "url": "https://remipradere.com"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "IGN",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

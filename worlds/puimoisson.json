@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "puimoisson",
+  "checked": "2026-12-27",
+  "name": "Puimoisson on foot",
+  "place": "Puimoisson",
+  "country": [
+    "FR"
+  ],
+  "kind": "city",
+  "summary": "A village in Provence in early July. Walk from the square through the old streets to the lavender, with a small corgi",
+  "center": {
+    "lat": 43.8706,
+    "lon": 6.1283
+  },
+  "play": "https://frenchvillagewalks.com/walk/puimoisson",
+  "links": [
+    {
+      "title": "Suggestion on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/20"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rémi Pradère",
+      "url": "https://remipradere.com"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "IGN",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

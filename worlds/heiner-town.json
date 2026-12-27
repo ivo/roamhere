@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "heiner-town",
+  "checked": "2026-12-27",
+  "name": "heiner.town",
+  "place": "Darmstadt",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "Walk or cycle through the centre, fly over the roofs, or take a seat in trams and buses that follow the real ones",
+  "center": {
+    "lat": 49.8728,
+    "lon": 8.6512
+  },
+  "play": "https://heiner.town/",
+  "links": [
+    {
+      "title": "Suggestion on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/21"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Alexander von Studnitz",
+      "url": "https://github.com/studnitz"
+    }
+  ],
+  "data": [
+    "City of Darmstadt",
+    "State of Hesse (HVBG)",
+    "OpenStreetMap",
+    "HEAG mobilo",
+    "Open-Meteo"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "transit",
+    "missions"
+  ]
+}
