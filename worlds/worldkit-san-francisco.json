@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "worldkit-san-francisco",
+  "checked": "2026-12-27",
+  "name": "WorldKit San Francisco",
+  "place": "San Francisco",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Start at the Ferry Building and walk, drive or fly through the city. People can add their own neighbourhood",
+  "center": {
+    "lat": 37.7955,
+    "lon": -122.3937
+  },
+  "play": "https://worldkit.build/play/",
+  "links": [
+    {
+      "title": "WorldKit",
+      "url": "https://worldkit.build/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Philipp Comans",
+      "url": "https://github.com/pcomans"
+    }
+  ],
+  "engine": "Bevy",
+  "source": {
+    "url": "https://github.com/pcomans/worldkit-harness",
+    "licence": "MIT",
+    "contributing": true
+  },
+  "data": [
+    "OpenStreetMap",
+    "USGS 3D Elevation Program"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}
