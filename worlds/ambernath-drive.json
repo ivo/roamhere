@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "ambernath-drive",
+  "checked": "2026-12-27",
+  "name": "Ambernath Drive HD",
+  "place": "Ambernath",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Drive a rickshaw, car, motorbike or scooter, race your friends and look for street dogs and cats to pet",
+  "center": {
+    "lat": 19.2016,
+    "lon": 73.1868
+  },
+  "play": "https://ambernath-drive-hd-v4.vercel.app/",
+  "links": [
+    {
+      "title": "Ninad Karkhanis on X",
+      "url": "https://x.com/NinadKarkhanis_/status/2137259844000424380"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ninad Karkhanis",
+      "url": "https://x.com/NinadKarkhanis_"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "multiplayer",
+    "missions"
+  ]
+}

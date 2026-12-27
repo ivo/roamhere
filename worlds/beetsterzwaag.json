@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "beetsterzwaag",
+  "checked": "2026-12-27",
+  "name": "Beetsterzwaag in 3D",
+  "place": "Beetsterzwaag",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "A village in Friesland, built from open data. Fly over it as a stork or drive through its streets. In Dutch",
+  "center": {
+    "lat": 53.0597,
+    "lon": 6.0775
+  },
+  "play": "https://beetsterzwaag.anne-jan.nl/",
+  "links": [
+    {
+      "title": "Anne-Jan de Jong on X",
+      "url": "https://x.com/annejan/status/2137224059154837965"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Anne-Jan de Jong",
+      "url": "https://x.com/annejan"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "drive",
+    "fly"
+  ]
+}
