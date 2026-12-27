@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "wooster-campus",
+  "checked": "2026-12-27",
+  "name": "Wooster Campus Walk",
+  "place": "Wooster",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Walk the College of Wooster, enter the halls and find a room by number, or take a golf cart",
+  "center": {
+    "lat": 40.8106,
+    "lon": -81.9345
+  },
+  "play": "https://woosterlife.com",
+  "links": [
+    {
+      "title": "Akhmad Mamirov on X",
+      "url": "https://x.com/goakhmad/status/2136958719196004598"
+    },
+    {
+      "title": "Source code on GitHub",
+      "url": "https://github.com/akhmadgo/wooster-campus"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Akhmad Mamirov",
+      "url": "https://x.com/goakhmad"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "USGS"
+  ],
+  "tags": [
+    "walk",
+    "drive"
+  ]
+}
