@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "vuela-santander",
+  "checked": "2026-12-27",
+  "name": "Vuela Santander",
+  "place": "Santander",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Santander in watercolour. Fly as a gull, drive, walk or sail, and do small jobs. Play as a guest. In Spanish",
+  "center": {
+    "lat": 43.4609,
+    "lon": -3.801
+  },
+  "play": "https://vuelasantander.es/",
+  "links": [
+    {
+      "title": "Diego E. on X",
+      "url": "https://x.com/GreyObserverkh/status/2137209368164876475"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Diego E.",
+      "url": "https://x.com/GreyObserverkh"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "boat",
+    "missions"
+  ]
+}
