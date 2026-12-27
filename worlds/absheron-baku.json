@@ -1,14 +1,14 @@
 {
   "roamhere": "0.1",
   "id": "absheron-baku",
-  "checked": "2026-12-25",
+  "checked": "2026-12-27",
   "name": "Absheron 1:1",
   "place": "Baku",
   "country": [
     "AZ"
   ],
   "kind": "region",
-  "summary": "Fly over the whole Absheron peninsula in a small plane, land and drive through the streets of Baku",
+  "summary": "Fly over the whole Absheron peninsula, drive through Baku, take the bus or the metro, or get out and walk",
   "center": {
     "lat": 40.36,
     "lon": 49.85
@@ -26,12 +26,18 @@
       "url": "https://x.com/baktiyargasanov"
     }
   ],
+  "engine": "three.js",
   "ai": "Claude Opus 5.6",
   "data": [
-    "OpenStreetMap"
+    "OpenStreetMap",
+    "Overture Maps",
+    "SRTM",
+    "Copernicus Sentinel-2"
   ],
   "tags": [
+    "walk",
+    "drive",
     "fly",
-    "drive"
+    "transit"
   ]
 }
