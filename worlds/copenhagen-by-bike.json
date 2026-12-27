@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "copenhagen-by-bike",
+  "checked": "2026-12-27",
+  "name": "Copenhagen by bike",
+  "place": "Copenhagen",
+  "country": [
+    "DK"
+  ],
+  "kind": "district",
+  "summary": "Ride a bike along Nyhavn and across Kongens Nytorv just after sunset, or switch to daylight",
+  "center": {
+    "lat": 55.6798,
+    "lon": 12.5905
+  },
+  "play": "https://fyraftenai.dk/builds/copenhagen/",
+  "links": [
+    {
+      "title": "Emil Schak on X",
+      "url": "https://x.com/emilschak/status/2137184563470168302"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Emil Schak",
+      "url": "https://x.com/emilschak"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude",
+  "data": [
+    "Københavns Kommune",
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "bike"
+  ]
+}
