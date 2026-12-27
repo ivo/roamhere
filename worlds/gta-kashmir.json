@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-kashmir",
+  "checked": "2026-12-27",
+  "name": "GTA Kashmir",
+  "place": "Srinagar",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "18+. Walk through Lal Chowk and the old city, get a bus or an auto-rickshaw, or ride a shikara on Dal Lake",
+  "center": {
+    "lat": 34.0745,
+    "lon": 74.811
+  },
+  "play": "https://gtakashmir.in",
+  "links": [
+    {
+      "title": "Zaid Adil on X",
+      "url": "https://x.com/schizozaid/status/2136903933155303764"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Zaid Adil",
+      "url": "https://x.com/schizozaid"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat"
+  ]
+}
