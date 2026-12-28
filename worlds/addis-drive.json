@@ -1,14 +1,14 @@
 {
   "roamhere": "0.1",
   "id": "addis-drive",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "name": "Addis Drive",
   "place": "Addis Ababa",
   "country": [
     "ET"
   ],
   "kind": "city",
-  "summary": "Drive a blue and white car down Bole Road, with Ethiopian music on the radio",
+  "summary": "Drive a blue and white taxi down Bole Road, walk around, or fly the helicopter that stands on Meskel Square",
   "center": {
     "lat": 8.9975,
     "lon": 38.779
@@ -34,6 +34,8 @@
   ],
   "ads": "The game promotes Agent Interface, the maker’s own product",
   "tags": [
-    "drive"
+    "drive",
+    "walk",
+    "fly"
   ]
 }

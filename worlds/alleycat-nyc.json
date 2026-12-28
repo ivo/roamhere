@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "alleycat-nyc",
+  "checked": "2026-12-29",
+  "name": "Alleycat NYC",
+  "place": "Manhattan, New York",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Race a bike to five checkpoints in any order, alone or with up to eight players, or just ride around",
+  "center": {
+    "lat": 40.7411,
+    "lon": -73.9897
+  },
+  "play": "https://alleycat.andrewmichael.net/",
+  "links": [
+    {
+      "title": "Andrew Michael on X",
+      "url": "https://x.com/andrewmichaelio/status/2137673144437526997"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Andrew Michael",
+      "url": "https://x.com/andrewmichaelio"
+    }
+  ],
+  "tags": [
+    "bike",
+    "multiplayer",
+    "missions"
+  ]
+}
