@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "snow-chaos",
+  "checked": "2026-12-28",
+  "name": "Snow Chaos: Zürich",
+  "place": "Zurich",
+  "country": [
+    "CH"
+  ],
+  "kind": "city",
+  "summary": "Clear the snow with a snowcat, jump a snowmobile or roll through town as a snowball, with others online",
+  "center": {
+    "lat": 47.3662,
+    "lon": 8.5472
+  },
+  "play": "https://snowchaos.appbrain.com/",
+  "links": [
+    {
+      "title": "Uwe Maurer on X",
+      "url": "https://x.com/uwemaurer/status/2137346904673353789"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Uwe Maurer",
+      "url": "https://x.com/uwemaurer"
+    }
+  ],
+  "tags": [
+    "drive",
+    "multiplayer"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "explorable-universal-orlando",
+  "checked": "2026-12-28",
+  "name": "Universal Orlando in 3D",
+  "place": "Orlando",
+  "country": [
+    "US"
+  ],
+  "kind": "site",
+  "summary": "Walk the parks, ride the coasters and take on challenges. An R-rated Halloween mode is optional",
+  "center": {
+    "lat": 28.4748,
+    "lon": -81.4673
+  },
+  "play": "https://vibecodingmatt.github.io/universal-orlando/",
+  "links": [
+    {
+      "title": "Matt Burns on X",
+      "url": "https://x.com/burnsmatt/status/2137277156141236512"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Matt Burns",
+      "url": "https://x.com/burnsmatt"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "USDA NAIP"
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "missions"
+  ]
+}

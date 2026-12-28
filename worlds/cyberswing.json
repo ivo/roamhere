@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "cyberswing",
+  "checked": "2026-12-28",
+  "name": "CyberSwing",
+  "place": "Gurugram",
+  "country": [
+    "IN"
+  ],
+  "kind": "district",
+  "summary": "Swing between the office towers of DLF Cyber City, glide on wings or run through the streets",
+  "center": {
+    "lat": 28.495,
+    "lon": 77.089
+  },
+  "play": "https://cyberswing.nishchayv-app.com/",
+  "links": [
+    {
+      "title": "Nishchay Veer on X",
+      "url": "https://x.com/nishchay_veer/status/2137130755260289415"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nishchay Veer",
+      "url": "https://x.com/nishchay_veer"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "missions"
+  ]
+}

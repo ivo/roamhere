@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "metro-boulot-dodo",
+  "checked": "2026-12-28",
+  "name": "Métro Boulot Dodo",
+  "place": "New York",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Collect rubbish and drive the truck through snowy Chelsea in 2050 to pay the rent. The game is in French",
+  "center": {
+    "lat": 40.7445,
+    "lon": -73.9985
+  },
+  "play": "https://pixelstudio-4io.pages.dev/",
+  "links": [
+    {
+      "title": "TrixxLab on X",
+      "url": "https://x.com/Trixxlab/status/2137560268943085681"
+    }
+  ],
+  "makers": [
+    {
+      "name": "TrixxLab",
+      "url": "https://x.com/Trixxlab"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

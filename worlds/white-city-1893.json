@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "white-city-1893",
+  "checked": "2026-12-28",
+  "name": "The White City, 1893",
+  "place": "Chicago",
+  "country": [
+    "US"
+  ],
+  "kind": "site",
+  "summary": "Walk or fly around the Court of Honor at the 1893 World’s Fair and compare it with old photographs",
+  "center": {
+    "lat": 41.7815,
+    "lon": -87.5795
+  },
+  "play": "https://whitecity.hoytlindley.com/",
+  "links": [
+    {
+      "title": "Hoyt Lindley on X",
+      "url": "https://x.com/HoytLindley/status/2137313186000904449"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Hoyt Lindley",
+      "url": "https://x.com/HoytLindley"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "history"
+  ]
+}

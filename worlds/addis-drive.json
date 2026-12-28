@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "addis-drive",
+  "checked": "2026-12-28",
+  "name": "Addis Drive",
+  "place": "Addis Ababa",
+  "country": [
+    "ET"
+  ],
+  "kind": "city",
+  "summary": "Drive a blue and white car down Bole Road, with Ethiopian music on the radio",
+  "center": {
+    "lat": 8.9975,
+    "lon": 38.779
+  },
+  "play": "https://addis.agentinterface.dev/",
+  "links": [
+    {
+      "title": "Elias on X",
+      "url": "https://x.com/eandualem/status/2137510623651172603"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Elias",
+      "url": "https://x.com/eandualem"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Copernicus"
+  ],
+  "ads": "The game promotes Agent Interface, the maker’s own product",
+  "tags": [
+    "drive"
+  ]
+}

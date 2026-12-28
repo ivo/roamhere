@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "kigali-rush",
+  "checked": "2026-12-28",
+  "name": "Kigali Rush",
+  "place": "Kigali",
+  "country": [
+    "RW"
+  ],
+  "kind": "city",
+  "summary": "18+. Walk and drive around Kigali, chat with people and follow a story of speed, love and betrayal",
+  "center": {
+    "lat": -1.9565,
+    "lon": 30.0915
+  },
+  "play": "https://kigalirush.xyz/",
+  "links": [
+    {
+      "title": "Kigali Rush on X",
+      "url": "https://x.com/KigaliRushGame/status/2136215284889600372"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kigali Rush",
+      "url": "https://x.com/KigaliRushGame"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Rwanda National Land Authority",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

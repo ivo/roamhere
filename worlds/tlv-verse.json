@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "tlv-verse",
+  "checked": "2026-12-28",
+  "name": "TLV Verse",
+  "place": "Tel Aviv",
+  "country": [
+    "IL"
+  ],
+  "kind": "city",
+  "summary": "Pick a hero and fly or swing between the towers of Tel Aviv, alone or with everyone online",
+  "center": {
+    "lat": 32.069,
+    "lon": 34.786
+  },
+  "play": "https://tlv-verse.pages.dev/",
+  "links": [
+    {
+      "title": "Zvika on X",
+      "url": "https://x.com/Zvika2027/status/2137530592644198715"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Zvika",
+      "url": "https://x.com/Zvika2027"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Tel Aviv-Yafo Municipality"
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "multiplayer",
+    "missions"
+  ]
+}

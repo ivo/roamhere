@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "clockwalk",
+  "checked": "2026-12-28",
+  "name": "Clockwalk",
+  "place": "Park Slope, New York",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Walk, cycle or fly through Park Slope, and switch the same streets between 1899 and 2024",
+  "center": {
+    "lat": 40.6728,
+    "lon": -73.9747
+  },
+  "play": "https://clockwalk.com/",
+  "links": [
+    {
+      "title": "Marlon Misra on X",
+      "url": "https://x.com/marlonmisra/status/2136827396649037986"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Marlon Misra",
+      "url": "https://x.com/marlonmisra"
+    }
+  ],
+  "data": [
+    "NYC Open Data",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "history"
+  ]
+}

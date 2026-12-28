@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "tokyo-3d-diorama",
+  "checked": "2026-12-28",
+  "name": "Tokyo 3D Diorama",
+  "place": "Tokyo",
+  "country": [
+    "JP"
+  ],
+  "kind": "city",
+  "summary": "Take a car anywhere in Tokyo, or float over the city by balloon at any time of day",
+  "center": {
+    "lat": 35.6716,
+    "lon": 139.7651
+  },
+  "play": "https://tokyo.ufirst.jp/map/drive/",
+  "links": [
+    {
+      "title": "ufirst on X",
+      "url": "https://x.com/ufirstjp/status/2137014000076611818"
+    }
+  ],
+  "makers": [
+    {
+      "name": "ufirst",
+      "url": "https://x.com/ufirstjp"
+    }
+  ],
+  "data": [
+    "PLATEAU",
+    "GSI",
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "drive",
+    "fly"
+  ]
+}

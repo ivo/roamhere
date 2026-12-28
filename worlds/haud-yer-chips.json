@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "haud-yer-chips",
+  "checked": "2026-12-28",
+  "name": "Haud Yer Chips",
+  "place": "Edinburgh",
+  "country": [
+    "GB"
+  ],
+  "kind": "city",
+  "summary": "Run your chips across Edinburgh before the seagulls take them, or just have a wander on the Royal Mile",
+  "center": {
+    "lat": 55.95,
+    "lon": -3.188
+  },
+  "play": "https://haudyerchips.com/",
+  "links": [
+    {
+      "title": "Romain Bossut on X",
+      "url": "https://x.com/romainbossut/status/2137441767804830019"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Romain Bossut",
+      "url": "https://x.com/romainbossut"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Scottish Government LiDAR",
+    "City of Edinburgh Council"
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

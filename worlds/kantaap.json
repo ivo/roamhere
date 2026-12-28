@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "kantaap",
+  "checked": "2026-12-28",
+  "name": "Kantaap",
+  "place": "Lucknow",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Walk, drive or fly around Lucknow from the Rumi Darwaza, race, or slap goblins and zombies",
+  "center": {
+    "lat": 26.8735,
+    "lon": 80.9125
+  },
+  "play": "https://www.kantaap.fun/",
+  "links": [
+    {
+      "title": "Guy on localhost on X",
+      "url": "https://x.com/guyonlocalhost/status/2136587876041359783"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Guy on localhost",
+      "url": "https://x.com/guyonlocalhost"
+    }
+  ],
+  "engine": "Unity",
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "missions"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "pyra-city",
+  "checked": "2026-12-28",
+  "name": "Pyra City",
+  "place": "Poznań",
+  "country": [
+    "PL"
+  ],
+  "kind": "city",
+  "summary": "Explore Poznań on foot, by car, bike, helicopter or plane. The game is still a beta",
+  "center": {
+    "lat": 52.41,
+    "lon": 16.931
+  },
+  "play": "https://pyracity.com/",
+  "links": [
+    {
+      "title": "Pyra City on X",
+      "url": "https://x.com/PyraCityGame/status/2137306619981570529"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Pyra City",
+      "url": "https://x.com/PyraCityGame"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "ads": "The game offers advertising space and asks for donations",
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}

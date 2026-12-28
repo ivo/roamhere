@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "edinburgh-rt",
+  "checked": "2026-12-28",
+  "name": "EdinburghRT",
+  "place": "Edinburgh",
+  "country": [
+    "GB"
+  ],
+  "kind": "district",
+  "summary": "Walk down the Royal Mile past St Giles’ Cathedral after the rain. You need a browser with WebGPU",
+  "center": {
+    "lat": 55.9495,
+    "lon": -3.1908
+  },
+  "play": "https://edinburgh.threert.app/",
+  "links": [
+    {
+      "title": "PocketJS on X",
+      "url": "https://x.com/pocket_js/status/2137503787954958847"
+    }
+  ],
+  "makers": [
+    {
+      "name": "PocketJS",
+      "url": "https://x.com/pocket_js"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/threert/EdinburghRT",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Scottish Public Sector LiDAR",
+    "Ordnance Survey"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

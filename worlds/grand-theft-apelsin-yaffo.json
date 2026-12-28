@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-theft-apelsin-yaffo",
+  "checked": "2026-12-28",
+  "name": "Grand Theft Apelsin: Yaffo",
+  "place": "Jaffa, Tel Aviv",
+  "country": [
+    "IL"
+  ],
+  "kind": "district",
+  "summary": "Start at the Clock Tower and walk, drive or cycle through old Jaffa, with small games on the way",
+  "center": {
+    "lat": 32.0549,
+    "lon": 34.7562
+  },
+  "play": "https://yaffo.pages.dev/",
+  "links": [
+    {
+      "title": "Aleksei Stepin on X",
+      "url": "https://x.com/AlekseiSDev/status/2136880440627822931"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Aleksei Stepin",
+      "url": "https://x.com/AlekseiSDev"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Tel Aviv-Yafo Municipality",
+    "SRTM"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike"
+  ]
+}

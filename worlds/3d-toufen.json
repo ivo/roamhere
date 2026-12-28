@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "3d-toufen",
+  "checked": "2026-12-28",
+  "name": "Toufen in pixels",
+  "place": "Toufen",
+  "country": [
+    "TW"
+  ],
+  "kind": "city",
+  "summary": "Walk around a pixel-art Toufen, chat with the shopkeepers and see the light follow the time in Taiwan",
+  "center": {
+    "lat": 24.688,
+    "lon": 120.903
+  },
+  "play": "https://gwp4-studio.github.io/3d-toufen/",
+  "links": [
+    {
+      "title": "gwp4 studio on X",
+      "url": "https://x.com/gwp4_studio/status/2137461723947012178"
+    }
+  ],
+  "makers": [
+    {
+      "name": "gwp4 studio",
+      "url": "https://x.com/gwp4_studio"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/gwp4-studio/3d-toufen",
+    "licence": "GPL-3.0"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Mapzen Terrain Tiles"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

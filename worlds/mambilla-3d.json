@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "mambilla-3d",
+  "checked": "2026-12-28",
+  "name": "Mambilla Plateau",
+  "place": "Ngel Nyaki Forest Reserve",
+  "country": [
+    "NG"
+  ],
+  "kind": "region",
+  "summary": "Walk or fly over the grass hills and forest of the Mambilla Plateau",
+  "center": {
+    "lat": 7.08,
+    "lon": 11.06
+  },
+  "play": "https://mambilla-3d.vercel.app/",
+  "links": [
+    {
+      "title": "Abdulhamid Sonaike on X",
+      "url": "https://x.com/AbdulSonaike/status/2134756041032102325"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Abdulhamid Sonaike",
+      "url": "https://x.com/AbdulSonaike"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "Copernicus",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}
