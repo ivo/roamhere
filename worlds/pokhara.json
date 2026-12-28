@@ -1,7 +1,7 @@
 {
   "roamhere": "0.1",
   "id": "pokhara",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "name": "Pokhara",
   "place": "Pokhara",
   "country": [
@@ -13,7 +13,7 @@
     "lat": 28.2096,
     "lon": 83.9596
   },
-  "play": "https://play-pokhara.vercel.app",
+  "play": "https://play-nepal.vercel.app/",
   "links": [
     {
       "title": "Sanjay Pahari on X",

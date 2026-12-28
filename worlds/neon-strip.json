@@ -1,7 +1,7 @@
 {
   "roamhere": "0.1",
   "id": "neon-strip",
-  "checked": "2026-12-22",
+  "checked": "2026-12-28",
   "name": "Neon Strip",
   "place": "Las Vegas",
   "country": ["US"],
@@ -11,7 +11,7 @@
     "lat": 36.1126,
     "lon": -115.174
   },
-  "play": "https://raxdev-apps.github.io/neonstrip/",
+  "play": "https://raxdevlab.com/neonstrip/",
   "makers": [
     { "name": "raxdev-apps", "url": "https://github.com/raxdev-apps" }
   ],
