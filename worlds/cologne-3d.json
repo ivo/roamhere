@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "cologne-3d",
+  "checked": "2026-12-29",
+  "name": "Cologne in 3D",
+  "place": "Cologne",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "Cycle, walk, drive or fly, take the wheel of a tram and follow tours from Roman Cologne to the brewhouses",
+  "center": {
+    "lat": 50.9413,
+    "lon": 6.9583
+  },
+  "play": "https://cologne.visitin3d.app/",
+  "links": [
+    {
+      "title": "Arndt on X",
+      "url": "https://x.com/Disruptive42/status/2137615104308855031"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Arndt",
+      "url": "https://x.com/Disruptive42"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "Open data of Cologne"
+  ],
+  "ads": "A billboard shows the maker’s company",
+  "tags": [
+    "bike",
+    "walk",
+    "drive",
+    "transit",
+    "fly"
+  ]
+}

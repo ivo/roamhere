@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "anywhere-luxembourg",
+  "checked": "2026-12-29",
+  "name": "Anywhere.lu",
+  "place": "Luxembourg City",
+  "country": [
+    "LU"
+  ],
+  "kind": "district",
+  "summary": "Walk through the Ville Haute, step into shops, take the tram or fly a drone over the Grund",
+  "center": {
+    "lat": 49.6106,
+    "lon": 6.1303
+  },
+  "play": "https://anywhere.lu/",
+  "links": [
+    {
+      "title": "Buck Jerry on X",
+      "url": "https://x.com/Buck_Jerry_/status/2137577987201798610"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Buck Jerry",
+      "url": "https://x.com/Buck_Jerry_"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "transit"
+  ]
+}
