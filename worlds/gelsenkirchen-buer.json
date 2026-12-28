@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "gelsenkirchen-buer",
+  "checked": "2026-12-28",
+  "name": "Gelsenkirchen-Buer in 3D",
+  "place": "Gelsenkirchen",
+  "country": [
+    "DE"
+  ],
+  "kind": "district",
+  "summary": "Stroll along Hochstraße, step inside St. Urbanus and compare then and now, or fly over the town",
+  "center": {
+    "lat": 51.5783,
+    "lon": 7.053
+  },
+  "play": "https://buer.wittek.dev/",
+  "links": [
+    {
+      "title": "Kevin Wittek on X",
+      "url": "https://x.com/Kiview/status/2137599669052355032"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kevin Wittek",
+      "url": "https://x.com/Kiview"
+    }
+  ],
+  "ai": "GPT-6.3 Astra",
+  "data": [
+    "Geobasis NRW",
+    "Stadt Gelsenkirchen",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

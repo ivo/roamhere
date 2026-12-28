@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "bathinda-city",
+  "checked": "2026-12-28",
+  "name": "Bathinda City",
+  "place": "Bathinda",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Drive a car, ride a scooty or walk past the fort and the bazaars, by day or at night. Early version",
+  "center": {
+    "lat": 30.211,
+    "lon": 74.9455
+  },
+  "play": "https://aitimepaas.itch.io/bathinda-city",
+  "makers": [
+    {
+      "name": "aitimepaas",
+      "url": "https://aitimepaas.itch.io/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "drive",
+    "bike",
+    "walk",
+    "missions"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "rome-history-or-myth",
+  "checked": "2026-12-28",
+  "name": "Rome: History or Myth?",
+  "place": "Rome",
+  "country": [
+    "IT"
+  ],
+  "kind": "city",
+  "summary": "Walk through Rome in 27 BC, follow Livy’s missions and find out which stories are true",
+  "center": {
+    "lat": 41.8925,
+    "lon": 12.4853
+  },
+  "play": "https://roma.goskip.app/",
+  "tags": [
+    "walk",
+    "missions",
+    "history"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "roamhere": "0.1",
+  "id": "shwe-man-taxi",
+  "checked": "2026-12-28",
+  "name": "Shwe Man Taxi",
+  "place": "Mandalay",
+  "country": [
+    "MM"
+  ],
+  "kind": "city",
+  "summary": "Arrive by helicopter, then drive a taxi past pagodas and markets, alone or with friends. In Burmese",
+  "center": {
+    "lat": 21.9747,
+    "lon": 96.0836
+  },
+  "play": "https://www.shwemantaxi.net/",
+  "tags": [
+    "walk",
+    "drive",
+    "missions",
+    "multiplayer"
+  ]
+}

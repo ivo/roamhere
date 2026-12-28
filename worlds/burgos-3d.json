@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "burgos-3d",
+  "checked": "2026-12-28",
+  "name": "Burgos 3D",
+  "place": "Burgos",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Walk or drive from the cathedral through the old town and visit up to 104 places. In Spanish",
+  "center": {
+    "lat": 42.3409,
+    "lon": -3.7046
+  },
+  "play": "https://burgos3d.elua.es/",
+  "links": [
+    {
+      "title": "Eduardo Elúa on X",
+      "url": "https://x.com/eelua/status/2137650354342793456"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Eduardo Elúa",
+      "url": "https://x.com/eelua"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "ads": "The game promotes the maker’s AI consultancy",
+  "tags": [
+    "walk",
+    "drive"
+  ]
+}

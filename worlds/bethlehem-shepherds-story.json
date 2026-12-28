@@ -1,0 +1,28 @@
+{
+  "roamhere": "0.1",
+  "id": "bethlehem-shepherds-story",
+  "checked": "2026-12-28",
+  "name": "Bethlehem · A Shepherd’s Story",
+  "place": "Bethlehem",
+  "country": [
+    "PS"
+  ],
+  "kind": "city",
+  "summary": "Play the Christmas story as a shepherd boy or girl. It takes about 30 minutes",
+  "center": {
+    "lat": 31.7054,
+    "lon": 35.2024
+  },
+  "play": "https://bethlehem.networkchuck.com/",
+  "makers": [
+    {
+      "name": "NetworkChuck",
+      "url": "https://networkchuck.com/"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions",
+    "history"
+  ]
+}

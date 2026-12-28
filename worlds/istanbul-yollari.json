@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "istanbul-yollari",
+  "checked": "2026-12-28",
+  "name": "İstanbul Yolları",
+  "place": "Istanbul",
+  "country": [
+    "TR"
+  ],
+  "kind": "city",
+  "summary": "Drive the motorways and the Bosphorus bridges in light or heavy traffic, freely or in a race. In Turkish",
+  "center": {
+    "lat": 41.0455,
+    "lon": 29.034
+  },
+  "play": "https://istanbul.fatihd.mov/",
+  "makers": [
+    {
+      "name": "Fatih Demirel",
+      "url": "https://fatihd.mov/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "İBB Open Data",
+    "Kadıköy Open Data"
+  ],
+  "ads": "The start screen promotes the maker’s Claude Code course",
+  "tags": [
+    "drive"
+  ]
+}

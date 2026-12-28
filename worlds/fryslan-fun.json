@@ -1,0 +1,28 @@
+{
+  "roamhere": "0.1",
+  "id": "fryslan-fun",
+  "checked": "2026-12-28",
+  "name": "Fryslân Fun",
+  "place": "Friesland",
+  "country": [
+    "NL"
+  ],
+  "kind": "region",
+  "summary": "Drive through the whole province by day, at night or in winter, alone or with others, and take on jobs",
+  "center": {
+    "lat": 53.095,
+    "lon": 5.75
+  },
+  "play": "https://fryslan.fun/",
+  "data": [
+    "Sentinel-2",
+    "PDOK",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "missions",
+    "multiplayer"
+  ]
+}

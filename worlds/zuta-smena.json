@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "zuta-smena",
+  "checked": "2026-12-28",
+  "name": "Žuta Smena",
+  "place": "Belgrade",
+  "country": [
+    "RS"
+  ],
+  "kind": "city",
+  "summary": "Night shift in a yellow Yugo 45. Pick up passengers, beat the clock and spend your dinars on the cab",
+  "center": {
+    "lat": 44.806,
+    "lon": 20.47
+  },
+  "play": "https://zutasmena.com/",
+  "links": [
+    {
+      "title": "Nenad on X",
+      "url": "https://x.com/NPalinkasevic/status/2137613524948168816"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nenad",
+      "url": "https://x.com/NPalinkasevic"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

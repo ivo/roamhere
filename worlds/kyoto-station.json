@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "kyoto-station",
+  "checked": "2026-12-28",
+  "name": "The Kyoto Station Online",
+  "place": "Kyoto",
+  "country": [
+    "JP"
+  ],
+  "kind": "site",
+  "summary": "Explore the station with others, from the grand stairs and the skyway down to the Shinkansen platforms",
+  "center": {
+    "lat": 34.9858,
+    "lon": 135.7588
+  },
+  "play": "https://d34mjmx1hrjl73.cloudfront.net/kyoto.html",
+  "links": [
+    {
+      "title": "Mitsuba on X",
+      "url": "https://x.com/mi0basi/status/2137488860728922226"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mitsuba",
+      "url": "https://x.com/mi0basi"
+    }
+  ],
+  "tags": [
+    "walk",
+    "multiplayer"
+  ]
+}

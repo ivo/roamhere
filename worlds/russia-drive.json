@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "russia-drive",
+  "checked": "2026-12-28",
+  "name": "Russia Drive",
+  "place": "Nizhnevartovsk",
+  "country": [
+    "RU"
+  ],
+  "kind": "district",
+  "summary": "A Siberian winter in an old Lada: drive between panel blocks, deliver parcels or walk. 18+ or without violence",
+  "center": {
+    "lat": 60.94,
+    "lon": 76.56
+  },
+  "play": "https://www.russiadrive.com/",
+  "links": [
+    {
+      "title": "About the quarter",
+      "url": "https://www.russiadrive.com/en/nizhnevartovsk"
+    }
+  ],
+  "makers": [
+    {
+      "name": "DV Games Studio",
+      "url": "https://www.dvgamesstudio.com/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "missions",
+    "multiplayer"
+  ]
+}

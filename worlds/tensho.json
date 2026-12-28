@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "tensho",
+  "checked": "2026-12-28",
+  "name": "天翔 Tensho",
+  "place": "Japan",
+  "country": [
+    "JP"
+  ],
+  "kind": "country",
+  "summary": "Ride a dragon anywhere in Japan, land on a street and run, or glide in a wingsuit. In Japanese",
+  "center": {
+    "lat": 36.2048,
+    "lon": 138.2529
+  },
+  "play": "https://tensho.nokonoko1203.com/",
+  "links": [
+    {
+      "title": "Satoru Nishio on X",
+      "url": "https://x.com/nokonoko_1203/status/2137181009707720824"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Satoru Nishio",
+      "url": "https://x.com/nokonoko_1203"
+    }
+  ],
+  "tags": [
+    "fly"
+  ]
+}

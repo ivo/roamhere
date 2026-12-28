@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "mumbai-one-bag",
+  "checked": "2026-12-28",
+  "name": "Mumbai: One Bag, No Plan",
+  "place": "Mumbai",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Arrive at CSMT with one bag, then find work and get around on foot, by car or by train",
+  "center": {
+    "lat": 18.9398,
+    "lon": 72.8355
+  },
+  "play": "https://mumbai.theamshows.in/",
+  "makers": [
+    {
+      "name": "Ayushman Mishra",
+      "url": "https://www.theamshows.in/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "ads": "Businesses can book ad spaces in the game",
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "missions"
+  ]
+}

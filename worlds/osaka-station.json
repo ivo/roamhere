@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "osaka-station",
+  "checked": "2026-12-28",
+  "name": "The Osaka Station Online",
+  "place": "Osaka",
+  "country": [
+    "JP"
+  ],
+  "kind": "site",
+  "summary": "Walk from the station square through the gates to the platforms, and take a seat on a train",
+  "center": {
+    "lat": 34.7025,
+    "lon": 135.4959
+  },
+  "play": "https://d34mjmx1hrjl73.cloudfront.net/",
+  "links": [
+    {
+      "title": "Mitsuba on X",
+      "url": "https://x.com/mi0basi/status/2134551981947789700"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mitsuba",
+      "url": "https://x.com/mi0basi"
+    }
+  ],
+  "ai": "GPT-6.3 Astra",
+  "tags": [
+    "walk",
+    "multiplayer"
+  ]
+}

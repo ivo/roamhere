@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "poznan-after-hours",
+  "checked": "2026-12-28",
+  "name": "Poznań After Hours",
+  "place": "Poznań",
+  "country": [
+    "PL"
+  ],
+  "kind": "district",
+  "summary": "Walk around the Old Market Square on a snowy night, or change the season and the weather",
+  "center": {
+    "lat": 52.4083,
+    "lon": 16.9335
+  },
+  "play": "https://claude.ai/artifact/68oGUsgE7y2Q6y13Wy35s1",
+  "links": [
+    {
+      "title": "Ivan Matz on X",
+      "url": "https://x.com/iva_matz/status/2135421565172883579"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ivan Matz",
+      "url": "https://x.com/iva_matz"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "walk"
+  ]
+}

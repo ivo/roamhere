@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "konec-sezony",
+  "checked": "2026-12-28",
+  "name": "Konec sezóny",
+  "place": "Prague",
+  "country": [
+    "CZ"
+  ],
+  "kind": "district",
+  "summary": "18+. Demo of a satire on mass tourism: an angry local takes on the souvenir stalls of the Old Town",
+  "center": {
+    "lat": 50.0875,
+    "lon": 14.4213
+  },
+  "play": "https://www.konecsezony.cz/",
+  "links": [
+    {
+      "title": "Tibor Mečoun on X",
+      "url": "https://x.com/fazolovelusky/status/2137533481743745031"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jan Červenka",
+      "url": "https://www.konecsezony.cz/"
+    }
+  ],
+  "data": [
+    "ČÚZK",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

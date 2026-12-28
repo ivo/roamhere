@@ -1,0 +1,31 @@
+{
+  "roamhere": "0.1",
+  "id": "drivearound-east-village",
+  "checked": "2026-12-28",
+  "name": "East Village",
+  "place": "New York",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Ten connected blocks between tenements and fire escapes, on foot or by car",
+  "center": {
+    "lat": 40.7268,
+    "lon": -73.9856
+  },
+  "play": "https://www.drivearound.nyc/index.html",
+  "makers": [
+    {
+      "name": "rayidali",
+      "url": "https://github.com/rayidali"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/rayidali/borough-drive",
+    "licence": "MIT"
+  },
+  "tags": [
+    "walk",
+    "drive"
+  ]
+}

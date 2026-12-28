@@ -1,0 +1,28 @@
+{
+  "roamhere": "0.1",
+  "id": "shehar-gurugram",
+  "checked": "2026-12-28",
+  "name": "SHEHAR",
+  "place": "Gurugram",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Walk, drive or take the metro through Gurugram, with a story in Hindi or on your own. Early version",
+  "center": {
+    "lat": 28.4817,
+    "lon": 77.1025
+  },
+  "play": "https://shehar-gurugram.pages.dev/",
+  "data": [
+    "Overture Maps",
+    "OpenStreetMap",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "missions"
+  ]
+}

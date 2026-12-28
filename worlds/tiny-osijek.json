@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "tiny-osijek",
+  "checked": "2026-12-28",
+  "name": "Osijek na dva kotača",
+  "place": "Osijek",
+  "country": [
+    "HR"
+  ],
+  "kind": "city",
+  "summary": "Cycle through the Christmas lights, deliver parcels and give people a lift. In Croatian and English",
+  "center": {
+    "lat": 45.5606,
+    "lon": 18.678
+  },
+  "play": "https://tinyosijek.vercel.app/",
+  "data": [
+    "OpenStreetMap",
+    "Microsoft Building Footprints",
+    "EUBUCCO"
+  ],
+  "tags": [
+    "bike",
+    "missions",
+    "multiplayer"
+  ]
+}

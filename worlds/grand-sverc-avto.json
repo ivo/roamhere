@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-sverc-avto",
+  "checked": "2026-12-28",
+  "name": "Grand šverc avto LJ",
+  "place": "Ljubljana",
+  "country": [
+    "SI"
+  ],
+  "kind": "city",
+  "summary": "Walk down Slovenska cesta in the snow, borrow a car, eat a burek and look for 300 secrets. In Slovenian",
+  "center": {
+    "lat": 46.0565,
+    "lon": 14.5058
+  },
+  "play": "https://grandsverc.com/",
+  "links": [
+    {
+      "title": "Mirnes on X",
+      "url": "https://x.com/MirnesJ/status/2137574884553166873"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mirnes",
+      "url": "https://x.com/MirnesJ"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}
