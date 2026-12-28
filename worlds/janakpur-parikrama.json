@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "janakpur-parikrama",
+  "checked": "2026-12-28",
+  "name": "Janakpur Parikrama",
+  "place": "Janakpur",
+  "country": [
+    "NP"
+  ],
+  "kind": "city",
+  "summary": "Ride a motorbike from the Janaki temple through the busy streets, or choose another vehicle",
+  "center": {
+    "lat": 26.7305,
+    "lon": 85.9256
+  },
+  "play": "https://janakpur.space/",
+  "links": [
+    {
+      "title": "Nawin on X",
+      "url": "https://x.com/NawinScript/status/2137432899590967431"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nawin",
+      "url": "https://x.com/NawinScript"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Microsoft Building Footprints"
+  ],
+  "tags": [
+    "drive"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "roamhere": "0.1",
+  "id": "silk-road-1420",
+  "checked": "2026-12-28",
+  "name": "The Silk Road, 1420",
+  "place": "Tashkent to Samarkand",
+  "country": [
+    "UZ"
+  ],
+  "kind": "region",
+  "summary": "Follow the caravan road in 1420 by camel, on foot or by flying carpet, with jobs, games and bazaars",
+  "center": {
+    "lat": 39.6548,
+    "lon": 66.9757
+  },
+  "play": "https://silk-road-1420.pages.dev/",
+  "links": [
+    {
+      "title": "Sardor on X",
+      "url": "https://x.com/sardormd/status/2137318859745149244"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sardor",
+      "url": "https://x.com/sardormd"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/Sardor-M/silk-road-1420",
+    "licence": "MIT",
+    "contributing": true
+  },
+  "engine": "three.js",
+  "data": [
+    "Copernicus",
+    "Natural Earth"
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "missions",
+    "history"
+  ]
+}

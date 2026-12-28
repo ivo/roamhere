@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "vetenim-nakhchivan",
+  "checked": "2026-12-28",
+  "name": "Vetenim",
+  "place": "Nakhchivan",
+  "country": [
+    "AZ"
+  ],
+  "kind": "region",
+  "summary": "Walk, drive or fly through villages, towns and mountains, alone or together with friends",
+  "center": {
+    "lat": 39.2089,
+    "lon": 45.4122
+  },
+  "play": "https://gssiai.com/vetenim/",
+  "links": [
+    {
+      "title": "Sultangulu Guliyev on X",
+      "url": "https://x.com/gsultangulu/status/2137528759603671127"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sultangulu Guliyev",
+      "url": "https://x.com/gsultangulu"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Microsoft Building Footprints"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "multiplayer"
+  ]
+}

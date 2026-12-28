@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "walk-downtown-dubai",
+  "checked": "2026-12-28",
+  "name": "Downtown Dubai",
+  "place": "Dubai",
+  "country": [
+    "AE"
+  ],
+  "kind": "district",
+  "summary": "Walk around the Burj Khalifa and its fountain, call your car or fly over the lake",
+  "center": {
+    "lat": 25.1955,
+    "lon": 55.2757
+  },
+  "play": "https://walk-downtown-dubai.vercel.app/",
+  "links": [
+    {
+      "title": "Sami on X",
+      "url": "https://x.com/cheguevara_0x/status/2137457255138332857"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sami",
+      "url": "https://x.com/cheguevara_0x"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "ads": "The game shows advertising for Arvo, the maker’s property investment company",
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

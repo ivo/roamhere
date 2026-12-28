@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "nuernberger-altstadt",
+  "checked": "2026-12-28",
+  "name": "Nürnberger Altstadt in 3D",
+  "place": "Nuremberg",
+  "country": [
+    "DE"
+  ],
+  "kind": "district",
+  "summary": "Explore the old town on foot, by bike or as a bird, from Königstraße up to the castle",
+  "center": {
+    "lat": 49.4539,
+    "lon": 11.0773
+  },
+  "play": "https://nuernberg.proudcommerce.com/",
+  "links": [
+    {
+      "title": "Stefan Peter Roos on X",
+      "url": "https://x.com/spr2/status/2137546932843147655"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Stefan Peter Roos",
+      "url": "https://x.com/spr2"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Bayerische Vermessungsverwaltung"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

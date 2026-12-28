@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "synth-city-liverpool",
+  "checked": "2026-12-28",
+  "name": "Synth City: Liverpool",
+  "place": "Liverpool",
+  "country": [
+    "GB"
+  ],
+  "kind": "city",
+  "summary": "Drive anywhere in a rainy Liverpool, get out and walk, or race a lap of the waterfront",
+  "center": {
+    "lat": 53.4045,
+    "lon": -2.996
+  },
+  "play": "https://synth-city-liverpool.up.railway.app/",
+  "links": [
+    {
+      "title": "Synth City on X",
+      "url": "https://x.com/PlaySynthCity/status/2137519001052008547"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Synth City",
+      "url": "https://x.com/PlaySynthCity"
+    }
+  ],
+  "data": [
+    "Environment Agency",
+    "OpenStreetMap",
+    "Historic England"
+  ],
+  "ads": "Screens in the game invite local businesses to sponsor it",
+  "tags": [
+    "drive",
+    "walk",
+    "missions"
+  ]
+}

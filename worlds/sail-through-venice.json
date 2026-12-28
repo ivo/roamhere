@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "sail-through-venice",
+  "checked": "2026-12-28",
+  "name": "Sail Through Venice",
+  "place": "Venice",
+  "country": [
+    "IT"
+  ],
+  "kind": "city",
+  "summary": "Row a gondola through the Grand Canal and the narrow side canals, from first light to lamplight",
+  "center": {
+    "lat": 45.4375,
+    "lon": 12.3358
+  },
+  "play": "https://pankajkumardev.github.io/sail-through-venice/",
+  "links": [
+    {
+      "title": "Pankaj Kumar on X",
+      "url": "https://x.com/pankajkumar_dev/status/2137193363325727222"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Pankaj Kumar",
+      "url": "https://x.com/pankajkumar_dev"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/PankajKumardev/sail-through-venice",
+    "licence": "no licence"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Copernicus"
+  ],
+  "tags": [
+    "boat"
+  ]
+}

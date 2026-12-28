@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "banarasi-guru",
+  "checked": "2026-12-28",
+  "name": "Banarasi Guru",
+  "place": "Varanasi",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Walk the ghats, ride a bike or take a boat on the Ganges. The game is in Hindi",
+  "center": {
+    "lat": 25.289,
+    "lon": 83.0068
+  },
+  "play": "https://banarasi-guru.vercel.app/",
+  "links": [
+    {
+      "title": "Sudhanshu Singh on X",
+      "url": "https://x.com/Sudhanshu04dev/status/2137421496528371904"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sudhanshu Singh",
+      "url": "https://x.com/Sudhanshu04dev"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Microsoft Building Footprints"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "missions"
+  ]
+}

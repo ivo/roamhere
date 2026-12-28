@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "hampi-in-3d",
+  "checked": "2026-12-28",
+  "name": "Hampi in 3D",
+  "place": "Hampi",
+  "country": [
+    "IN"
+  ],
+  "kind": "site",
+  "summary": "Walk among the ruined temples of Hampi and see the Stone Chariot, the royal baths and the Lotus Mahal",
+  "center": {
+    "lat": 15.335,
+    "lon": 76.46
+  },
+  "play": "https://heritagesite.in/hampi/",
+  "links": [
+    {
+      "title": "Samm on X",
+      "url": "https://x.com/SammedChougule/status/2137481178148159515"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Samm",
+      "url": "https://x.com/SammedChougule"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

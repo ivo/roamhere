@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "scoot-dubai",
+  "checked": "2026-12-28",
+  "name": "Scoot Dubai",
+  "place": "Dubai",
+  "country": [
+    "AE"
+  ],
+  "kind": "city",
+  "summary": "Ride an electric scooter past the towers of Dubai, or take a window seat on public transport",
+  "center": {
+    "lat": 25.2048,
+    "lon": 55.2708
+  },
+  "play": "https://scoot-dubai.vercel.app/",
+  "links": [
+    {
+      "title": "Amey Asuti on X",
+      "url": "https://x.com/ameyasuti/status/2136065617044422677"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Amey Asuti",
+      "url": "https://x.com/ameyasuti"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "ads": "Billboards in the game promote two media companies",
+  "tags": [
+    "drive",
+    "transit"
+  ]
+}

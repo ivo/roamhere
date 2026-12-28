@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "delhi-drive",
+  "checked": "2026-12-28",
+  "name": "Delhi Drive",
+  "place": "New Delhi",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Drive an auto-rickshaw from India Gate, visit 25 neighbourhoods and pick up passengers",
+  "center": {
+    "lat": 28.6129,
+    "lon": 77.2295
+  },
+  "play": "https://delhi-drive.kushalvijay-msft.chatgpt.site/",
+  "links": [
+    {
+      "title": "Kushal Vijay on X",
+      "url": "https://x.com/KushalVijay_/status/2137146031922131286"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kushal Vijay",
+      "url": "https://x.com/KushalVijay_"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

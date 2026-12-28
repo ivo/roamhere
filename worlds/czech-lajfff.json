@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "czech-lajfff",
+  "checked": "2026-12-28",
+  "name": "Czech LajFFF",
+  "place": "Prague",
+  "country": [
+    "CZ"
+  ],
+  "kind": "city",
+  "summary": "Start at the Astronomical Clock and walk, cycle, drive, sail or fly, or take a tram on its real timetable",
+  "center": {
+    "lat": 50.08684,
+    "lon": 14.42069
+  },
+  "play": "https://app.czech-lajfff.rhiz3k.dev/",
+  "makers": [
+    {
+      "name": "Rhiz3K",
+      "url": "https://x.com/Rhiz3K"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/czech-lajfff/czech-lajfff",
+    "licence": "MIT",
+    "contributing": true
+  },
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "IPR Praha",
+    "ČÚZK",
+    "ROPID / PID"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "boat",
+    "fly",
+    "transit"
+  ]
+}

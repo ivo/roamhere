@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "amsterdamn",
+  "checked": "2026-12-28",
+  "name": "AMSTERDAMN",
+  "place": "Amsterdam",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Race a fatbike through crowds of tourists, do tricks and get chased by the police, or just ride around",
+  "center": {
+    "lat": 52.3731,
+    "lon": 4.8926
+  },
+  "play": "https://amsterdamnfatbikes.pages.dev/",
+  "links": [
+    {
+      "title": "Jeena van der Heul on X",
+      "url": "https://x.com/davycrockettzoo/status/2137498517501583668"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jeena van der Heul",
+      "url": "https://x.com/davycrockettzoo"
+    }
+  ],
+  "data": [
+    "3DBAG",
+    "PDOK",
+    "OpenStreetMap"
+  ],
+  "ads": "Billboards in the game show the maker’s agency, and brands can ask for a spot",
+  "tags": [
+    "bike",
+    "missions"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "la-habana-1958",
+  "checked": "2026-12-28",
+  "name": "La Habana · 1958",
+  "place": "Havana",
+  "country": [
+    "CU"
+  ],
+  "kind": "city",
+  "summary": "Walk or drive through Havana in 1958, step inside famous buildings or see it all from a helicopter",
+  "center": {
+    "lat": 23.134,
+    "lon": -82.364
+  },
+  "play": "https://lahabana1958.com/",
+  "links": [
+    {
+      "title": "TJ Villamil on X",
+      "url": "https://x.com/TJVillamil/status/2137301922440712508"
+    }
+  ],
+  "makers": [
+    {
+      "name": "TJ Villamil",
+      "url": "https://x.com/TJVillamil"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Mapzen Terrain Tiles"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "history"
+  ]
+}

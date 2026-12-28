@@ -1,0 +1,47 @@
+{
+  "roamhere": "0.1",
+  "id": "open-dc",
+  "checked": "2026-12-28",
+  "name": "Open DC",
+  "place": "Washington",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Walk, cycle or drive between the monuments, ride the Metro and buses on their real timetable, or fly a drone",
+  "center": {
+    "lat": 38.8893,
+    "lon": -77.0353
+  },
+  "play": "https://gregmiller00.github.io/open-dc/",
+  "links": [
+    {
+      "title": "Greg Miller on X",
+      "url": "https://x.com/greg__miller/status/2137308760255410419"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Greg Miller",
+      "url": "https://x.com/greg__miller"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/gregmiller00/open-dc",
+    "licence": "MIT",
+    "contributing": true
+  },
+  "data": [
+    "OpenStreetMap",
+    "City of Washington, DC",
+    "WMATA"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "fly",
+    "transit"
+  ]
+}

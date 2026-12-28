@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "uiu-campus",
+  "checked": "2026-12-28",
+  "name": "UIU campus in 3D",
+  "place": "Dhaka",
+  "country": [
+    "BD"
+  ],
+  "kind": "campus",
+  "summary": "Walk the campus of United International University, ride a rickshaw or bus, or change the weather",
+  "center": {
+    "lat": 23.7977,
+    "lon": 90.4498
+  },
+  "play": "https://uiu.asia/",
+  "links": [
+    {
+      "title": "Md. Fahim Bin Amin on X",
+      "url": "https://x.com/Fahim_FBA/status/2137237975486644471"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Md. Fahim Bin Amin",
+      "url": "https://x.com/Fahim_FBA"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike"
+  ]
+}

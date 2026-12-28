@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "walk-lviv",
+  "checked": "2026-12-28",
+  "name": "Walk Lviv",
+  "place": "Lviv",
+  "country": [
+    "UA"
+  ],
+  "kind": "district",
+  "summary": "Walk from Rynok Square to the Opera House and look for 25 landmarks in the old town",
+  "center": {
+    "lat": 49.8419,
+    "lon": 24.0315
+  },
+  "play": "https://lviv.smashyapps.com/",
+  "links": [
+    {
+      "title": "soycastic on X",
+      "url": "https://x.com/soycastic/status/2137495868786004465"
+    }
+  ],
+  "makers": [
+    {
+      "name": "soycastic",
+      "url": "https://x.com/soycastic"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Copernicus"
+  ],
+  "tags": [
+    "walk"
+  ]
+}
