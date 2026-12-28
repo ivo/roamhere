@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "okayama-sim",
+  "checked": "2026-12-28",
+  "name": "OKADEN Okayama Simulator",
+  "place": "Okayama",
+  "country": [
+    "JP"
+  ],
+  "kind": "city",
+  "summary": "Drive the tram, a train, a bus or a taxi, fly a helicopter or just walk. Mostly in Japanese",
+  "center": {
+    "lat": 34.6656,
+    "lon": 133.9207
+  },
+  "play": "https://okayama-sim.pages.dev/",
+  "links": [
+    {
+      "title": "okayama-sim on X",
+      "url": "https://x.com/ep6cikD1Wd53952/status/2137555962794021105"
+    }
+  ],
+  "makers": [
+    {
+      "name": "okayama-sim",
+      "url": "https://x.com/ep6cikD1Wd53952"
+    }
+  ],
+  "data": [
+    "PLATEAU",
+    "OpenStreetMap",
+    "Geospatial Information Authority of Japan"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "transit",
+    "fly",
+    "missions"
+  ]
+}

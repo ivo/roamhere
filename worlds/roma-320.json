@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "roma-320",
+  "checked": "2026-12-28",
+  "name": "Roma 320",
+  "place": "Rome",
+  "country": [
+    "IT"
+  ],
+  "kind": "city",
+  "summary": "Buy apples on the Forum in the year 320, then ride along the Via Sacra and fly a young dragon over Rome",
+  "center": {
+    "lat": 41.8922,
+    "lon": 12.4852
+  },
+  "play": "https://roma-320-sur-les-hauteurs.parenth-se-0844.chatgpt.site/",
+  "links": [
+    {
+      "title": "JADIS on X",
+      "url": "https://x.com/jadis_studio/status/2137671481996046708"
+    },
+    {
+      "title": "Astra Games",
+      "url": "https://astra-games.ycombinator.com/g/roma-320-2dc"
+    }
+  ],
+  "makers": [
+    {
+      "name": "JADIS",
+      "url": "https://x.com/jadis_studio"
+    }
+  ],
+  "ai": "GPT-6.3 Astra",
+  "tags": [
+    "walk",
+    "fly",
+    "missions",
+    "history"
+  ]
+}
