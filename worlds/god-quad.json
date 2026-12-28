@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "god-quad",
+  "checked": "2026-12-28",
+  "name": "God Quad",
+  "place": "Notre Dame",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Cross the quad to the Golden Dome on foot, by scooter or by golf cart, or fly over the Basilica",
+  "center": {
+    "lat": 41.702,
+    "lon": -86.239
+  },
+  "play": "https://und.tours/",
+  "links": [
+    {
+      "title": "Vaibhav Mopidevi on X",
+      "url": "https://x.com/realmopi/status/2137651075863761028"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Vaibhav Mopidevi",
+      "url": "https://x.com/realmopi"
+    }
+  ],
+  "ai": "Claude, Codex",
+  "engine": "Three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}
