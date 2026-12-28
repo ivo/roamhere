@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "late-for-poli",
+  "checked": "2026-12-29",
+  "name": "Late for Poli",
+  "place": "Milan",
+  "country": [
+    "IT"
+  ],
+  "kind": "campus",
+  "summary": "Wake up at a random metro station, take the right train to Piola and run to your classroom before roll call",
+  "center": {
+    "lat": 45.4785,
+    "lon": 9.2275
+  },
+  "play": "https://padogio.github.io/late-for-poli/",
+  "source": {
+    "url": "https://github.com/padogio/late-for-poli"
+  },
+  "links": [
+    {
+      "title": "Giorgio on X",
+      "url": "https://x.com/padogio1/status/2137673506674401551"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Giorgio",
+      "url": "https://x.com/padogio1"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "transit",
+    "missions"
+  ]
+}
