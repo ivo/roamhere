@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-panipat",
+  "checked": "2026-12-28",
+  "name": "GTA Panipat",
+  "place": "Panipat",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Ride a motorbike through Panipat, walk the bazaar and run errands for the family. The game is in Hindi",
+  "center": {
+    "lat": 29.3909,
+    "lon": 76.9635
+  },
+  "play": "https://gtapanipat-web.vercel.app/",
+  "links": [
+    {
+      "title": "Nishant on X",
+      "url": "https://x.com/oxnishant_/status/2137605693612122189"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nishant",
+      "url": "https://x.com/oxnishant_"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Google",
+    "Microsoft"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

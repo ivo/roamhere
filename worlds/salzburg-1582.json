@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "salzburg-1582",
+  "checked": "2026-12-28",
+  "name": "Salzburg 1582",
+  "place": "Salzburg",
+  "country": [
+    "AT"
+  ],
+  "kind": "city",
+  "summary": "Walk through Salzburg in 1582, cross the bridge full of shops and step inside the old cathedral",
+  "center": {
+    "lat": 47.799,
+    "lon": 13.0465
+  },
+  "play": "https://streetsofthen.com/salzburg-1582/",
+  "links": [
+    {
+      "title": "David Prasser on X",
+      "url": "https://x.com/DavidRPrasser/status/2137600301649555837"
+    }
+  ],
+  "makers": [
+    {
+      "name": "David Prasser",
+      "url": "https://x.com/DavidRPrasser"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Land Salzburg",
+    "BVV",
+    "Copernicus"
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

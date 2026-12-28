@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "vienna-1448",
+  "checked": "2026-12-28",
+  "name": "Vienna 1448",
+  "place": "Vienna",
+  "country": [
+    "AT"
+  ],
+  "kind": "city",
+  "summary": "Place a figure on the map of medieval Vienna, then walk the streets and follow a procession",
+  "center": {
+    "lat": 48.2085,
+    "lon": 16.3725
+  },
+  "play": "https://streetsofthen.com/vienna-1448/?lang=en",
+  "links": [
+    {
+      "title": "David Prasser on X",
+      "url": "https://x.com/DavidRPrasser/status/2137600301649555837"
+    }
+  ],
+  "makers": [
+    {
+      "name": "David Prasser",
+      "url": "https://x.com/DavidRPrasser"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

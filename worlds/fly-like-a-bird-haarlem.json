@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "fly-like-a-bird-haarlem",
+  "checked": "2026-12-28",
+  "name": "Fly like a bird",
+  "place": "Haarlem",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Jump off the church tower in a wingsuit, land by parachute or walk around town. The game is in Dutch",
+  "center": {
+    "lat": 52.3812,
+    "lon": 4.6367
+  },
+  "play": "https://flylikeabird.spellen.meerwaardeuitgelicht.nl/",
+  "links": [
+    {
+      "title": "Schips Harm on X",
+      "url": "https://x.com/FerdiFransen/status/2137553644182532349"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Schips Harm",
+      "url": "https://x.com/FerdiFransen"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "3DBAG",
+    "PDOK"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}
