@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "ajaccio-3d",
+  "checked": "2026-12-28",
+  "name": "Ajaccio in 3D",
+  "place": "Ajaccio",
+  "country": [
+    "FR"
+  ],
+  "kind": "city",
+  "summary": "Drive a beach car or a 1950 Citroën along the Corsican coast, or tour the town by little train",
+  "center": {
+    "lat": 41.9192,
+    "lon": 8.7386
+  },
+  "play": "https://ajacc.io/en/",
+  "makers": [
+    {
+      "name": "Jean-Dominique Michael Casanova",
+      "url": "https://discourse.threejs.org/u/Jean_Dominique_Michael_Casanova"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "IGN"
+  ],
+  "tags": [
+    "drive"
+  ],
+  "links": [
+    {
+      "title": "How Ajaccio was made, on the three.js forum",
+      "url": "https://discourse.threejs.org/t/98779"
+    }
+  ]
+}

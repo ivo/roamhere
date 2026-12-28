@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "london-phone-snatcher",
+  "checked": "2026-12-28",
+  "name": "London Phone Snatcher",
+  "place": "London",
+  "country": [
+    "GB"
+  ],
+  "kind": "city",
+  "summary": "Satire on a hire bike: grab phones, dodge the police and get the bag to a fence, or just ride freely",
+  "center": {
+    "lat": 51.5104,
+    "lon": -0.132
+  },
+  "play": "https://malexmes.github.io/LDN-Phone-Snatch-Game/",
+  "links": [
+    {
+      "title": "Andrew Jude on X",
+      "url": "https://x.com/itsandrewjude/status/2137646508027883581"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Andrew Jude",
+      "url": "https://x.com/itsandrewjude"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/malexmes/LDN-Phone-Snatch-Game",
+    "licence": "MIT"
+  },
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "TfL Open Data"
+  ],
+  "tags": [
+    "bike",
+    "missions"
+  ]
+}

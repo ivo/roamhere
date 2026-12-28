@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "bogota-3d",
+  "checked": "2026-12-28",
+  "name": "Bogotá 3D",
+  "place": "Bogotá",
+  "country": [
+    "CO"
+  ],
+  "kind": "city",
+  "summary": "Pick a street anywhere in Bogotá and walk, cycle, drive or ride TransMilenio. The game is in Spanish",
+  "center": {
+    "lat": 4.603,
+    "lon": -74.0653
+  },
+  "play": "https://sinergiabogota3d.cuadreb.com/",
+  "links": [
+    {
+      "title": "Luis Galvan on X",
+      "url": "https://x.com/galvan_vergel/status/2137315335804166635"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Luis Galvan",
+      "url": "https://x.com/galvan_vergel"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "transit",
+    "missions"
+  ],
+  "ai": "Claude Opus 5.6"
+}

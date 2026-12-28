@@ -1,7 +1,7 @@
 {
   "roamhere": "0.1",
   "id": "bangkok-in-3d",
-  "checked": "2026-12-25",
+  "checked": "2026-12-28",
   "name": "Bangkok in 3D",
   "place": "Bangkok",
   "country": [
@@ -36,5 +36,9 @@
   ],
   "tags": [
     "fly"
-  ]
+  ],
+  "source": {
+    "url": "https://github.com/pk-code-pk/flyaroundbkk",
+    "licence": "MIT"
+  }
 }
