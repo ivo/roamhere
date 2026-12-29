@@ -15,11 +15,12 @@
   "links": [
     { "title": "The maker's story", "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/" },
     { "title": "Hacker News", "url": "https://news.ycombinator.com/item?id=50876644" },
-    { "title": "24klodzko", "url": "https://24klodzko.pl/kudowa-zdroj-w-interaktywnej-grze-ciekawy-projekt-mieszkanca-uzdrowiska/" }
+    { "title": "Bartosz Kotrys on X", "url": "https://x.com/bartkotrys/status/2137940777607065958" }
   ],
   "makers": [
     {
-      "name": "Bartosz Kotrys"
+      "name": "Bartosz Kotrys",
+      "url": "https://x.com/bartkotrys"
     }
   ],
   "engine": "three.js",

@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "open-charlottesville",
+  "checked": "2026-12-29",
+  "name": "Open Charlottesville",
+  "place": "Charlottesville",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Walk or bike from the Downtown Mall to the Rotunda, or pick a year and see which buildings stood already",
+  "center": {
+    "lat": 38.0307,
+    "lon": -78.4811
+  },
+  "play": "https://opencharlottesville.org/walk/",
+  "links": [
+    {
+      "title": "Open Charlottesville",
+      "url": "https://opencharlottesville.org/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Quentin Fennessy",
+      "url": "https://github.com/qfennessy"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/qfennessy/opencharlottesville",
+    "licence": "MIT",
+    "contributing": true
+  },
+  "engine": "three.js",
+  "data": [
+    "City of Charlottesville GIS",
+    "OpenStreetMap",
+    "USGS 3DEP"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

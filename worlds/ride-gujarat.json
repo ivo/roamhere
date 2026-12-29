@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-gujarat",
+  "checked": "2026-12-29",
+  "name": "Ride Gujarat",
+  "place": "Gujarat",
+  "country": [
+    "IN"
+  ],
+  "kind": "region",
+  "summary": "Cycle through old Ahmedabad, past lions in Gir or over the sea to Dwarka, with small errands along the way",
+  "center": {
+    "lat": 22.6,
+    "lon": 71.6
+  },
+  "play": "https://joshimedia.in/gujarat/",
+  "links": [
+    {
+      "title": "Ishan Joshi on X",
+      "url": "https://x.com/ishanjoshii/status/2137878756274667990"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ishan Joshi",
+      "url": "https://x.com/ishanjoshii"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "bike",
+    "missions"
+  ]
+}

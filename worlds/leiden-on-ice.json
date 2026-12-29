@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "leiden-on-ice",
+  "checked": "2026-12-29",
+  "name": "Leiden on Ice",
+  "place": "Leiden",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Skate the frozen canals of old Leiden and pick one at every junction, or follow the Elfstegentocht of 1985",
+  "center": {
+    "lat": 52.1583,
+    "lon": 4.4925
+  },
+  "play": "https://natuurijs.nl/en/leiden-on-ice",
+  "links": [
+    {
+      "title": "Natuurijs.nl on X",
+      "url": "https://x.com/natuurijs/status/2137988594468049003"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Natuurijs.nl",
+      "url": "https://natuurijs.nl"
+    }
+  ],
+  "data": [
+    "3DBAG",
+    "Kadaster / PDOK",
+    "RCE",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "missions"
+  ]
+}

@@ -14,9 +14,16 @@
     "lon": 103.867
   },
   "play": "https://explore-cambodia.pages.dev/siem-reap/",
+  "links": [
+    {
+      "title": "PonitaTy on X",
+      "url": "https://x.com/PonitaTy/status/2137978529937793096"
+    }
+  ],
   "makers": [
     {
-      "name": "PonitaTy"
+      "name": "PonitaTy",
+      "url": "https://x.com/PonitaTy"
     }
   ],
   "tags": [
