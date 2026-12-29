@@ -14,10 +14,16 @@
     "lon": 106.576
   },
   "play": "https://magicgh.github.io/shibati/",
+  "links": [
+    {
+      "title": "Xuan (Billy) Zhang on X",
+      "url": "https://x.com/xzhang_billy/status/2131818725859078380"
+    }
+  ],
   "makers": [
     {
-      "name": "magicgh",
-      "url": "https://github.com/magicgh"
+      "name": "Xuan (Billy) Zhang",
+      "url": "https://x.com/xzhang_billy"
     }
   ],
   "source": {
@@ -25,6 +31,7 @@
     "licence": "MIT"
   },
   "engine": "three.js",
+  "ai": "GPT-6.3 Astra",
   "tags": [
     "walk",
     "history"
