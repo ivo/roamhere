@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "northshore-drive",
+  "checked": "2026-12-29",
+  "name": "Northshore Drive",
+  "place": "Bothell",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Drive, walk, cycle or fly around snowy Bothell, alone or with friends. A campaign starts you with no money and no car",
+  "center": {
+    "lat": 47.7601,
+    "lon": -122.2054
+  },
+  "play": "https://entyx.github.io/northshore-drive/",
+  "makers": [
+    {
+      "name": "entyX",
+      "url": "https://github.com/entyX"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "USGS 3DEP",
+    "USDA"
+  ],
+  "source": {
+    "url": "https://github.com/entyX/northshore-drive"
+  },
+  "tags": [
+    "drive",
+    "walk",
+    "bike",
+    "fly",
+    "boat",
+    "multiplayer",
+    "missions"
+  ]
+}

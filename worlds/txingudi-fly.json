@@ -1,0 +1,45 @@
+{
+  "roamhere": "0.1",
+  "id": "txingudi-fly",
+  "checked": "2026-12-29",
+  "name": "txingudi.fly",
+  "place": "Txingudi Bay",
+  "country": [
+    "ES",
+    "FR"
+  ],
+  "kind": "region",
+  "summary": "Fly over Irun, Hondarribia and Hendaye as a kingfisher or another bird, or swim in the bay as a koipu",
+  "center": {
+    "lat": 43.3585,
+    "lon": -1.7885
+  },
+  "play": "https://txingudi.fly",
+  "links": [
+    {
+      "title": "Iñigo Garcia Olaizola on X",
+      "url": "https://x.com/igolaizola/status/2137562305181168067"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Iñigo Garcia Olaizola",
+      "url": "https://x.com/igolaizola"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "b5m Gipuzkoa",
+    "geoEuskadi",
+    "IGN España",
+    "IGN France",
+    "DGFiP",
+    "Shom",
+    "Copernicus DEM"
+  ],
+  "tags": [
+    "fly",
+    "walk"
+  ]
+}

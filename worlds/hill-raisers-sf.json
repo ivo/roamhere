@@ -1,0 +1,48 @@
+{
+  "roamhere": "0.1",
+  "id": "hill-raisers-sf",
+  "checked": "2026-12-29",
+  "name": "Hill Raisers SF",
+  "place": "San Francisco",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Ride a dirt bike over the hills of San Francisco, do wheelies and outrun the police. For a desktop computer",
+  "center": {
+    "lat": 37.7955,
+    "lon": -122.3937
+  },
+  "play": "https://hillraisers.milespember.com/",
+  "links": [
+    {
+      "title": "Miles Pember on X",
+      "url": "https://x.com/MilesPember/status/2136952921887834175"
+    },
+    {
+      "title": "Show HN",
+      "url": "https://news.ycombinator.com/item?id=51067716"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Miles Pember",
+      "url": "https://x.com/MilesPember"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6, GPT-6.3 Astra",
+  "data": [
+    "OpenStreetMap",
+    "DataSF",
+    "Overture Maps"
+  ],
+  "source": {
+    "url": "https://github.com/milespember/hillraisers",
+    "licence": "MIT"
+  },
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

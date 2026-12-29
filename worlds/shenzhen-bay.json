@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "shenzhen-bay",
+  "checked": "2026-12-29",
+  "name": "Shenzhen Bay",
+  "place": "Shenzhen",
+  "country": [
+    "CN"
+  ],
+  "kind": "district",
+  "summary": "Cycle along the bay, walk, drive or fly a drone between the towers of Houhai. The menu is in Chinese",
+  "center": {
+    "lat": 22.5145,
+    "lon": 113.9465
+  },
+  "play": "https://andylionking.github.io/shenzhen-bay/",
+  "links": [
+    {
+      "title": "Mars Toad on X",
+      "url": "https://x.com/ioYD9q04x15881/status/2137860161637401054"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mars Toad",
+      "url": "https://x.com/ioYD9q04x15881"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "source": {
+    "url": "https://github.com/andylionking/shenzhen-bay"
+  },
+  "tags": [
+    "bike",
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

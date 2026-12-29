@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "gmc-3d",
+  "checked": "2026-12-29",
+  "name": "GMC 3D",
+  "place": "Gelephu",
+  "country": [
+    "BT"
+  ],
+  "kind": "city",
+  "summary": "Walk through Gelephu in Bhutan, meet people in traditional dress, spin a prayer wheel and stay until night",
+  "center": {
+    "lat": 26.8706,
+    "lon": 90.4856
+  },
+  "play": "https://gmc3d.up.railway.app/",
+  "links": [
+    {
+      "title": "Queen on X",
+      "url": "https://x.com/0xqueendom/status/2137893058364748156"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Queen",
+      "url": "https://x.com/0xqueendom"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "GPT-6.3 Astra",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

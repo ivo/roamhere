@@ -8,7 +8,7 @@
     "IN"
   ],
   "kind": "city",
-  "summary": "Drive along Sindhu Bhavan Road and SG Highway through traffic and monsoon rain, or get out and walk",
+  "summary": "Drive through traffic and monsoon rain, walk, take a boat on the Sabarmati or a plane from the airport",
   "center": {
     "lat": 23.0409,
     "lon": 72.5
@@ -18,6 +18,10 @@
     {
       "title": "Smit Dudhat on X",
       "url": "https://x.com/SmitDudhat5/status/2137629424497684923"
+    },
+    {
+      "title": "Smit Dudhat on X, boats and planes",
+      "url": "https://x.com/SmitDudhat5/status/2137860124647866644"
     }
   ],
   "makers": [
@@ -36,6 +40,8 @@
   "tags": [
     "drive",
     "walk",
+    "fly",
+    "boat",
     "missions"
   ]
 }
