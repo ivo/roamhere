@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "maputo-taxi",
+  "checked": "2026-12-29",
+  "name": "Maputo Táxi",
+  "place": "Maputo",
+  "country": [
+    "MZ"
+  ],
+  "kind": "city",
+  "summary": "Drive a taxi from the old railway station to Costa do Sol, take passengers around or fly a helicopter",
+  "center": {
+    "lat": -25.9692,
+    "lon": 32.5732
+  },
+  "play": "https://maputo.mooremz.com/",
+  "makers": [
+    {
+      "name": "Moore Mozambique",
+      "url": "https://maputo.mooremz.com/"
+    }
+  ],
+  "ads": "Billboards and the taxi show the logo of the maker, Moore Mozambique",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "fly",
+    "missions"
+  ]
+}
