@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "bilbao-3d",
+  "checked": "2026-12-30",
+  "name": "Bilbao 3D",
+  "place": "Bilbao",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Cycle, walk, skate or fly a drone, ride the metro and funicular, and go inside the Guggenheim",
+  "center": {
+    "lat": 43.266,
+    "lon": -2.937
+  },
+  "play": "https://bilbao3d.com/",
+  "links": [
+    {
+      "title": "About Bilbao 3D",
+      "url": "https://bilbao3d.com/info"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "geoEuskadi",
+    "Spanish Cadastre",
+    "GeoBilbao",
+    "Euskotren timetables"
+  ],
+  "tags": [
+    "bike",
+    "walk",
+    "fly",
+    "transit"
+  ]
+}
