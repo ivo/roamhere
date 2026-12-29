@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "eindhoven-3d",
+  "checked": "2026-12-29",
+  "name": "Eindhoven 3D",
+  "place": "Eindhoven",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Ride an e-bike or a kart through the center, fly over it, and see the city change up to 2040",
+  "center": {
+    "lat": 51.4381,
+    "lon": 5.4752
+  },
+  "play": "https://eindhoven3d.com/",
+  "links": [
+    {
+      "title": "Jorg Jansen on X",
+      "url": "https://x.com/jorgjansen/status/2137677583118696530"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jorg Jansen",
+      "url": "https://x.com/jorgjansen"
+    }
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "fly"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "halifax-2am",
+  "checked": "2026-12-29",
+  "name": "2 A.M. in Halifax",
+  "place": "Halifax",
+  "country": [
+    "CA"
+  ],
+  "kind": "city",
+  "summary": "Fly over Halifax at two in the morning as a gull, and land on any lamp, roof or car",
+  "center": {
+    "lat": 44.6476,
+    "lon": -63.5728
+  },
+  "play": "https://hanpengwang.vercel.app/halifax",
+  "links": [
+    {
+      "title": "Hands-On Han on X",
+      "url": "https://x.com/hands_on_han/status/2137679452230558015"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Hands-On Han",
+      "url": "https://x.com/hands_on_han"
+    }
+  ],
+  "tags": [
+    "fly",
+    "walk"
+  ]
+}

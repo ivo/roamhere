@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "nfs-kashmir",
+  "checked": "2026-12-29",
+  "name": "NFS Kashmir",
+  "place": "Kashmir",
+  "country": [
+    "IN"
+  ],
+  "kind": "region",
+  "summary": "Drive a cab across Jammu and Kashmir with other players and pick up passengers in the snow",
+  "center": {
+    "lat": 34.0953,
+    "lon": 74.8095
+  },
+  "play": "https://onday.world/nfs-kashmir/",
+  "links": [
+    {
+      "title": "aahmed7 on X",
+      "url": "https://x.com/_aahmed7/status/2137798334006132811"
+    }
+  ],
+  "makers": [
+    {
+      "name": "aahmed7",
+      "url": "https://x.com/_aahmed7"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Microsoft Building Footprints",
+    "SRTM"
+  ],
+  "tags": [
+    "drive",
+    "multiplayer",
+    "missions"
+  ]
+}

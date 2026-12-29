@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "bike-edmonton",
+  "checked": "2026-12-29",
+  "name": "Ride a bike through Edmonton",
+  "place": "Edmonton",
+  "country": [
+    "CA"
+  ],
+  "kind": "city",
+  "summary": "Pick a place on the map, land on a bike and ride anywhere in the city, from Whyte Avenue to the river valley",
+  "center": {
+    "lat": 53.5438,
+    "lon": -113.4902
+  },
+  "play": "https://bike-edmonton.pages.dev/",
+  "links": [
+    {
+      "title": "gh=hg on X",
+      "url": "https://x.com/HHE114100/status/2137756653986693375"
+    }
+  ],
+  "makers": [
+    {
+      "name": "gh=hg",
+      "url": "https://x.com/HHE114100"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "source": {
+    "url": "https://github.com/hhe48203-ctrl/bike-edmonton"
+  },
+  "tags": [
+    "bike"
+  ]
+}

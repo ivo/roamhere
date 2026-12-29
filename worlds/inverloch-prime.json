@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "inverloch-prime",
+  "checked": "2026-12-29",
+  "name": "Inverloch Prime",
+  "place": "Inverloch",
+  "country": [
+    "AU"
+  ],
+  "kind": "city",
+  "summary": "Walk, drive or fly around a beach town in Victoria, visit the surf beach and meet the local dinosaur",
+  "center": {
+    "lat": -38.6337,
+    "lon": 145.7279
+  },
+  "play": "https://inverloch.prime3d.au/",
+  "links": [
+    {
+      "title": "Ashley Pettit on X",
+      "url": "https://x.com/JustAshPettit/status/2137685031443415403"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ashley Pettit",
+      "url": "https://x.com/JustAshPettit"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude",
+  "ads": "Real houses for sale are marked in the town",
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "multiplayer"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "drive-the-isle-of-man",
+  "checked": "2026-12-29",
+  "name": "Drive the Isle of Man",
+  "place": "Isle of Man",
+  "country": [
+    "IM"
+  ],
+  "kind": "region",
+  "summary": "Drive around the whole island in a tiny Peel P50 or on a fast motorbike, or try a timed lap of the Mountain Course",
+  "center": {
+    "lat": 54.23,
+    "lon": -4.53
+  },
+  "play": "https://drivearoundtheisleofman.com/",
+  "links": [
+    {
+      "title": "Frank Schuengel on X",
+      "url": "https://x.com/Amadeus_IOM/status/2137566006084317593"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Frank Schuengel",
+      "url": "https://x.com/Amadeus_IOM"
+    }
+  ],
+  "tags": [
+    "drive"
+  ]
+}

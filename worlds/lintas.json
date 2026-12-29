@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "lintas",
+  "checked": "2026-12-29",
+  "name": "Lintas",
+  "place": "Kuala Lumpur",
+  "country": [
+    "MY"
+  ],
+  "kind": "city",
+  "summary": "Fly over Kuala Lumpur as a hornbill, land and walk, take the trains and buses, or run errands",
+  "center": {
+    "lat": 3.1466,
+    "lon": 101.7113
+  },
+  "play": "https://golintas.my",
+  "links": [
+    {
+      "title": "amir dzak on X",
+      "url": "https://x.com/amirefunded/status/2137756120156692979"
+    }
+  ],
+  "makers": [
+    {
+      "name": "amir dzak",
+      "url": "https://x.com/amirefunded"
+    }
+  ],
+  "tags": [
+    "fly",
+    "walk",
+    "drive",
+    "transit",
+    "missions"
+  ]
+}

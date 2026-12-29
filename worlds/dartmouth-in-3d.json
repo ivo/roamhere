@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "dartmouth-in-3d",
+  "checked": "2026-12-29",
+  "name": "Dartmouth in 3D",
+  "place": "Hanover",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Walk across the Green and around the Dartmouth College campus. Some parts are still closed",
+  "center": {
+    "lat": 43.7033,
+    "lon": -72.2885
+  },
+  "play": "https://dartmouth-in-3d.pages.dev/",
+  "links": [
+    {
+      "title": "Alex Fagell on X",
+      "url": "https://x.com/AlexanderFagell/status/2137698938056581541"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Alex Fagell",
+      "url": "https://x.com/AlexanderFagell"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "USGS"
+  ],
+  "ai": "Claude and Codex",
+  "tags": [
+    "walk"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "kolkata-open-city",
+  "checked": "2026-12-29",
+  "name": "Kolkata, an open city",
+  "place": "Kolkata",
+  "country": [
+    "IN"
+  ],
+  "kind": "district",
+  "summary": "Walk or drive a yellow taxi through central Kolkata during Puja week",
+  "center": {
+    "lat": 22.5726,
+    "lon": 88.3639
+  },
+  "play": "https://kolkata-open-city.vercel.app/",
+  "links": [
+    {
+      "title": "Debojyoti on X",
+      "url": "https://x.com/debojyotidm/status/2137846855686103508"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Debojyoti",
+      "url": "https://x.com/debojyotidm"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive"
+  ]
+}

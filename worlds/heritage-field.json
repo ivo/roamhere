@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "heritage-field",
+  "checked": "2026-12-29",
+  "name": "Heritage Field",
+  "place": "Adelanto",
+  "country": [
+    "US"
+  ],
+  "kind": "site",
+  "summary": "Walk around an empty ballpark in the desert, from the front gate to the diamond. For a desktop computer",
+  "center": {
+    "lat": 34.56,
+    "lon": -117.4095
+  },
+  "play": "https://smsithlord.com/demos/heritage-field/",
+  "links": [
+    {
+      "title": "Anarchy Arcade on X",
+      "url": "https://x.com/anarchyarcade/status/2137698522715885778"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Anarchy Arcade",
+      "url": "https://x.com/anarchyarcade"
+    }
+  ],
+  "tags": [
+    "walk"
+  ]
+}

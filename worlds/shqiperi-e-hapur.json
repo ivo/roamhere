@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "shqiperi-e-hapur",
+  "checked": "2026-12-29",
+  "name": "Shqipëri e Hapur",
+  "place": "Albania",
+  "country": [
+    "AL"
+  ],
+  "kind": "country",
+  "summary": "Drive a taxi through towns across Albania, pick up passengers and build your own company. In Albanian",
+  "center": {
+    "lat": 41.15,
+    "lon": 20.05
+  },
+  "play": "https://shqiperiehapur.com",
+  "links": [
+    {
+      "title": "My Grant Guy on X",
+      "url": "https://x.com/mygrantguy/status/2137606541096218927"
+    }
+  ],
+  "makers": [
+    {
+      "name": "My Grant Guy",
+      "url": "https://x.com/mygrantguy"
+    }
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "missions"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "manhattan",
+  "checked": "2026-12-29",
+  "name": "Manhattan",
+  "place": "New York",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Walk, drive a taxi, deliver by bike or fly over Manhattan, ride the Roosevelt Island tram and row in Central Park",
+  "center": {
+    "lat": 40.7233,
+    "lon": -74.0005
+  },
+  "play": "https://patch.gg/play/blendi/manhattan",
+  "links": [
+    {
+      "title": "samsom on X",
+      "url": "https://x.com/samsom32450/status/2137743033340977541"
+    }
+  ],
+  "makers": [
+    {
+      "name": "samsom",
+      "url": "https://x.com/samsom32450"
+    }
+  ],
+  "source": {
+    "url": "https://patch.gg/games/blendi/manhattan/source",
+    "licence": "MIT"
+  },
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "boat",
+    "missions"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "kanegafuchi",
+  "checked": "2026-12-29",
+  "name": "Kanegafuchi",
+  "place": "Tokyo",
+  "country": [
+    "JP"
+  ],
+  "kind": "district",
+  "summary": "Walk around a level crossing in Tokyo and talk to eight neighbors about raising the railway. In Japanese",
+  "center": {
+    "lat": 35.7343,
+    "lon": 139.8203
+  },
+  "play": "https://kanegafuchi.netlify.app/",
+  "links": [
+    {
+      "title": "kanegafuchi_rep on X",
+      "url": "https://x.com/kanegafuchi_rep/status/2137741605838938503"
+    }
+  ],
+  "makers": [
+    {
+      "name": "kanegafuchi_rep",
+      "url": "https://x.com/kanegafuchi_rep"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

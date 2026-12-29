@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "ahmedabad-drive",
+  "checked": "2026-12-29",
+  "name": "Ahmedabad",
+  "place": "Ahmedabad",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Drive along Sindhu Bhavan Road and SG Highway through traffic and monsoon rain, or get out and walk",
+  "center": {
+    "lat": 23.0409,
+    "lon": 72.5
+  },
+  "play": "https://ahmedabad-drive.vercel.app",
+  "links": [
+    {
+      "title": "Smit Dudhat on X",
+      "url": "https://x.com/SmitDudhat5/status/2137629424497684923"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Smit Dudhat",
+      "url": "https://x.com/SmitDudhat5"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "SRTM"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "missions"
+  ]
+}

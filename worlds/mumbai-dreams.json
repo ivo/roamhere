@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "mumbai-dreams",
+  "checked": "2026-12-29",
+  "name": "Mumbai Dreams",
+  "place": "Mumbai",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Drive a black-and-yellow taxi through South Mumbai, ride the trains, and play a story. For a desktop computer",
+  "center": {
+    "lat": 18.943,
+    "lon": 72.8238
+  },
+  "play": "https://mumbai-dreams.github.io/mumbai-dreams/",
+  "links": [
+    {
+      "title": "Arunachalam Kalimuthu on X",
+      "url": "https://x.com/Arunabimanyu7/status/2137827848752910825"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Arunachalam Kalimuthu",
+      "url": "https://x.com/Arunabimanyu7"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/mumbai-dreams/mumbai-dreams",
+    "licence": "MIT",
+    "contributing": true
+  },
+  "tags": [
+    "drive",
+    "walk",
+    "transit",
+    "fly",
+    "boat",
+    "missions"
+  ]
+}

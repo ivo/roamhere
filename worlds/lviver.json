@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "lviver",
+  "checked": "2026-12-29",
+  "name": "Lviver",
+  "place": "Lviv",
+  "country": [
+    "UA"
+  ],
+  "kind": "city",
+  "summary": "Deliver food through snowy Lviv at Christmas, by e-bike, on foot or by car, with the whole city to explore",
+  "center": {
+    "lat": 49.8429,
+    "lon": 24.0263
+  },
+  "play": "https://lviver.com",
+  "links": [
+    {
+      "title": "Nazar Hembara on X",
+      "url": "https://x.com/NazarHembara/status/2137695783046816226"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nazar Hembara",
+      "url": "https://x.com/NazarHembara"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "missions"
+  ]
+}

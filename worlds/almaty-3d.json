@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "almaty-3d",
+  "checked": "2026-12-29",
+  "name": "Almaty",
+  "place": "Almaty",
+  "country": [
+    "KZ"
+  ],
+  "kind": "city",
+  "summary": "Walk or drive through the whole city or fly over it as an eagle, and look for 114 hidden easter eggs",
+  "center": {
+    "lat": 43.2453,
+    "lon": 76.9573
+  },
+  "play": "https://almaty.talentless.studio/en/",
+  "links": [
+    {
+      "title": "Talentless Studio on X",
+      "url": "https://x.com/talentlesstudio/status/2137785606235386030"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Talentless Studio",
+      "url": "https://x.com/talentlesstudio"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "source": {
+    "url": "https://github.com/Talentless-Studio/almaty-3d",
+    "licence": "MIT"
+  },
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

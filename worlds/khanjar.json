@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "khanjar",
+  "checked": "2026-12-29",
+  "name": "Khanjar",
+  "place": "Delhi",
+  "country": [
+    "IN"
+  ],
+  "kind": "district",
+  "summary": "Sneak through Mughal Delhi in 1659 as an assassin, hide in the crowd and change clothes. Three missions so far",
+  "center": {
+    "lat": 28.6507,
+    "lon": 77.2334
+  },
+  "play": "https://khanjar.vercel.app",
+  "links": [
+    {
+      "title": "Faizan on X",
+      "url": "https://x.com/faizan_a1/status/2137656615729819724"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Faizan",
+      "url": "https://x.com/faizan_a1"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions",
+    "history"
+  ]
+}

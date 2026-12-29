@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "pmw",
+  "checked": "2026-12-29",
+  "name": "PMW",
+  "place": "Palmas",
+  "country": [
+    "BR"
+  ],
+  "kind": "city",
+  "summary": "Walk and drive through Palmas with other players, in a crime story that looks like a PS2 game. In Portuguese. 18+",
+  "center": {
+    "lat": -10.1844,
+    "lon": -48.3336
+  },
+  "play": "https://pmw-game.pages.dev",
+  "links": [
+    {
+      "title": "Erick Dvis on X",
+      "url": "https://x.com/dvismain/status/2137826100071805087"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Erick Dvis",
+      "url": "https://x.com/dvismain"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "multiplayer",
+    "missions"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "goblins-of-pomeroy",
+  "checked": "2026-12-29",
+  "name": "Goblins of Pomeroy",
+  "place": "Pomeroy",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Walk through a blocky downtown Pomeroy, visit the shops, follow the clues and watch out for goblins",
+  "center": {
+    "lat": 39.0276,
+    "lon": -82.0338
+  },
+  "play": "https://goblins-of-pomeroy.vercel.app",
+  "links": [
+    {
+      "title": "Larry Hess Jr on X",
+      "url": "https://x.com/HarryLessJr/status/2137664619522986391"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Larry Hess Jr",
+      "url": "https://x.com/HarryLessJr"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

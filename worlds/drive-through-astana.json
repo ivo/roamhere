@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "drive-through-astana",
+  "checked": "2026-12-29",
+  "name": "Drive through Astana",
+  "place": "Astana",
+  "country": [
+    "KZ"
+  ],
+  "kind": "city",
+  "summary": "Drive, walk, ride a horse or fly a helicopter through Astana, take the light rail and go inside 13 landmarks",
+  "center": {
+    "lat": 51.1283,
+    "lon": 71.4305
+  },
+  "play": "https://astana.sunggat.com",
+  "links": [
+    {
+      "title": "Sunggat Alimbetov on X",
+      "url": "https://x.com/sunggatalimbet/status/2137642967246487742"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sunggat Alimbetov",
+      "url": "https://x.com/sunggatalimbet"
+    }
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "fly",
+    "transit",
+    "multiplayer"
+  ]
+}
