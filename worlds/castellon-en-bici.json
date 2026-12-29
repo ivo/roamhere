@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "castellon-en-bici",
+  "checked": "2026-12-29",
+  "name": "Castellón en bici",
+  "place": "Castellón de la Plana",
+  "country": [
+    "ES"
+  ],
+  "kind": "region",
+  "summary": "Fly over the city, land where you like and cycle on, even into the cathedral. Vila-real and Peñíscola are in it too",
+  "center": {
+    "lat": 39.9864,
+    "lon": -0.0376
+  },
+  "play": "https://castellobici.com/",
+  "links": [
+    {
+      "title": "The maker on Facebook",
+      "url": "https://www.facebook.com/groups/420947107959961/posts/29622885687339382/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Chillindrone"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Catastro",
+    "IGN PNOA"
+  ],
+  "ads": "The menu promotes TecniEstudio, a local training academy",
+  "tags": [
+    "bike",
+    "fly",
+    "missions",
+    "multiplayer"
+  ]
+}

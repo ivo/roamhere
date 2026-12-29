@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "toshi-verse-hiroshima",
+  "checked": "2026-12-29",
+  "name": "Toshi Verse Hiroshima",
+  "place": "Hiroshima",
+  "country": [
+    "JP"
+  ],
+  "kind": "city",
+  "summary": "Start at the Atomic Bomb Dome, take the tram to the station, or walk, drive and fly. In Japanese and English",
+  "center": {
+    "lat": 34.3955,
+    "lon": 132.4536
+  },
+  "play": "https://toshi-verse.com/hiroshima/",
+  "links": [
+    {
+      "title": "たつや on X",
+      "url": "https://x.com/tatsuya1970/status/2137902588612018588"
+    }
+  ],
+  "makers": [
+    {
+      "name": "たつや",
+      "url": "https://x.com/tatsuya1970"
+    }
+  ],
+  "data": [
+    "PLATEAU"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "fly",
+    "multiplayer"
+  ]
+}

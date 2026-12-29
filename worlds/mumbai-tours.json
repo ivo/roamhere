@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "mumbai-tours",
+  "checked": "2026-12-29",
+  "name": "Mumbai Tours",
+  "place": "Mumbai",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Drive a black-and-yellow taxi through South Mumbai, earn fares and watch for potholes and police",
+  "center": {
+    "lat": 18.93,
+    "lon": 72.833
+  },
+  "play": "https://nomoregamesnow.itch.io/mumbai-tours",
+  "makers": [
+    {
+      "name": "Adithya Pillai",
+      "url": "https://nomoregamesnow.itch.io/"
+    }
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

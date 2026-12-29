@@ -14,9 +14,16 @@
     "lon": 23.7267
   },
   "play": "https://athens-406bce.glass-works.workers.dev/",
+  "links": [
+    {
+      "title": "Trond Wuellner on X",
+      "url": "https://x.com/trondw/status/2136900704833020091"
+    }
+  ],
   "makers": [
     {
-      "name": "Trond Wuellner"
+      "name": "Trond Wuellner",
+      "url": "https://x.com/trondw"
     }
   ],
   "tags": [

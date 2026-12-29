@@ -14,6 +14,12 @@
     "lon": 46.7073
   },
   "play": "https://khunzakh.app/",
+  "links": [
+    {
+      "title": "A short video on YouTube, in Russian",
+      "url": "https://www.youtube.com/shorts/4sURsrvn91Q"
+    }
+  ],
   "makers": [
     {
       "name": "Suleiman Dibirov"

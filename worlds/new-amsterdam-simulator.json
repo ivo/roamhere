@@ -14,6 +14,12 @@
     "lon": -74.013
   },
   "play": "https://newamsterdamsimulator.com/",
+  "links": [
+    {
+      "title": "@levelsio on X",
+      "url": "https://x.com/levelsio/status/2123481217706385745"
+    }
+  ],
   "makers": [
     {
       "name": "@levelsio",

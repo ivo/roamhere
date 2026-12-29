@@ -14,6 +14,12 @@
     "lon": -119.6982
   },
   "play": "https://santa-barbara-walk.netlify.app/",
+  "links": [
+    {
+      "title": "Joe Sabado on X",
+      "url": "https://x.com/JoeSabado/status/2137680613742379403"
+    }
+  ],
   "makers": [
     {
       "name": "Joe Sabado",

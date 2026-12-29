@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "saugaverse",
+  "checked": "2026-12-29",
+  "name": "Saugaverse",
+  "place": "Mississauga",
+  "country": [
+    "CA"
+  ],
+  "kind": "city",
+  "summary": "Pick a home in one of the 11 wards, then explore by scooter, car, bus or GO train, or fly as a bird",
+  "center": {
+    "lat": 43.589,
+    "lon": -79.6441
+  },
+  "play": "https://www.saugaverse.ca/",
+  "links": [
+    {
+      "title": "angelo sec on X",
+      "url": "https://x.com/angelosec_/status/2136271756105015793"
+    }
+  ],
+  "makers": [
+    {
+      "name": "angelo sec",
+      "url": "https://x.com/angelosec_"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "fly"
+  ]
+}

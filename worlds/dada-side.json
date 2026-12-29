@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "dada-side",
+  "checked": "2026-12-29",
+  "name": "Dada, Side!",
+  "place": "Kolkata",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Ride a bicycle or scooter from Park Street to New Town, deliver biryani and dodge the traffic police",
+  "center": {
+    "lat": 22.553,
+    "lon": 88.352
+  },
+  "play": "https://bike.devgg.in/",
+  "source": {
+    "url": "https://github.com/gourav221b/bike-kolkata",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "Gourav Ghosal on X",
+      "url": "https://x.com/gourav_221b/status/2136825002271928400"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Gourav Ghosal",
+      "url": "https://x.com/gourav_221b"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "bike",
+    "drive",
+    "missions"
+  ]
+}

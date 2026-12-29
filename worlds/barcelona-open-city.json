@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "barcelona-open-city",
+  "checked": "2026-12-29",
+  "name": "Barcelona Open City",
+  "place": "Barcelona",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Rob banks and lose the police, sail a yacht, take the metro or race your friends, at full size",
+  "center": {
+    "lat": 41.3874,
+    "lon": 2.1686
+  },
+  "play": "https://barcelonaopencity.com/",
+  "links": [
+    {
+      "title": "Hugo G. Grañena on X",
+      "url": "https://x.com/HGongra/status/2137656193359237396"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Hugo G. Grañena",
+      "url": "https://x.com/HGongra"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "fly",
+    "transit",
+    "missions",
+    "multiplayer"
+  ]
+}

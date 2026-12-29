@@ -14,6 +14,12 @@
     "lon": 35.2024
   },
   "play": "https://bethlehem.networkchuck.com/",
+  "links": [
+    {
+      "title": "NetworkChuck on X",
+      "url": "https://x.com/NetworkChuck/status/2136232865616515379"
+    }
+  ],
   "makers": [
     {
       "name": "NetworkChuck",

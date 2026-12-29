@@ -14,9 +14,16 @@
     "lon": 135.382
   },
   "play": "https://yumeshima2025.odacchi.jp/",
+  "links": [
+    {
+      "title": "odacchi on X",
+      "url": "https://x.com/is_odacchi/status/2116472942762840294"
+    }
+  ],
   "makers": [
     {
-      "name": "is_odacchi"
+      "name": "is_odacchi",
+      "url": "https://x.com/is_odacchi"
     }
   ],
   "data": [

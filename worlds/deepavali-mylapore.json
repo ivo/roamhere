@@ -14,6 +14,12 @@
     "lon": 80.2699
   },
   "play": "https://www.rahulm.me/experiments/diwali",
+  "links": [
+    {
+      "title": "Rahul on X",
+      "url": "https://x.com/rahulmfg/status/2135405473067323517"
+    }
+  ],
   "makers": [
     {
       "name": "Rahul",

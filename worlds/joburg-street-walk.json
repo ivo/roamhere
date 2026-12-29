@@ -14,9 +14,16 @@
     "lon": 28.047
   },
   "play": "https://joburg-street-walk.vercel.app/",
+  "links": [
+    {
+      "title": "Fred & Rods on X",
+      "url": "https://x.com/FredandRods/status/2136943449467494577"
+    }
+  ],
   "makers": [
     {
-      "name": "Fred & Rods"
+      "name": "Fred & Rods",
+      "url": "https://x.com/FredandRods"
     }
   ],
   "tags": [

@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "twelfth-main",
+  "checked": "2026-12-29",
+  "name": "Twelfth Main",
+  "place": "Bengaluru",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Run a small investment fund: drive to founders across the city, hear their pitch and beat rival funds",
+  "center": {
+    "lat": 12.97,
+    "lon": 77.641
+  },
+  "play": "https://playvc.in/",
+  "links": [
+    {
+      "title": "Suryam on X",
+      "url": "https://x.com/suryam_maniar/status/2134202256962859305"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Suryam",
+      "url": "https://x.com/suryam_maniar"
+    }
+  ],
+  "ai": "Claude",
+  "tags": [
+    "walk",
+    "drive",
+    "missions",
+    "multiplayer"
+  ]
+}

@@ -14,9 +14,16 @@
     "lon": -120.34
   },
   "play": "https://sugarbowl-resort.replit.app/",
+  "links": [
+    {
+      "title": "Samuel Spitz on X",
+      "url": "https://x.com/samuel_spitz/status/2135468736899686404"
+    }
+  ],
   "makers": [
     {
-      "name": "Samuel Spitz"
+      "name": "Samuel Spitz",
+      "url": "https://x.com/samuel_spitz"
     }
   ]
 }

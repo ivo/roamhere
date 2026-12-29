@@ -14,6 +14,12 @@
     "lon": 77.1025
   },
   "play": "https://shehar-gurugram.pages.dev/",
+  "links": [
+    {
+      "title": "SHEHAR on Foundplay",
+      "url": "https://foundplay.io/games/shehar-a-free-open-world-game-set-in-gurgaon"
+    }
+  ],
   "data": [
     "Overture Maps",
     "OpenStreetMap",

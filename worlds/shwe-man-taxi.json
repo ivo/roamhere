@@ -14,6 +14,12 @@
     "lon": 96.0836
   },
   "play": "https://www.shwemantaxi.net/",
+  "links": [
+    {
+      "title": "Shwe Man Taxi on Facebook",
+      "url": "https://www.facebook.com/61596310253416/posts/122121096423543675/"
+    }
+  ],
   "tags": [
     "walk",
     "drive",

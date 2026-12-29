@@ -14,9 +14,25 @@
     "lon": 12.4853
   },
   "play": "https://roma.goskip.app/",
+  "links": [
+    {
+      "title": "Axel Rios on X",
+      "url": "https://x.com/axelriosg/status/2135613477997724072"
+    },
+    {
+      "title": "Axel Rios on LinkedIn",
+      "url": "https://www.linkedin.com/posts/axelriosg_fiz-um-jogo-de-mundo-aberto-para-aprender-ugcPost-7541496105893752832-bh0a/"
+    }
+  ],
   "tags": [
     "walk",
     "missions",
     "history"
+  ],
+  "makers": [
+    {
+      "name": "Axel Rios",
+      "url": "https://x.com/axelriosg"
+    }
   ]
 }

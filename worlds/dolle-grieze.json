@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "dolle-grieze",
+  "checked": "2026-12-29",
+  "name": "d’Olle Grieze",
+  "place": "Groningen",
+  "country": [
+    "NL"
+  ],
+  "kind": "district",
+  "summary": "Walk, cycle or fly round the Martini Tower and turn back the clock, as far as the fire of 1577. In Dutch",
+  "center": {
+    "lat": 53.2192,
+    "lon": 6.568
+  },
+  "play": "https://www.dollegrieze.nl/",
+  "links": [
+    {
+      "title": "Levi on X",
+      "url": "https://x.com/Levioo9/status/2137906120400556506"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Levi",
+      "url": "https://x.com/Levioo9"
+    }
+  ],
+  "data": [
+    "3DBAG"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "history"
+  ]
+}

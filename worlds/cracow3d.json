@@ -14,9 +14,16 @@
     "lon": 19.9372
   },
   "play": "https://www.cracow3d.com/",
+  "links": [
+    {
+      "title": "Andrzej Tekieli on X",
+      "url": "https://x.com/andrzejtekieli/status/2137823351439544395"
+    }
+  ],
   "makers": [
     {
-      "name": "Andrzej Tekieli"
+      "name": "Andrzej Tekieli",
+      "url": "https://x.com/andrzejtekieli"
     }
   ],
   "tags": [

@@ -14,6 +14,12 @@
     "lon": 18.0711
   },
   "play": "https://holmvarv.fikamon.chatgpt.site/",
+  "links": [
+    {
+      "title": "Shuang Zheng on LinkedIn",
+      "url": "https://www.linkedin.com/posts/shuangzheng_codex-openai-chatgpt-ugcPost-7537941437531787264--sAK/"
+    }
+  ],
   "makers": [
     {
       "name": "Shuang Zheng"

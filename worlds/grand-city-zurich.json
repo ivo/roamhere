@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-city-zurich",
+  "checked": "2026-12-29",
+  "name": "Grand City Zurich",
+  "place": "Zurich",
+  "country": [
+    "CH"
+  ],
+  "kind": "city",
+  "summary": "Take the train, tram, bus or boat by the real timetable, or go by car and on foot. In German and English",
+  "center": {
+    "lat": 47.3765,
+    "lon": 8.544
+  },
+  "play": "https://play.grandcityzurich.com/",
+  "links": [
+    {
+      "title": "Mr Piddly on X",
+      "url": "https://x.com/MonsieurPiddly/status/2137205737826713645"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Samuel Schaffranek",
+      "url": "https://gamehunt.ch/en/play/grand-city-zurich"
+    }
+  ],
+  "data": [
+    "swisstopo",
+    "City of Zurich",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "boat"
+  ]
+}

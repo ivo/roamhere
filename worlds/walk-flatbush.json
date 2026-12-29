@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "walk-flatbush",
+  "checked": "2026-12-29",
+  "name": "Walk Flatbush",
+  "place": "Brooklyn",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Walk past the houses, synagogues and shops of Flatbush, or race from a traffic light on Ocean Parkway",
+  "center": {
+    "lat": 40.6155,
+    "lon": -73.96
+  },
+  "play": "https://walkflatbush.pages.dev/",
+  "links": [
+    {
+      "title": "CBN Unfiltered",
+      "url": "https://cbnunfiltered.com/new-website-offers-3d-exploration-of-flatbush-neighborhood/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Flatbush Fella"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive"
+  ]
+}

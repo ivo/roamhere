@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "kamakura-1192",
+  "checked": "2026-12-29",
+  "name": "鎌倉を歩く (Kamakura 1192)",
+  "place": "Kamakura",
+  "country": [
+    "JP"
+  ],
+  "kind": "city",
+  "summary": "Walk through Kamakura around 1192, from the great shrine to the beach, and meet people of the time. In Japanese",
+  "center": {
+    "lat": 35.326,
+    "lon": 139.5564
+  },
+  "play": "https://kamakura.ringood.net/",
+  "links": [
+    {
+      "title": "渕之上 和良 on X",
+      "url": "https://x.com/fuchinoue_k/status/2137854159202488442"
+    }
+  ],
+  "makers": [
+    {
+      "name": "渕之上 和良",
+      "url": "https://x.com/fuchinoue_k"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "history"
+  ]
+}

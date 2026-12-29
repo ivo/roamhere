@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "muterin-jakarta",
+  "checked": "2026-12-29",
+  "name": "Muterin Jakarta",
+  "place": "Jakarta",
+  "country": [
+    "ID"
+  ],
+  "kind": "city",
+  "summary": "Drive a car, motorbike or minibus past the real landmarks and meet other drivers. In Indonesian",
+  "center": {
+    "lat": -6.195,
+    "lon": 106.823
+  },
+  "play": "https://muterinjakarta.com/",
+  "links": [
+    {
+      "title": "古俊雄 on X",
+      "url": "https://x.com/iPend69/status/2136962925202157568"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Risang Pradipta"
+    }
+  ],
+  "ads": "The page shows ads, and brands can book the message board in the game",
+  "tags": [
+    "drive",
+    "missions",
+    "multiplayer"
+  ]
+}

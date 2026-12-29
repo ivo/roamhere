@@ -14,9 +14,16 @@
     "lon": 28.21
   },
   "play": "https://kopala.city/drive",
+  "links": [
+    {
+      "title": "Peter Machona on X",
+      "url": "https://x.com/pcmachona/status/2135100233923354740"
+    }
+  ],
   "makers": [
     {
-      "name": "pcmachona"
+      "name": "pcmachona",
+      "url": "https://x.com/pcmachona"
     }
   ],
   "tags": [

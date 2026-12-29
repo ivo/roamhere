@@ -14,9 +14,16 @@
     "lon": 26.1358
   },
   "play": "https://chios.fragkakis.org/",
+  "links": [
+    {
+      "title": "Markos Fragkakis on X",
+      "url": "https://x.com/markosfragkakis/status/2137684271816999135"
+    }
+  ],
   "makers": [
     {
-      "name": "Markos Fragkakis"
+      "name": "Markos Fragkakis",
+      "url": "https://x.com/markosfragkakis"
     }
   ],
   "tags": [

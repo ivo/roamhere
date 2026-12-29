@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "nykobing-ladcykel",
+  "checked": "2026-12-29",
+  "name": "Nykøbing F. på ladcykel",
+  "place": "Nykøbing Falster",
+  "country": [
+    "DK"
+  ],
+  "kind": "city",
+  "summary": "Pedal a cargo bike round the whole town, in rain, sun or winter. In Danish and English",
+  "center": {
+    "lat": 54.769,
+    "lon": 11.87
+  },
+  "play": "https://janriis.github.io/virtual-bike/",
+  "source": {
+    "url": "https://github.com/janriis/virtual-bike"
+  },
+  "makers": [
+    {
+      "name": "Jan Riis Sørensen",
+      "url": "https://github.com/janriis"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

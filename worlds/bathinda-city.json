@@ -14,6 +14,12 @@
     "lon": 74.9455
   },
   "play": "https://aitimepaas.itch.io/bathinda-city",
+  "links": [
+    {
+      "title": "aitimepaas on Instagram",
+      "url": "https://www.instagram.com/reels/DhYOZyjSl2I/"
+    }
+  ],
   "makers": [
     {
       "name": "aitimepaas",

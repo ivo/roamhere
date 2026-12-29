@@ -14,9 +14,16 @@
     "lon": 4.497
   },
   "play": "https://www.leiden3d.com/",
+  "links": [
+    {
+      "title": "Patrick Roukema on X",
+      "url": "https://x.com/patrickroukema/status/2137675024035111009"
+    }
+  ],
   "makers": [
     {
-      "name": "Patrick Roukema"
+      "name": "Patrick Roukema",
+      "url": "https://x.com/patrickroukema"
     }
   ],
   "tags": [

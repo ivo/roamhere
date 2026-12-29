@@ -13,7 +13,13 @@
     "lat": 45.5606,
     "lon": 18.678
   },
-  "play": "https://tinyosijek.vercel.app/",
+  "play": "https://tinyosijek.app/",
+  "links": [
+    {
+      "title": "Karlo König on X",
+      "url": "https://x.com/KarloKonig/status/2137667761920725339"
+    }
+  ],
   "data": [
     "OpenStreetMap",
     "Microsoft Building Footprints",
@@ -23,5 +29,15 @@
     "bike",
     "missions",
     "multiplayer"
+  ],
+  "source": {
+    "url": "https://github.com/vibe-karlo/tinyOsijek",
+    "licence": "MIT"
+  },
+  "makers": [
+    {
+      "name": "Karlo König",
+      "url": "https://github.com/vibe-karlo"
+    }
   ]
 }

@@ -14,6 +14,12 @@
     "lon": 114.1903
   },
   "play": "https://jamiesunderland.github.io/kowloon/",
+  "links": [
+    {
+      "title": "Jamie Sunderland on GitHub",
+      "url": "https://github.com/jamiesunderland/kowloon"
+    }
+  ],
   "makers": [
     {
       "name": "Jamie Sunderland",

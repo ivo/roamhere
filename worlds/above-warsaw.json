@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "above-warsaw",
+  "checked": "2026-12-29",
+  "name": "Above Warsaw",
+  "place": "Warsaw",
+  "country": [
+    "PL"
+  ],
+  "kind": "city",
+  "summary": "Walk, drive or fly through Warsaw and visit its landmarks. On a computer, a phone or in VR",
+  "center": {
+    "lat": 52.2478,
+    "lon": 21.014
+  },
+  "play": "https://abovewarsaw.com/",
+  "links": [
+    {
+      "title": "Pawel Manowiecki on X",
+      "url": "https://x.com/pawel_mano/status/2136823370801189229"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Pawel Manowiecki",
+      "url": "https://x.com/pawel_mano"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "GUGiK"
+  ],
+  "ai": "Claude",
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

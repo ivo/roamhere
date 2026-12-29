@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "go-slow-lagos",
+  "checked": "2026-12-29",
+  "name": "Go-Slow Lagos",
+  "place": "Lagos",
+  "country": [
+    "NG"
+  ],
+  "kind": "city",
+  "summary": "Get through the traffic by danfo, keke or bike. Pick up passengers, or just drive where you like",
+  "center": {
+    "lat": 6.45,
+    "lon": 3.392
+  },
+  "play": "https://go-slow-lagos.pages.dev/",
+  "links": [
+    {
+      "title": "Ifeoluwa Boboye on X",
+      "url": "https://x.com/IfeoluwaBoboye/status/2137557412131598777"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ifeoluwa Boboye",
+      "url": "https://x.com/IfeoluwaBoboye"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

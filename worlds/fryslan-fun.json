@@ -14,6 +14,12 @@
     "lon": 5.75
   },
   "play": "https://fryslan.fun/",
+  "links": [
+    {
+      "title": "The maker on Reddit",
+      "url": "https://www.reddit.com/r/playmygame/comments/1ykk627/i_built_an_entire_dutch_province_in_threejs_and/"
+    }
+  ],
   "data": [
     "Sentinel-2",
     "PDOK",

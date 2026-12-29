@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "kakegawa-world",
+  "checked": "2026-12-29",
+  "name": "かけがわーるど (Kakegawa World)",
+  "place": "Kakegawa",
+  "country": [
+    "JP"
+  ],
+  "kind": "city",
+  "summary": "Explore the castle town, or grow to 100 metres and step over the trains. In Japanese",
+  "center": {
+    "lat": 34.7752,
+    "lon": 138.0138
+  },
+  "play": "https://kakegawa.tsudoba.com/",
+  "links": [
+    {
+      "title": "名倉真史 on X",
+      "url": "https://x.com/nagura80/status/2137836022998471059"
+    }
+  ],
+  "makers": [
+    {
+      "name": "名倉真史",
+      "url": "https://x.com/nagura80"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "GSI Japan",
+    "PLATEAU"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions",
+    "multiplayer"
+  ]
+}
