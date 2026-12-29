@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "kowloon-walled-city-1989",
+  "checked": "2026-12-29",
+  "name": "Kowloon Walled City 1989",
+  "place": "Hong Kong",
+  "country": [
+    "HK"
+  ],
+  "kind": "district",
+  "summary": "Walk the wet neon lanes of the Walled City, look into its back rooms and turn time back to the village before it",
+  "center": {
+    "lat": 22.3321,
+    "lon": 114.1903
+  },
+  "play": "https://danyiimp.github.io/astra-worlds-2026-kowloon-1989/r3/",
+  "links": [
+    {
+      "title": "danyiimp on X",
+      "url": "https://x.com/danyiimp/status/2135046561067343974"
+    }
+  ],
+  "makers": [
+    {
+      "name": "danyiimp",
+      "url": "https://x.com/danyiimp"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ],
+  "source": {
+    "url": "https://github.com/danyiimp/astra-worlds-2026-kowloon-1989",
+    "licence": "MIT"
+  }
+}

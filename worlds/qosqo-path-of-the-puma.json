@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "qosqo-path-of-the-puma",
+  "checked": "2026-12-29",
+  "name": "Qosqo: Path of the Puma",
+  "place": "Cusco",
+  "country": [
+    "PE"
+  ],
+  "kind": "city",
+  "summary": "Explore the Inca capital around 1450 as a puma, across the great square and between thatched houses",
+  "center": {
+    "lat": -13.5167,
+    "lon": -71.9788
+  },
+  "play": "https://qosqo-path-of-the-puma.downytoffee65.chatgpt.site/",
+  "links": [
+    {
+      "title": "spaceunix on YouTube",
+      "url": "https://www.youtube.com/watch?v=nJZ1DAPTvF0"
+    }
+  ],
+  "makers": [
+    {
+      "name": "spaceunix",
+      "url": "https://www.youtube.com/@spaceunix"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ],
+  "source": {
+    "url": "https://github.com/theouterspaced/path-of-the-puma"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Mapzen Terrain Tiles"
+  ]
+}

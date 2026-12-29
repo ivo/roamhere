@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "a-christmas-in-london",
+  "checked": "2026-12-29",
+  "name": "A Christmas in London",
+  "place": "London",
+  "country": [
+    "GB"
+  ],
+  "kind": "district",
+  "summary": "Walk down Regent Street below its angels of light, or take a cab or a red bus through the wet evening",
+  "center": {
+    "lat": 51.5072,
+    "lon": -0.1276
+  },
+  "play": "https://a-christmas-in-london.vercel.app",
+  "links": [
+    {
+      "title": "Saksham on X",
+      "url": "https://x.com/Saksham111436/status/2137848668686573965"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Saksham",
+      "url": "https://x.com/Saksham111436"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "walk",
+    "drive"
+  ],
+  "source": {
+    "url": "https://github.com/sam170203/christmas-in-london-3d-experience"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ]
+}

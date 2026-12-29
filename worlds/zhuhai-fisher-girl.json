@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "zhuhai-fisher-girl",
+  "checked": "2026-12-29",
+  "name": "Zhuhai Fisher Girl 3D",
+  "place": "Zhuhai",
+  "country": [
+    "CN"
+  ],
+  "kind": "site",
+  "summary": "Stroll along the promenade under palm trees at dusk, with the Fisher Girl statue out in the bay. In Chinese",
+  "center": {
+    "lat": 22.2571,
+    "lon": 113.5844
+  },
+  "play": "https://zh.xpen.cloud/",
+  "links": [
+    {
+      "title": "gemer on X",
+      "url": "https://x.com/gemerzhang/status/2136768046706655374"
+    }
+  ],
+  "makers": [
+    {
+      "name": "gemer",
+      "url": "https://x.com/gemerzhang"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk"
+  ]
+}

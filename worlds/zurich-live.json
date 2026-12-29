@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "zurich-live",
+  "checked": "2026-12-29",
+  "name": "Zurich, live",
+  "place": "Zurich",
+  "country": [
+    "CH"
+  ],
+  "kind": "city",
+  "summary": "Cycle, drive or walk through Zurich in the weather it has right now, from Bahnhofstrasse to the lake",
+  "center": {
+    "lat": 47.3769,
+    "lon": 8.5417
+  },
+  "play": "https://heynish.github.io/zurich-live/",
+  "links": [
+    {
+      "title": "Nishant Modi on X",
+      "url": "https://x.com/heynmodi/status/2137875239321075992"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nishant Modi",
+      "url": "https://x.com/heynmodi"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "bike",
+    "drive",
+    "walk"
+  ],
+  "data": [
+    "OpenStreetMap",
+    "swisstopo",
+    "City of Zurich",
+    "Canton of Zurich"
+  ]
+}

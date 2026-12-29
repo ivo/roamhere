@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "sapporo-phantasia",
+  "checked": "2026-12-29",
+  "name": "Sapporo Phantasia",
+  "place": "Sapporo",
+  "country": [
+    "JP"
+  ],
+  "kind": "district",
+  "summary": "Dive from the TV Tower into the snowy park, then walk down into the underground shopping street. In Japanese",
+  "center": {
+    "lat": 43.0611,
+    "lon": 141.3564
+  },
+  "play": "https://nandaibayome.pages.dev/sapporo/",
+  "links": [
+    {
+      "title": "NANDAIBAYOME on YouTube",
+      "url": "https://www.youtube.com/watch?v=_hPs16JoHwU"
+    }
+  ],
+  "makers": [
+    {
+      "name": "NANDAIBAYOME",
+      "url": "https://www.youtube.com/watch?v=_hPs16JoHwU"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

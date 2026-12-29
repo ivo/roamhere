@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "thamel-after-hours",
+  "checked": "2026-12-29",
+  "name": "Thamel After Hours",
+  "place": "Kathmandu",
+  "country": [
+    "NP"
+  ],
+  "kind": "district",
+  "summary": "Push through the night crowd of Thamel, past momo stalls and neon signs, or follow the story",
+  "center": {
+    "lat": 27.7154,
+    "lon": 85.3123
+  },
+  "play": "https://thamel-after-hours-ktm.addy-ponty7.chatgpt.site/",
+  "links": [
+    {
+      "title": "nepali.vibecoder on Instagram",
+      "url": "https://www.instagram.com/reel/DhJ4WAshpEh/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "nepali.vibecoder",
+      "url": "https://www.instagram.com/reel/DhJ4WAshpEh/"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

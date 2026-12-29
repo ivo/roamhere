@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "baoding-1894",
+  "checked": "2026-12-29",
+  "name": "Baoding 1894",
+  "place": "Baoding",
+  "country": [
+    "CN"
+  ],
+  "kind": "city",
+  "summary": "Walk through the walled city in 1894 and step into its houses, or take the view of a child. In Chinese",
+  "center": {
+    "lat": 38.874,
+    "lon": 115.4646
+  },
+  "play": "https://jiegex.com/baoding/",
+  "links": [
+    {
+      "title": "jev_chat on X",
+      "url": "https://x.com/jev_chat/status/2134979355386565004"
+    }
+  ],
+  "makers": [
+    {
+      "name": "jev_chat",
+      "url": "https://x.com/jev_chat"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "history"
+  ]
+}

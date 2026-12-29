@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "explore-sg",
+  "checked": "2026-12-29",
+  "name": "Explore SG",
+  "place": "Singapore",
+  "country": [
+    "SG"
+  ],
+  "kind": "city",
+  "summary": "Walk or cycle down Orchard Road, or take a bus, a boat, the cable car or a helicopter across the island",
+  "center": {
+    "lat": 1.2834,
+    "lon": 103.8607
+  },
+  "play": "https://www.explore-sg.app/",
+  "links": [
+    {
+      "title": "Raghu on X",
+      "url": "https://x.com/RaghunathEK/status/2137750268200775942"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Raghu",
+      "url": "https://x.com/RaghunathEK"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "data.gov.sg",
+    "Copernicus DEM"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "boat",
+    "fly",
+    "transit",
+    "missions"
+  ]
+}

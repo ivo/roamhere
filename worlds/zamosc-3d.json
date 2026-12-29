@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "zamosc-3d",
+  "checked": "2026-12-29",
+  "name": "Zamość 3D",
+  "place": "Zamość",
+  "country": [
+    "PL"
+  ],
+  "kind": "site",
+  "summary": "Walk around the Great Market Square below the town hall steps, and chat with whoever else is there",
+  "center": {
+    "lat": 50.7172,
+    "lon": 23.2525
+  },
+  "play": "https://aioai-zamosc-3d.aioai.chatgpt.site/",
+  "links": [
+    {
+      "title": "AI o AI on X",
+      "url": "https://x.com/aioaipl/status/2134264548987212224"
+    }
+  ],
+  "makers": [
+    {
+      "name": "AI o AI",
+      "url": "https://x.com/aioaipl"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "multiplayer"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "discover-switzerland",
+  "checked": "2026-12-29",
+  "name": "Discover Switzerland",
+  "place": "Switzerland (whole country)",
+  "country": [
+    "CH"
+  ],
+  "kind": "country",
+  "summary": "Cycle through Zurich, drive over the Grimsel, fly to the Matterhorn, or start at any address in the country",
+  "center": {
+    "lat": 46.948,
+    "lon": 7.4474
+  },
+  "play": "https://kantello.ch/tour/",
+  "links": [
+    {
+      "title": "nik on X",
+      "url": "https://x.com/_nikigai/status/2137576487683493972"
+    }
+  ],
+  "makers": [
+    {
+      "name": "nik",
+      "url": "https://x.com/_nikigai"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "swisstopo",
+    "OpenStreetMap",
+    "Copernicus"
+  ],
+  "tags": [
+    "bike",
+    "drive",
+    "fly",
+    "boat",
+    "multiplayer"
+  ]
+}

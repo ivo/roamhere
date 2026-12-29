@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "venezia-1495",
+  "checked": "2026-12-29",
+  "name": "Venice 1495",
+  "place": "Venice",
+  "country": [
+    "IT"
+  ],
+  "kind": "city",
+  "summary": "Walk from Piazza San Marco to the Rialto in the year 1495, take a boat or wander off on your own",
+  "center": {
+    "lat": 45.4342,
+    "lon": 12.3388
+  },
+  "play": "https://venezia1495.david-aldama.workers.dev/",
+  "links": [
+    {
+      "title": "David Aldama-Navarrete on X",
+      "url": "https://x.com/DavidAldamaNa/status/2134855550806687877"
+    }
+  ],
+  "makers": [
+    {
+      "name": "David Aldama-Navarrete",
+      "url": "https://x.com/DavidAldamaNa"
+    }
+  ],
+  "tags": [
+    "walk",
+    "boat",
+    "history"
+  ]
+}

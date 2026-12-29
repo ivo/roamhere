@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "cu-ride",
+  "checked": "2026-12-29",
+  "name": "CU Ride",
+  "place": "Urbana-Champaign",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Cycle from Alma Mater across the campus of the University of Illinois and find its landmarks on the way",
+  "center": {
+    "lat": 40.102,
+    "lon": -88.2272
+  },
+  "play": "https://cu-ride.illinihunt.org/",
+  "links": [
+    {
+      "title": "Vishal Sachdev on X",
+      "url": "https://x.com/vishalsachdev/status/2135884638803349913"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Vishal Sachdev",
+      "url": "https://x.com/vishalsachdev"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "USGS"
+  ],
+  "tags": [
+    "bike",
+    "missions"
+  ],
+  "source": {
+    "url": "https://github.com/vishalsachdev/cu-ride",
+    "licence": "MIT",
+    "contributing": true
+  }
+}

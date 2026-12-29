@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "christmas-in-new-york",
+  "checked": "2026-12-29",
+  "name": "Christmas in New York",
+  "place": "New York",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Walk, cycle or take a taxi from Times Square to the big tree, and a ferry to Liberty Island",
+  "center": {
+    "lat": 40.7127,
+    "lon": -74.006
+  },
+  "play": "https://christmas-walk-manhattan.vercel.app/",
+  "links": [
+    {
+      "title": "Lokesh Raju on X",
+      "url": "https://x.com/Lok3shRaju/status/2135749528901001230"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Lokesh Raju",
+      "url": "https://x.com/Lok3shRaju"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "boat",
+    "missions"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "ridgeway-simulator",
+  "checked": "2026-12-29",
+  "name": "Ridgeway Simulator",
+  "place": "Mississauga",
+  "country": [
+    "CA"
+  ],
+  "kind": "site",
+  "summary": "Meet at the plaza with the famous car park, walk into its restaurants and join others as a guest",
+  "center": {
+    "lat": 43.5326,
+    "lon": -79.7135
+  },
+  "play": "https://ridgewaysimulator.xyz/",
+  "links": [
+    {
+      "title": "Ammar Adam on X",
+      "url": "https://x.com/ammaradam_5807/status/2133610688568496324"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ammar Adam",
+      "url": "https://x.com/ammaradam_5807"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "multiplayer"
+  ]
+}

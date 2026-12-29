@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "palo-alto-sleigh-ride",
+  "checked": "2026-12-29",
+  "name": "Palo Alto Sleigh Ride",
+  "place": "Palo Alto",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Steer a sleigh down University Avenue, throw presents to houses and look for nine lost reindeer",
+  "center": {
+    "lat": 37.4443,
+    "lon": -122.1598
+  },
+  "play": "https://paloaltosleigh.com/",
+  "links": [
+    {
+      "title": "Sebastian on X",
+      "url": "https://x.com/SebX2007/status/2135286382260334904"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sebastian",
+      "url": "https://x.com/SebX2007"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "OpenAddresses",
+    "USGS"
+  ],
+  "tags": [
+    "fly",
+    "drive",
+    "missions"
+  ]
+}

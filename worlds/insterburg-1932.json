@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "insterburg-1932",
+  "checked": "2026-12-29",
+  "name": "Insterburg 1932",
+  "place": "Chernyakhovsk",
+  "country": [
+    "RU"
+  ],
+  "kind": "district",
+  "summary": "Walk down a cobbled street of the former Insterburg on an evening in 1932, rebuilt from old postcards",
+  "center": {
+    "lat": 54.6333,
+    "lon": 21.8156
+  },
+  "play": "https://insterburg-obermuehlenstrasse.chekovevg.chatgpt.site/",
+  "links": [
+    {
+      "title": "Evgenii Chekov on X",
+      "url": "https://x.com/evgeniichekov/status/2135102361593069709"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Evgenii Chekov",
+      "url": "https://x.com/evgeniichekov"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Copernicus DEM"
+  ]
+}

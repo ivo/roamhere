@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "karachi-zabardast",
+  "checked": "2026-12-29",
+  "name": "Karachi Zabardast",
+  "place": "Karachi",
+  "country": [
+    "PK"
+  ],
+  "kind": "city",
+  "summary": "Drive a rickshaw through the traffic of Karachi, pick up passengers and drop them off at the landmarks",
+  "center": {
+    "lat": 24.8607,
+    "lon": 67.0011
+  },
+  "play": "https://karachi-zabardast.hi-740.workers.dev/",
+  "links": [
+    {
+      "title": "Mustafa Hoda on X",
+      "url": "https://x.com/mustafahoda/status/2137428977937510876"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mustafa Hoda",
+      "url": "https://x.com/mustafahoda"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

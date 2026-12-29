@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "taj-mahal-agra",
+  "checked": "2026-12-29",
+  "name": "Taj Mahal, Agra",
+  "place": "Agra",
+  "country": [
+    "IN"
+  ],
+  "kind": "site",
+  "summary": "Walk in through the great gate, along the water to the tomb, and down into the crypt or up to the roof",
+  "center": {
+    "lat": 27.175,
+    "lon": 78.0421
+  },
+  "play": "https://taj-agra-walk.vercel.app",
+  "links": [
+    {
+      "title": "Smit on X",
+      "url": "https://x.com/smit_golakiya/status/2134970665623322876"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Smit",
+      "url": "https://x.com/smit_golakiya"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk"
+  ]
+}

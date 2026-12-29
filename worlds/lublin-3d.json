@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "lublin-3d",
+  "checked": "2026-12-29",
+  "name": "Lublin 3D",
+  "place": "Lublin",
+  "country": [
+    "PL"
+  ],
+  "kind": "district",
+  "summary": "Walk through the lanes of the Old Town around the Crown Tribunal, and chat with whoever else is there",
+  "center": {
+    "lat": 51.2478,
+    "lon": 22.5675
+  },
+  "play": "https://aioai.pl/lublin-3d/",
+  "links": [
+    {
+      "title": "AI o AI on X",
+      "url": "https://x.com/aioaipl/status/2134970889720537257"
+    }
+  ],
+  "makers": [
+    {
+      "name": "AI o AI",
+      "url": "https://x.com/aioaipl"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "multiplayer"
+  ]
+}

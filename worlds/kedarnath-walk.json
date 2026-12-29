@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "kedarnath-walk",
+  "checked": "2026-12-29",
+  "name": "Panch Kedar Walk",
+  "place": "Kedarnath",
+  "country": [
+    "IN"
+  ],
+  "kind": "site",
+  "summary": "Walk the pilgrim trail up to the temple of Kedarnath with two dogs, or start right at its door",
+  "center": {
+    "lat": 30.7352,
+    "lon": 79.0669
+  },
+  "play": "https://kedarnath-walk.vercel.app",
+  "links": [
+    {
+      "title": "Aparna Soneja on X",
+      "url": "https://x.com/AparnaSoneja/status/2137878861341970575"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Aparna Soneja",
+      "url": "https://x.com/AparnaSoneja"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "OpenStreetMap",
+    "Mapzen Terrain Tiles",
+    "Copernicus"
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

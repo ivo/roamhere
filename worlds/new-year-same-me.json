@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "new-year-same-me",
+  "checked": "2026-12-29",
+  "name": "New Year, Same Me",
+  "place": "Saint Petersburg",
+  "country": [
+    "RU"
+  ],
+  "kind": "district",
+  "summary": "Walk along snowy streets on the evening of 30 December, past shop windows and garlands. In Russian",
+  "center": {
+    "lat": 59.9357,
+    "lon": 30.3259
+  },
+  "play": "https://tired.solutions/newyearsameme",
+  "links": [
+    {
+      "title": "Roman Smirnov on X",
+      "url": "https://x.com/yesimtiredmate/status/2134777854630240591"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Roman Smirnov",
+      "url": "https://x.com/yesimtiredmate"
+    }
+  ],
+  "tags": [
+    "walk"
+  ],
+  "data": [
+    "OpenStreetMap"
+  ]
+}

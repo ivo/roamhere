@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "guam-tumon-beach",
+  "checked": "2026-12-29",
+  "name": "Guam Digital Twin",
+  "place": "Guam",
+  "country": [
+    "US"
+  ],
+  "kind": "site",
+  "summary": "Walk along the beach of Tumon Bay and through the garden of the Dusit Thani hotel. In Korean",
+  "center": {
+    "lat": 13.5112,
+    "lon": 144.8051
+  },
+  "play": "https://ksh900222.github.io/Guam-Digital-Twin/",
+  "links": [
+    {
+      "title": "BriefGlobe on X",
+      "url": "https://x.com/ksh130921/status/2134538768321503434"
+    }
+  ],
+  "makers": [
+    {
+      "name": "BriefGlobe",
+      "url": "https://github.com/ksh900222"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ],
+  "source": {
+    "url": "https://github.com/ksh900222/Guam-Digital-Twin"
+  }
+}

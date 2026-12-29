@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "maldives-by-boat",
+  "checked": "2026-12-29",
+  "name": "Maldives by Boat",
+  "place": "Malé",
+  "country": [
+    "MV"
+  ],
+  "kind": "region",
+  "summary": "Sail a ferry between the islands, or ride a scooter through Malé and pick up litter on the way",
+  "center": {
+    "lat": 4.1755,
+    "lon": 73.5093
+  },
+  "play": "https://asmaashraf.com/maldives/",
+  "links": [
+    {
+      "title": "Asma Ashraf on X",
+      "url": "https://x.com/AsmaAshraf24/status/2137471162083135551"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Asma Ashraf",
+      "url": "https://x.com/AsmaAshraf24"
+    }
+  ],
+  "tags": [
+    "boat",
+    "drive",
+    "missions"
+  ],
+  "data": [
+    "OpenStreetMap"
+  ]
+}

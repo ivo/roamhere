@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "chicago-longest-night",
+  "checked": "2026-12-29",
+  "name": "Chicago: The Longest Night",
+  "place": "Chicago",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Walk through snowy downtown on 21 December, under lit trees and the stars of that night. Or fly over it",
+  "center": {
+    "lat": 41.8756,
+    "lon": -87.6244
+  },
+  "play": "https://dinand.com/side-projects/chicago-longest-night/walk/",
+  "links": [
+    {
+      "title": "Dinand Tinholt on X",
+      "url": "https://x.com/tinholt/status/2135585660346282377"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Dinand Tinholt",
+      "url": "https://x.com/tinholt"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "walk",
+    "fly"
+  ],
+  "data": [
+    "OpenStreetMap",
+    "City of Chicago"
+  ]
+}

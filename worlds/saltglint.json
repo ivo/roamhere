@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "saltglint",
+  "checked": "2026-12-29",
+  "name": "Saltglint",
+  "place": "Nagasaki",
+  "country": [
+    "JP"
+  ],
+  "kind": "region",
+  "summary": "Walk through the ruins of the mining island Hashima, or up the hillside from the tram to Oura Cathedral",
+  "center": {
+    "lat": 32.6278,
+    "lon": 129.7386
+  },
+  "play": "https://saltglint.yaha.studio/",
+  "links": [
+    {
+      "title": "Anan Fang on YouTube",
+      "url": "https://www.youtube.com/watch?v=wDBRDQRwaUk"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Anan Fang",
+      "url": "https://www.youtube.com/watch?v=wDBRDQRwaUk"
+    }
+  ],
+  "tags": [
+    "walk"
+  ],
+  "data": [
+    "OpenStreetMap",
+    "GSI Japan"
+  ]
+}

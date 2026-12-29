@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "bocachica-water-remembers",
+  "checked": "2026-12-29",
+  "name": "Bocachica: Water Remembers",
+  "place": "Bocachica",
+  "country": [
+    "CO"
+  ],
+  "kind": "district",
+  "summary": "Walk between the houses of an island village near Cartagena and help it care for its water over six years",
+  "center": {
+    "lat": 10.3264,
+    "lon": -75.5767
+  },
+  "play": "https://bocachica-memoria-del-agua.alejose120.chatgpt.site/#en",
+  "links": [
+    {
+      "title": "Aldea Horizonte on YouTube",
+      "url": "https://www.youtube.com/watch?v=B5fId4MMFFg"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Aldea Horizonte",
+      "url": "https://www.youtube.com/watch?v=B5fId4MMFFg"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "missions"
+  ],
+  "source": {
+    "url": "https://github.com/aldeahorizontecanal-arch/bocachica-memoria-del-agua"
+  },
+  "data": [
+    "OpenStreetMap",
+    "IGAC",
+    "DANE",
+    "Copernicus Sentinel-2"
+  ]
+}

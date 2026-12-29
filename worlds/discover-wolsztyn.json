@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "discover-wolsztyn",
+  "checked": "2026-12-29",
+  "name": "Discover Wolsztyn",
+  "place": "Wolsztyn",
+  "country": [
+    "PL"
+  ],
+  "kind": "site",
+  "summary": "Walk around the market square in sun, snow, fog or storm, and see in a film how it changed over the centuries",
+  "center": {
+    "lat": 52.1172,
+    "lon": 16.1127
+  },
+  "play": "https://poznajwolsztyn.pages.dev/?jezyk=en",
+  "links": [
+    {
+      "title": "patriko757 on X",
+      "url": "https://x.com/patrikso493/status/2135712607604543958"
+    }
+  ],
+  "makers": [
+    {
+      "name": "patriko757",
+      "url": "https://x.com/patrikso493"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "walk"
+  ],
+  "data": [
+    "OpenStreetMap",
+    "GUGiK"
+  ]
+}

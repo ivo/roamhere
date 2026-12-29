@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "the-grounds-uva",
+  "checked": "2026-12-29",
+  "name": "The Grounds",
+  "place": "Charlottesville",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Walk up the Lawn to the Rotunda of the University of Virginia, from morning until dark",
+  "center": {
+    "lat": 38.0336,
+    "lon": -78.508
+  },
+  "play": "https://grounds.entropinia.com/",
+  "links": [
+    {
+      "title": "oulasong on X",
+      "url": "https://x.com/realoulasong/status/2137549138489496009"
+    }
+  ],
+  "makers": [
+    {
+      "name": "oulasong",
+      "url": "https://x.com/realoulasong"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/realAllenSong/the-grounds",
+    "licence": "AGPL-3.0",
+    "contributing": true
+  },
+  "data": [
+    "OpenStreetMap",
+    "USGS 3DEP"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

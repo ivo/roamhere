@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "roma-cccxx",
+  "checked": "2026-12-29",
+  "name": "Roma AD 320",
+  "place": "Rome",
+  "country": [
+    "IT"
+  ],
+  "kind": "city",
+  "summary": "Start on the Forum in the year 320 and walk or ride through the whole of ancient Rome at full size",
+  "center": {
+    "lat": 41.8902,
+    "lon": 12.4922
+  },
+  "play": "https://roma-cccxx.vercel.app/",
+  "links": [
+    {
+      "title": "Victor Kataev on X",
+      "url": "https://x.com/KataevVictor/status/2136736464448991472"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Victor Kataev",
+      "url": "https://x.com/KataevVictor"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

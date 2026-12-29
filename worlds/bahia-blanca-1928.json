@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "bahia-blanca-1928",
+  "checked": "2026-12-29",
+  "name": "Bahía Blanca in 3D",
+  "place": "Bahía Blanca",
+  "country": [
+    "AR"
+  ],
+  "kind": "district",
+  "summary": "Walk through the centre as it was in 1928, with old cars and a cinema, rebuilt from photographs of the time",
+  "center": {
+    "lat": -38.7183,
+    "lon": -62.2663
+  },
+  "play": "https://bahia.bilune.ar/",
+  "links": [
+    {
+      "title": "bilune on YouTube",
+      "url": "https://www.youtube.com/watch?v=KcQ3ELYGaBo"
+    }
+  ],
+  "makers": [
+    {
+      "name": "bilune",
+      "url": "https://www.youtube.com/watch?v=KcQ3ELYGaBo"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ],
+  "data": [
+    "OpenStreetMap"
+  ]
+}

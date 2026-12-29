@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "kyoto-noir-1867",
+  "checked": "2026-12-29",
+  "name": "Kyoto Noir 1867",
+  "place": "Kyoto",
+  "country": [
+    "JP"
+  ],
+  "kind": "district",
+  "summary": "Walk through a black and white Kyoto by night in 1867. Monsters from old tales wait in the lanes",
+  "center": {
+    "lat": 35.0116,
+    "lon": 135.7681
+  },
+  "play": "https://kyoto-noir-1867.lionaltku.chatgpt.site/",
+  "links": [
+    {
+      "title": "Maesil on YouTube",
+      "url": "https://www.youtube.com/watch?v=-beKyRDl-L8"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Maesil",
+      "url": "https://www.youtube.com/watch?v=-beKyRDl-L8"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

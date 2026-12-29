@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "bikearoundseoul",
+  "checked": "2026-12-29",
+  "name": "bikearoundseoul",
+  "place": "Seoul",
+  "country": [
+    "KR"
+  ],
+  "kind": "city",
+  "summary": "Take a public bike at Seoul Station and cycle anywhere, by day or by night. In Korean",
+  "center": {
+    "lat": 37.5665,
+    "lon": 126.978
+  },
+  "play": "https://rideseoul.asapai.co.kr",
+  "links": [
+    {
+      "title": "ASAP on X",
+      "url": "https://x.com/aiasapkr/status/2137699480606793892"
+    }
+  ],
+  "makers": [
+    {
+      "name": "ASAP",
+      "url": "https://x.com/aiasapkr"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike",
+    "missions"
+  ]
+}

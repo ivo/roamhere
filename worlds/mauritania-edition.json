@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "mauritania-edition",
+  "checked": "2026-12-29",
+  "name": "Mauritania Edition",
+  "place": "Mauritania (whole country)",
+  "country": [
+    "MR"
+  ],
+  "kind": "country",
+  "summary": "Drive a pickup from Nouakchott beach into the dunes, or jump to any other part of the country",
+  "center": {
+    "lat": 18.0858,
+    "lon": -15.9785
+  },
+  "play": "https://mauritania-drive.allaf-maawiya.chatgpt.site/",
+  "links": [
+    {
+      "title": "Maawiya Allaf on X",
+      "url": "https://x.com/MauritanianBTCT/status/2134466322750713938"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Maawiya Allaf",
+      "url": "https://x.com/MauritanianBTCT"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

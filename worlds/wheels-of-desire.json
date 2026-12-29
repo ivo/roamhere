@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "wheels-of-desire",
+  "checked": "2026-12-29",
+  "name": "Wheels of Desire",
+  "place": "Berlin",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "Click any street in Berlin and get on a bike there, with a baguette in the basket and autumn leaves below",
+  "center": {
+    "lat": 52.5294,
+    "lon": 13.4101
+  },
+  "play": "https://wheelsofdesire.netlify.app/",
+  "links": [
+    {
+      "title": "Burak Babayigit on X",
+      "url": "https://x.com/burakbabayigit/status/2135378708991021219"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Burak Babayigit",
+      "url": "https://x.com/burakbabayigit"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "bike"
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Geoportal Berlin",
+    "AWS Terrain Tiles"
+  ]
+}

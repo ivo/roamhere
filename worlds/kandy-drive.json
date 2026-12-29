@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "kandy-drive",
+  "checked": "2026-12-29",
+  "name": "Kandy Drive",
+  "place": "Kandy",
+  "country": [
+    "LK"
+  ],
+  "kind": "city",
+  "summary": "Drive a jeep past the clock tower and through the hills of Kandy, between buses and people on foot",
+  "center": {
+    "lat": 7.3051,
+    "lon": 80.65
+  },
+  "play": "https://kandydrive.hamdhan.com/",
+  "links": [
+    {
+      "title": "Hamdhan Hasmy on X",
+      "url": "https://x.com/hamdhanhasmy/status/2135046758686454061"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Hamdhan Hasmy",
+      "url": "https://x.com/hamdhanhasmy"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Mapzen Terrain Tiles"
+  ],
+  "tags": [
+    "drive"
+  ],
+  "source": {
+    "url": "https://github.com/hamdhanhasmy/kandy-drive"
+  }
+}

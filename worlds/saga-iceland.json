@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "saga-iceland",
+  "checked": "2026-12-29",
+  "name": "Saga",
+  "place": "Iceland (whole country)",
+  "country": [
+    "IS"
+  ],
+  "kind": "country",
+  "summary": "Ride a horse across the whole of Iceland, at a walk or a sprint, alone or with a rider called Ásta",
+  "center": {
+    "lat": 63.4,
+    "lon": -19.05
+  },
+  "play": "https://iceland.deontran.com/",
+  "links": [
+    {
+      "title": "Deon on X",
+      "url": "https://x.com/nifti/status/2137736605192368134"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Deon",
+      "url": "https://x.com/nifti"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "missions"
+  ]
+}
