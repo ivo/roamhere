@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "katwijk-3d",
+  "checked": "2026-12-29",
+  "name": "Katwijk in 3D",
+  "place": "Katwijk",
+  "country": [
+    "NL"
+  ],
+  "kind": "region",
+  "summary": "Walk the seafront or race through Katwijk, Rijnsburg and Valkenburg, and see how they looked long ago. In Dutch",
+  "center": {
+    "lat": 52.2036,
+    "lon": 4.3957
+  },
+  "play": "https://kaart.katwijkuitslag.nl/",
+  "links": [
+    {
+      "title": "Gert on X",
+      "url": "https://x.com/gertraaf/status/2137973056903520349"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Gert",
+      "url": "https://x.com/gertraaf"
+    }
+  ],
+  "data": [
+    "3DBAG",
+    "Kadaster / PDOK",
+    "AHN",
+    "OpenStreetMap"
+  ],
+  "ai": "Claude",
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}
