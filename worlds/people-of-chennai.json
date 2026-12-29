@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "people-of-chennai",
+  "checked": "2026-12-29",
+  "name": "People of Chennai",
+  "place": "Mylapore, Chennai",
+  "country": [
+    "IN"
+  ],
+  "kind": "district",
+  "summary": "Walk, ride and drive from Mylapore to Marina Beach and greet people on the way. Their profiles are invented so far",
+  "center": {
+    "lat": 13.0337,
+    "lon": 80.2697
+  },
+  "play": "https://people-of-chennai.vercel.app/",
+  "links": [
+    {
+      "title": "Prabhat GP on X",
+      "url": "https://x.com/prabhat_pgp/status/2136459505118695570"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Bharathi Senthil",
+      "url": "https://bharathisenthil.vercel.app/"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit"
+  ]
+}
