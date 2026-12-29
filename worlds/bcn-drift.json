@@ -1,0 +1,45 @@
+{
+  "roamhere": "0.1",
+  "id": "bcn-drift",
+  "checked": "2026-12-29",
+  "name": "BCN Drift",
+  "place": "Barcelona",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Drive, walk, fly a helicopter or take the metro through Barcelona, or work as a taxi driver. In Spanish",
+  "center": {
+    "lat": 41.3936,
+    "lon": 2.1631
+  },
+  "play": "https://bcn-drift.pages.dev/#5w9x-t5mj-bcsb",
+  "links": [
+    {
+      "title": "David Artola on X",
+      "url": "https://x.com/DavidHolarte/status/2137992209920102797"
+    }
+  ],
+  "makers": [
+    {
+      "name": "David Artola",
+      "url": "https://x.com/DavidHolarte"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Barcelona open data",
+    "Spanish Cadastre",
+    "ICGC"
+  ],
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "drive",
+    "walk",
+    "fly",
+    "transit",
+    "boat",
+    "bike",
+    "missions"
+  ]
+}
