@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "everest-8849",
+  "checked": "2026-12-29",
+  "name": "8849: A Descent",
+  "place": "Mount Everest",
+  "country": [
+    "NP"
+  ],
+  "kind": "region",
+  "summary": "Climb the last steps to the summit, step into your skis and head down to Base Camp. Stop to breathe on the way",
+  "center": {
+    "lat": 27.9881,
+    "lon": 86.925
+  },
+  "play": "https://yidakra.github.io/8849/",
+  "links": [
+    {
+      "title": "Ark Deliev on X",
+      "url": "https://x.com/ark_deliev/status/2137911230434328924"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ark Deliev",
+      "url": "https://x.com/ark_deliev"
+    }
+  ],
+  "ai": "Claude Opus 5.6",
+  "data": [
+    "Copernicus GLO-30",
+    "Copernicus Sentinel"
+  ]
+}

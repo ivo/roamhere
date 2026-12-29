@@ -1,0 +1,47 @@
+{
+  "roamhere": "0.1",
+  "id": "open-brookline",
+  "checked": "2026-12-29",
+  "name": "Open Brookline",
+  "place": "Brookline",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Walk, bike or drive down Beacon Street, or cross the town by jet pack. Click a building to see its records",
+  "center": {
+    "lat": 42.3422,
+    "lon": -71.1214
+  },
+  "play": "https://citizenlee.github.io/openbrookline/",
+  "links": [
+    {
+      "title": "Henry Lee on X",
+      "url": "https://x.com/hhlee/status/2137669798540791883"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Henry Lee",
+      "url": "https://x.com/hhlee"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/citizenlee/openbrookline",
+    "licence": "MIT",
+    "contributing": true
+  },
+  "data": [
+    "Town of Brookline GIS",
+    "MassGIS",
+    "OpenStreetMap",
+    "MassDOT",
+    "USGS 3DEP"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "fly"
+  ]
+}

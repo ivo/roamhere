@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "moj-bialystok",
+  "checked": "2026-12-29",
+  "name": "Mój Białystok",
+  "place": "Białystok",
+  "country": [
+    "PL"
+  ],
+  "kind": "city",
+  "summary": "18+. Walk and drive through Białystok in the 1990s, do errands for grandma or press V to see it today. In Polish",
+  "center": {
+    "lat": 53.1325,
+    "lon": 23.1688
+  },
+  "play": "https://moj.bialystok.pl/",
+  "links": [
+    {
+      "title": "Arkadiusz Szczęsny on X",
+      "url": "https://x.com/ASzczesny89/status/2137879692934062179"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Arkadiusz Szczęsny",
+      "url": "https://x.com/ASzczesny89"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions",
+    "history"
+  ]
+}
