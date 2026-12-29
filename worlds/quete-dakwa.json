@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "quete-dakwa",
+  "checked": "2026-12-29",
+  "name": "Quête d'Akwa",
+  "place": "Douala",
+  "country": [
+    "CM"
+  ],
+  "kind": "district",
+  "summary": "Ride a motorcycle taxi, agree on the price and pay the owner by evening, or walk through Akwa and meet the sellers",
+  "center": {
+    "lat": 4.052,
+    "lon": 9.6965
+  },
+  "play": "https://akwa.jiordiviera.me",
+  "links": [
+    {
+      "title": "Jiordi Kengne on X",
+      "url": "https://x.com/jiordiviera/status/2137846406329368809"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jiordi Kengne",
+      "url": "https://x.com/jiordiviera"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "source": {
+    "url": "https://github.com/jiordiviera/quete-dakwa",
+    "contributing": true
+  },
+  "tags": [
+    "drive",
+    "walk",
+    "missions"
+  ]
+}
