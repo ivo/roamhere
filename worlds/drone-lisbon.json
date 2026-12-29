@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "drone-lisbon",
+  "checked": "2026-12-29",
+  "name": "Drone Lisbon",
+  "place": "Lisbon",
+  "country": [
+    "PT"
+  ],
+  "kind": "district",
+  "summary": "Fly a small camera drone over the roofs of the old city and Belém, and take pictures of 66 sights",
+  "center": {
+    "lat": 38.7075,
+    "lon": -9.1364
+  },
+  "play": "https://drcollect.github.io/drone-lisbon/",
+  "makers": [
+    {
+      "name": "Dr Collect",
+      "url": "https://x.com/drcollect"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "DGT laser survey"
+  ],
+  "source": {
+    "url": "https://github.com/drcollect/drone-lisbon",
+    "licence": "MIT"
+  },
+  "tags": [
+    "fly",
+    "multiplayer"
+  ]
+}

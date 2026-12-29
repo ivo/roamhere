@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "projet-obelisque",
+  "checked": "2026-12-29",
+  "name": "Projet Obélisque",
+  "place": "Paris",
+  "country": [
+    "FR"
+  ],
+  "kind": "district",
+  "summary": "Walk or drive across the Place de la Concorde and into the streets around it, and find the double loop",
+  "center": {
+    "lat": 48.8656,
+    "lon": 2.3212
+  },
+  "play": "https://guillim.github.io/projet-obelisque/",
+  "makers": [
+    {
+      "name": "guillim",
+      "url": "https://github.com/guillim"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/guillim/projet-obelisque",
+    "licence": "MIT"
+  },
+  "tags": [
+    "walk",
+    "drive",
+    "multiplayer"
+  ]
+}

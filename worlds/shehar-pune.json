@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "shehar-pune",
+  "checked": "2026-12-29",
+  "name": "Shehar: Pune",
+  "place": "Pune",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Walk and drive around Pune, from Deccan and FC Road to the Taljai hills, or play the missions",
+  "center": {
+    "lat": 18.5167,
+    "lon": 73.841
+  },
+  "play": "https://btp-livid-six.vercel.app",
+  "makers": [
+    {
+      "name": "Harshal88s",
+      "url": "https://github.com/Harshal88s"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "SRTM"
+  ],
+  "source": {
+    "url": "https://github.com/Harshal88s/shehar-pune-open-world",
+    "licence": "Unlicense"
+  },
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

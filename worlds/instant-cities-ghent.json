@@ -1,0 +1,31 @@
+{
+  "roamhere": "0.1",
+  "id": "instant-cities-ghent",
+  "checked": "2026-12-29",
+  "name": "Instant Cities: Ghent",
+  "place": "Ghent",
+  "country": [
+    "BE"
+  ],
+  "kind": "district",
+  "summary": "Explore the old town by bike, on foot or on horseback, or play short missions, alone or with a second player",
+  "center": {
+    "lat": 51.054,
+    "lon": 3.7206
+  },
+  "play": "https://instantcities.net/ghent/play/",
+  "makers": [
+    {
+      "name": "Instant Cities",
+      "url": "https://instantcities.net/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "bike",
+    "walk",
+    "missions"
+  ]
+}

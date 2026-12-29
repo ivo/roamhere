@@ -1,0 +1,31 @@
+{
+  "roamhere": "0.1",
+  "id": "forbidden-city-3d",
+  "checked": "2026-12-29",
+  "name": "Forbidden City 3D",
+  "place": "Beijing",
+  "country": [
+    "CN"
+  ],
+  "kind": "site",
+  "summary": "Walk through the gates and courtyards of the Forbidden City by day or night, and enter 41 of its halls",
+  "center": {
+    "lat": 39.9163,
+    "lon": 116.3972
+  },
+  "play": "https://tour.bkeel.com/gugong/",
+  "makers": [
+    {
+      "name": "watsonbkeel",
+      "url": "https://github.com/watsonbkeel"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/watsonbkeel/forbidden-city-3d",
+    "licence": "MIT"
+  },
+  "tags": [
+    "walk"
+  ]
+}

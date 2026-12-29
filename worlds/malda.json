@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "malda",
+  "checked": "2026-12-29",
+  "name": "Malda",
+  "place": "Malda",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Walk out of Malda Town Station, talk to Bapi and earn your first fare. In Bengali and English",
+  "center": {
+    "lat": 25.0206,
+    "lon": 88.1305
+  },
+  "play": "https://malda.rudrakshyabarman.com",
+  "links": [
+    {
+      "title": "Rudrakshya on X",
+      "url": "https://x.com/RudrakshyaAi/status/2137853461186158785"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rudrakshya",
+      "url": "https://x.com/RudrakshyaAi"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}
