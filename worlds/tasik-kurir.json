@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "tasik-kurir",
+  "checked": "2026-12-29",
+  "name": "Tasik Kurir",
+  "place": "Tasikmalaya",
+  "country": [
+    "ID"
+  ],
+  "kind": "city",
+  "summary": "Mang Dadang delivers parcels around Tasikmalaya by scooter and stops for coffee at the station. In Indonesian",
+  "center": {
+    "lat": -7.3225,
+    "lon": 108.2245
+  },
+  "play": "https://seggy90.github.io/Tasik-Kurir/",
+  "links": [
+    {
+      "title": "seggybuddyawan on X",
+      "url": "https://x.com/seggybuddyawan1/status/2137922450142945282"
+    }
+  ],
+  "makers": [
+    {
+      "name": "seggybuddyawan",
+      "url": "https://x.com/seggybuddyawan1"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/Seggy90/Tasik-Kurir"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Microsoft Building Footprints",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "leiden-3d",
+  "checked": "2026-12-29",
+  "name": "Leiden 3D",
+  "place": "Leiden",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Walk, cycle or drive down your own street in Leiden and read what is planned in the neighbourhood. In Dutch",
+  "center": {
+    "lat": 52.1601,
+    "lon": 4.497
+  },
+  "play": "https://www.leiden3d.com/",
+  "makers": [
+    {
+      "name": "Patrick Roukema"
+    }
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive"
+  ]
+}

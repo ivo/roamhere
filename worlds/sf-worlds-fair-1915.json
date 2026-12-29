@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "sf-worlds-fair-1915",
+  "checked": "2026-12-29",
+  "name": "San Francisco World's Fair 1915",
+  "place": "San Francisco",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Watch the Marina turn back into the fair of 1915 and walk around the Palace of Fine Arts",
+  "center": {
+    "lat": 37.8029,
+    "lon": -122.4484
+  },
+  "play": "https://sanfrancisco1915.com/explore/index.html?frame=1&walk=01&year=1915",
+  "makers": [
+    {
+      "name": "Jared Friedman",
+      "url": "https://x.com/snowmaker"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

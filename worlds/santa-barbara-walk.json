@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "santa-barbara-walk",
+  "checked": "2026-12-29",
+  "name": "Santa Barbara Walk",
+  "place": "Santa Barbara",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Walk down State Street, give rides in a pedicab or send up a drone over Santa Barbara",
+  "center": {
+    "lat": 34.4208,
+    "lon": -119.6982
+  },
+  "play": "https://santa-barbara-walk.netlify.app/",
+  "makers": [
+    {
+      "name": "Joe Sabado",
+      "url": "https://x.com/JoeSabado"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "USGS"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

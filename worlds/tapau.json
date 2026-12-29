@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "tapau",
+  "checked": "2026-12-29",
+  "name": "Tapau!",
+  "place": "Singapore",
+  "country": [
+    "SG"
+  ],
+  "kind": "district",
+  "summary": "Deliver food between the housing blocks of Bedok at night. All riders share one world. You can start as a guest",
+  "center": {
+    "lat": 1.339,
+    "lon": 103.925
+  },
+  "play": "https://tapau.pages.dev/play/",
+  "links": [
+    {
+      "title": "Latent Node on X",
+      "url": "https://x.com/latent_node/status/2137901381831000198"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Latent Node",
+      "url": "https://x.com/latent_node"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "data.gov.sg"
+  ],
+  "tags": [
+    "walk",
+    "missions",
+    "multiplayer"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "pedala-teresina",
+  "checked": "2026-12-29",
+  "name": "Pedala Teresina",
+  "place": "Teresina",
+  "country": [
+    "BR"
+  ],
+  "kind": "city",
+  "summary": "Cycle over the Ponte Estaiada and through the centre of Teresina, and collect 15 postcards on the way",
+  "center": {
+    "lat": -5.0919,
+    "lon": -42.8034
+  },
+  "play": "https://pedalateresina.netlify.app/",
+  "makers": [
+    {
+      "name": "Arthur Carvalho"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Copernicus Sentinel",
+    "Panoramax"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

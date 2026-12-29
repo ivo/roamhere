@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "yellow-shift",
+  "checked": "2026-12-29",
+  "name": "Yellow Shift",
+  "place": "New York",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Drive a yellow cab from Times Square to Grand Central before the train leaves, or take a free drive through Midtown",
+  "center": {
+    "lat": 40.7565,
+    "lon": -73.9862
+  },
+  "play": "https://yellow-shift-nyc.vercel.app/",
+  "links": [
+    {
+      "title": "Ekta on X",
+      "url": "https://x.com/ektelligence/status/2137914947170685301"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ekta",
+      "url": "https://x.com/ektelligence"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

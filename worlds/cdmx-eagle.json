@@ -1,0 +1,31 @@
+{
+  "roamhere": "0.1",
+  "id": "cdmx-eagle",
+  "checked": "2026-12-29",
+  "name": "CDMX Eagle",
+  "place": "Mexico City",
+  "country": [
+    "MX"
+  ],
+  "kind": "city",
+  "summary": "Fly over Tenochtitlan in 1519 as an eagle, low over the canals and past the temples. A large download at the start",
+  "center": {
+    "lat": 19.4351,
+    "lon": -99.1314
+  },
+  "play": "https://nim442.github.io/cdmx-eagle/",
+  "makers": [
+    {
+      "name": "nim442",
+      "url": "https://github.com/nim442"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/nim442/cdmx-eagle",
+    "licence": "MIT"
+  },
+  "tags": [
+    "fly",
+    "history"
+  ]
+}

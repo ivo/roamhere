@@ -1,0 +1,26 @@
+{
+  "roamhere": "0.1",
+  "id": "kopala-city",
+  "checked": "2026-12-29",
+  "name": "Kopala City",
+  "place": "Kitwe",
+  "country": [
+    "ZM"
+  ],
+  "kind": "city",
+  "summary": "Drive a yellow car through Kitwe on the Copperbelt, past the market stalls, or get out and walk",
+  "center": {
+    "lat": -12.81,
+    "lon": 28.21
+  },
+  "play": "https://kopala.city/drive",
+  "makers": [
+    {
+      "name": "pcmachona"
+    }
+  ],
+  "tags": [
+    "drive",
+    "walk"
+  ]
+}

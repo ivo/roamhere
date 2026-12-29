@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "diagonal-city",
+  "checked": "2026-12-29",
+  "name": "Diagonal City",
+  "place": "La Plata",
+  "country": [
+    "AR"
+  ],
+  "kind": "city",
+  "summary": "18+ in free mode, all ages in walking mode. Type in a corner like 7 y 50 and walk through La Plata. In Spanish",
+  "center": {
+    "lat": -34.9214,
+    "lon": -57.9545
+  },
+  "play": "https://diagonalcity.app/",
+  "links": [
+    {
+      "title": "About the project",
+      "url": "https://diagonalcity.app/historia"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Darío González Leegstra",
+      "url": "https://x.com/daro_street"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Mapillary"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions",
+    "multiplayer"
+  ]
+}

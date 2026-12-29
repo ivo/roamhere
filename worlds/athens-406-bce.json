@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "athens-406-bce",
+  "checked": "2026-12-29",
+  "name": "Athens: Summer 406 BCE",
+  "place": "Athens",
+  "country": [
+    "GR"
+  ],
+  "kind": "city",
+  "summary": "Walk from the Agora up to the Parthenon. Every label says what is known, what is likely and what is made up",
+  "center": {
+    "lat": 37.9715,
+    "lon": 23.7267
+  },
+  "play": "https://athens-406bce.glass-works.workers.dev/",
+  "makers": [
+    {
+      "name": "Trond Wuellner"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions",
+    "history"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "deepavali-mylapore",
+  "checked": "2026-12-29",
+  "name": "Deepavali in Mylapore",
+  "place": "Chennai",
+  "country": [
+    "IN"
+  ],
+  "kind": "district",
+  "summary": "Walk down a lane on the night of Deepavali, step into a home and go up to the terrace for the fireworks",
+  "center": {
+    "lat": 13.0339,
+    "lon": 80.2699
+  },
+  "play": "https://www.rahulm.me/experiments/diwali",
+  "makers": [
+    {
+      "name": "Rahul",
+      "url": "https://x.com/rahulmfg"
+    }
+  ],
+  "ai": "GPT-6.3 Astra",
+  "tags": [
+    "walk"
+  ]
+}

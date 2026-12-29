@@ -1,0 +1,22 @@
+{
+  "roamhere": "0.1",
+  "id": "sugarbowl",
+  "checked": "2026-12-29",
+  "name": "Sugarbowl",
+  "place": "Sugar Bowl",
+  "country": [
+    "US"
+  ],
+  "kind": "site",
+  "summary": "Take the chairlift up and ski any trail of a resort in California, or race against your own ghost",
+  "center": {
+    "lat": 39.3,
+    "lon": -120.34
+  },
+  "play": "https://sugarbowl-resort.replit.app/",
+  "makers": [
+    {
+      "name": "Samuel Spitz"
+    }
+  ]
+}

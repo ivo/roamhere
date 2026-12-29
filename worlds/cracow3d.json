@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "cracow3d",
+  "checked": "2026-12-29",
+  "name": "Cracow3D",
+  "place": "Kraków",
+  "country": [
+    "PL"
+  ],
+  "kind": "city",
+  "summary": "Walk, cycle or fly from the Main Square to Wawel and Kazimierz, alone or on a guided tour. In four languages",
+  "center": {
+    "lat": 50.0614,
+    "lon": 19.9372
+  },
+  "play": "https://www.cracow3d.com/",
+  "makers": [
+    {
+      "name": "Andrzej Tekieli"
+    }
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "roamhere": "0.1",
+  "id": "porto-ride",
+  "checked": "2026-12-29",
+  "name": "Porto Ride",
+  "place": "Porto",
+  "country": [
+    "PT"
+  ],
+  "kind": "city",
+  "summary": "Ride an e-bike along the river in Porto, past the café tables, with the Dom Luís bridge ahead of you",
+  "center": {
+    "lat": 41.1405,
+    "lon": -8.614
+  },
+  "play": "https://porto-ride.vercel.app/",
+  "makers": [
+    {
+      "name": "talktorobson",
+      "url": "https://github.com/talktorobson"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/talktorobson/porto-ride"
+  },
+  "tags": [
+    "bike"
+  ]
+}

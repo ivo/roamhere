@@ -1,0 +1,26 @@
+{
+  "roamhere": "0.1",
+  "id": "explore-siem-reap",
+  "checked": "2026-12-29",
+  "name": "Explore Siem Reap",
+  "place": "Siem Reap",
+  "country": [
+    "KH"
+  ],
+  "kind": "region",
+  "summary": "Walk over the causeway to Angkor Wat and through the other temples, or fly over the whole province",
+  "center": {
+    "lat": 13.4125,
+    "lon": 103.867
+  },
+  "play": "https://explore-cambodia.pages.dev/siem-reap/",
+  "makers": [
+    {
+      "name": "PonitaTy"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

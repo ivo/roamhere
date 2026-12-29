@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "the-general-from-france",
+  "checked": "2026-12-29",
+  "name": "The General from France",
+  "place": "Philadelphia",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Be Lafayette in 1777. Walk down High Street, between the market stalls, and look for the town crier",
+  "center": {
+    "lat": 39.9504,
+    "lon": -75.1435
+  },
+  "play": "https://lafayette.benjaminguillet.com/",
+  "links": [
+    {
+      "title": "Ben Guillet on X",
+      "url": "https://x.com/benguillet_/status/2134009306676691445"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ben Guillet",
+      "url": "https://x.com/benguillet_"
+    }
+  ],
+  "ai": "GPT-6.3 Astra",
+  "tags": [
+    "walk",
+    "missions",
+    "history"
+  ]
+}

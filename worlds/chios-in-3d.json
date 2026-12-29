@@ -1,0 +1,27 @@
+{
+  "roamhere": "0.1",
+  "id": "chios-in-3d",
+  "checked": "2026-12-29",
+  "name": "Chios over the years in 3D",
+  "place": "Chios",
+  "country": [
+    "GR"
+  ],
+  "kind": "city",
+  "summary": "Walk or fly through the castle and harbour of Chios in 1550 and 1850, then switch to today on the same spot",
+  "center": {
+    "lat": 38.367,
+    "lon": 26.1358
+  },
+  "play": "https://chios.fragkakis.org/",
+  "makers": [
+    {
+      "name": "Markos Fragkakis"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "history"
+  ]
+}
