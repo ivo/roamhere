@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "yatra-pokhara",
+  "checked": "2026-12-29",
+  "name": "Yatra: Pokhara",
+  "place": "Pokhara",
+  "country": [
+    "NP"
+  ],
+  "kind": "city",
+  "summary": "Ride a motorcycle along Lakeside, get off and walk, or take a rowing boat or a jet ski out on Phewa Lake",
+  "center": {
+    "lat": 28.2085,
+    "lon": 83.9575
+  },
+  "play": "https://yatrakathmandu.com/pokhara/",
+  "links": [
+    {
+      "title": "Laxman on X",
+      "url": "https://x.com/laxmanshah45/status/2137730860304703708"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Laxman",
+      "url": "https://x.com/laxmanshah45"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "walk",
+    "boat"
+  ]
+}

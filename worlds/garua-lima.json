@@ -39,6 +39,7 @@
     "walk",
     "drive",
     "fly",
-    "missions"
+    "missions",
+    "multiplayer"
   ]
 }

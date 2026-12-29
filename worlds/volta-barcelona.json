@@ -1,0 +1,49 @@
+{
+  "roamhere": "0.1",
+  "id": "volta-barcelona",
+  "checked": "2026-12-29",
+  "name": "Volta",
+  "place": "Barcelona",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Cycle, walk or drive through all of Barcelona, take the metro, or fly as a pigeon. For a desktop computer",
+  "center": {
+    "lat": 41.387,
+    "lon": 2.1701
+  },
+  "play": "https://tourbarcelona.live/",
+  "links": [
+    {
+      "title": "jan on X",
+      "url": "https://x.com/ironcarbs/status/2137837840578830344"
+    }
+  ],
+  "makers": [
+    {
+      "name": "jan",
+      "url": "https://x.com/ironcarbs"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Spanish Cadastre",
+    "Barcelona open data"
+  ],
+  "source": {
+    "url": "https://github.com/jcllobet/volta",
+    "licence": "MIT"
+  },
+  "ads": "Company doorbells in the game lead to interviews based on real job ads",
+  "tags": [
+    "bike",
+    "walk",
+    "drive",
+    "fly",
+    "transit",
+    "multiplayer",
+    "missions"
+  ]
+}

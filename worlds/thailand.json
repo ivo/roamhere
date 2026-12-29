@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "thailand",
+  "checked": "2026-12-29",
+  "name": "Thailand",
+  "place": "Thailand",
+  "country": [
+    "TH"
+  ],
+  "kind": "country",
+  "summary": "Fly a tuk-tuk, drive or walk anywhere in Thailand, from Bangkok to Chiang Mai, alone or with others. A first test",
+  "center": {
+    "lat": 15.1,
+    "lon": 101.0
+  },
+  "play": "https://flyaroundbkk-test.pk-code-pk.workers.dev/",
+  "links": [
+    {
+      "title": "praneel on X",
+      "url": "https://x.com/praneelmkdir/status/2137714119537054170"
+    }
+  ],
+  "makers": [
+    {
+      "name": "praneel",
+      "url": "https://x.com/praneelmkdir"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Maxar Open Data",
+    "Copernicus",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "fly",
+    "walk",
+    "drive",
+    "multiplayer"
+  ]
+}

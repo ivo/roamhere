@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "park-slope-1897",
+  "checked": "2026-12-29",
+  "name": "Park Slope 1897",
+  "place": "Brooklyn",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Ride a horse or a carriage through Park Slope in 1897, take the elevated train, walk, or fly over it as a hawk",
+  "center": {
+    "lat": 40.6735,
+    "lon": -73.9757
+  },
+  "play": "https://parkslope.stewartavery.com/",
+  "links": [
+    {
+      "title": "Stewart Avery on X",
+      "url": "https://x.com/stewartaavery/status/2137660118305292311"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Stewart Avery",
+      "url": "https://x.com/stewartaavery"
+    }
+  ],
+  "ai": "GPT-6.3 Astra",
+  "data": [
+    "Overture Maps",
+    "NYC PLUTO",
+    "Sanborn atlas 1906"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "transit",
+    "history"
+  ]
+}

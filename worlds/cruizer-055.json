@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "cruizer-055",
+  "checked": "2026-12-29",
+  "name": "Cruizer 055",
+  "place": "Apeldoorn",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Drive through Apeldoorn, from the town hall to Het Loo Palace, and try the first missions. In Dutch, still in progress",
+  "center": {
+    "lat": 52.2152,
+    "lon": 5.9636
+  },
+  "play": "https://www.cruizer.app/",
+  "links": [
+    {
+      "title": "Ai Papi on X",
+      "url": "https://x.com/aipapiprints/status/2137846907129229497"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ai Papi",
+      "url": "https://x.com/aipapiprints"
+    }
+  ],
+  "ads": "Local sponsors appear while loading, in the menu and on the map",
+  "tags": [
+    "drive",
+    "multiplayer",
+    "missions"
+  ]
+}

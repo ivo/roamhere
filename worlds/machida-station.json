@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "machida-station",
+  "checked": "2026-12-29",
+  "name": "Around Machida Station",
+  "place": "Machida",
+  "country": [
+    "JP"
+  ],
+  "kind": "district",
+  "summary": "Drop into the streets around Machida Station and walk past the shops, or see the whole area from above. In Japanese",
+  "center": {
+    "lat": 35.5421,
+    "lon": 139.4455
+  },
+  "play": "https://machida-3d.ziifave.org/",
+  "links": [
+    {
+      "title": "zii on X",
+      "url": "https://x.com/zii_fave/status/2137728923207430321"
+    }
+  ],
+  "makers": [
+    {
+      "name": "zii",
+      "url": "https://x.com/zii_fave"
+    }
+  ],
+  "data": [
+    "PLATEAU",
+    "GSI Japan",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

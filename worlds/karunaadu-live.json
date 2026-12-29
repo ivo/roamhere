@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "karunaadu-live",
+  "checked": "2026-12-29",
+  "name": "Karunaadu Live",
+  "place": "Bengaluru",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Walk through Bengaluru, get into an auto or a bus, and learn Kannada by talking to the people you meet",
+  "center": {
+    "lat": 12.9763,
+    "lon": 77.5929
+  },
+  "play": "https://karunaadu-city.onrender.com/",
+  "links": [
+    {
+      "title": "Kiran M on X",
+      "url": "https://x.com/KIRANM1199222/status/2137607282871709992"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kiran M",
+      "url": "https://x.com/KIRANM1199222"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "ai": "Sarvam AI",
+  "tags": [
+    "walk",
+    "drive",
+    "multiplayer",
+    "missions"
+  ]
+}
