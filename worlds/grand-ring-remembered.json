@@ -1,0 +1,31 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-ring-remembered",
+  "checked": "2026-12-29",
+  "name": "The Grand Ring, Remembered",
+  "place": "Osaka",
+  "country": [
+    "JP"
+  ],
+  "kind": "site",
+  "summary": "Go back to the 2025 Expo on Yumeshima. Walk in through the East Gate or fly a drone over the ring. In Japanese",
+  "center": {
+    "lat": 34.651,
+    "lon": 135.382
+  },
+  "play": "https://yumeshima2025.odacchi.jp/",
+  "makers": [
+    {
+      "name": "is_odacchi"
+    }
+  ],
+  "data": [
+    "PLATEAU",
+    "GSI Japan",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "baguio-city-simulator",
+  "checked": "2026-12-29",
+  "name": "Baguio City Simulator",
+  "place": "Baguio",
+  "country": [
+    "PH"
+  ],
+  "kind": "city",
+  "summary": "Drive a jeepney up the hills of Baguio, walk to the cathedral or take a drone over Burnham Park",
+  "center": {
+    "lat": 16.4023,
+    "lon": 120.596
+  },
+  "play": "https://baguio-city-sim.netlify.app/",
+  "links": [
+    {
+      "title": "Joe Sabado on X",
+      "url": "https://x.com/JoeSabado/status/2137680966563090801"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Joe Sabado",
+      "url": "https://x.com/JoeSabado"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "AWS Terrain Tiles",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}

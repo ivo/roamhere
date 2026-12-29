@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "potkukelkka",
+  "checked": "2026-12-29",
+  "name": "Potkukelkka",
+  "place": "Helsinki",
+  "country": [
+    "FI"
+  ],
+  "kind": "site",
+  "summary": "Pile parcels on a kicksled at the Christmas market on Senate Square and reach the tram before it leaves",
+  "center": {
+    "lat": 60.1695,
+    "lon": 24.9525
+  },
+  "play": "https://potkukelkka.timb.dev",
+  "makers": [
+    {
+      "name": "Tim Borovkov",
+      "url": "https://timb.dev"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/timborovkov/potkukelkka",
+    "licence": "MIT"
+  },
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "missions"
+  ]
+}

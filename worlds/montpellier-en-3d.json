@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "montpellier-en-3d",
+  "checked": "2026-12-29",
+  "name": "Montpellier en 3D",
+  "place": "Montpellier",
+  "country": [
+    "FR"
+  ],
+  "kind": "city",
+  "summary": "Walk down the Rue de la Loge to the Place de la Comédie and watch the trams come in, or fly over the old town",
+  "center": {
+    "lat": 43.611,
+    "lon": 3.877
+  },
+  "play": "https://montpellier.openworldfrance.fr",
+  "links": [
+    {
+      "title": "Enzo VALVASORI on X",
+      "url": "https://x.com/EnzoVALVASORI/status/2137173662554026478"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Enzo VALVASORI",
+      "url": "https://x.com/EnzoVALVASORI"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "IGN",
+    "OpenStreetMap",
+    "Montpellier open data"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

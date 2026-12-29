@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "explore-oxford-1897",
+  "checked": "2026-12-29",
+  "name": "Explore Oxford, 1897–1914",
+  "place": "Oxford",
+  "country": [
+    "GB"
+  ],
+  "kind": "city",
+  "summary": "Pick a spot on a drawn map and walk the snowy streets around the Radcliffe Camera as they were before 1914",
+  "center": {
+    "lat": 51.7534,
+    "lon": -1.254
+  },
+  "play": "https://katadelos.github.io/oxford.js/",
+  "makers": [
+    {
+      "name": "Alan Slater",
+      "url": "https://github.com/katadelos"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/katadelos/oxford.js"
+  },
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "fly",
+    "history"
+  ]
+}

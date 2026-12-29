@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "swingverse",
+  "checked": "2026-12-29",
+  "name": "Swingverse",
+  "place": "New York",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Jump off a tower in a painted Manhattan at dusk, catch a line and swing down the avenues, or go on foot",
+  "center": {
+    "lat": 40.758,
+    "lon": -73.9855
+  },
+  "play": "https://swingverse.app/",
+  "makers": [
+    {
+      "name": "Jake Fitzgerald",
+      "url": "https://x.com/earthtojake"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/earthtojake/swingverse",
+    "licence": "MIT"
+  },
+  "engine": "three.js",
+  "data": [
+    "NYC Open Data"
+  ],
+  "tags": [
+    "walk",
+    "missions",
+    "multiplayer"
+  ]
+}

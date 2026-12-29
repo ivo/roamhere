@@ -1,0 +1,28 @@
+{
+  "roamhere": "0.1",
+  "id": "khunzakh",
+  "checked": "2026-12-29",
+  "name": "Khunzakh",
+  "place": "Khunzakh",
+  "country": [
+    "RU"
+  ],
+  "kind": "city",
+  "summary": "Walk, ride a horse or drive through a mountain village in Dagestan, or circle over it as an eagle. Guests welcome",
+  "center": {
+    "lat": 42.5457,
+    "lon": 46.7073
+  },
+  "play": "https://khunzakh.app/",
+  "makers": [
+    {
+      "name": "Suleiman Dibirov"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "multiplayer"
+  ]
+}

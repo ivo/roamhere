@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "kailasa",
+  "checked": "2026-12-29",
+  "name": "Kailasa",
+  "place": "Ellora",
+  "country": [
+    "IN"
+  ],
+  "kind": "site",
+  "summary": "Fly as Garuda around a temple cut from one rock, or fold your wings and walk its halls by torchlight",
+  "center": {
+    "lat": 20.0238,
+    "lon": 75.1791
+  },
+  "play": "https://janagouda.com/kailasa/",
+  "links": [
+    {
+      "title": "Rahul Janagouda on X",
+      "url": "https://x.com/janag0uda/status/2133969947285946820"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rahul Janagouda",
+      "url": "https://x.com/janag0uda"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "GPT-6.3 Astra",
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

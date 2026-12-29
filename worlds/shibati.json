@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "shibati",
+  "checked": "2026-12-29",
+  "name": "Shibati",
+  "place": "Chongqing",
+  "country": [
+    "CN"
+  ],
+  "kind": "district",
+  "summary": "Walk down the stone steps of old Shibati, past the noodle shop and the porters. Set any hour and season",
+  "center": {
+    "lat": 29.555,
+    "lon": 106.576
+  },
+  "play": "https://magicgh.github.io/shibati/",
+  "makers": [
+    {
+      "name": "magicgh",
+      "url": "https://github.com/magicgh"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/magicgh/shibati",
+    "licence": "MIT"
+  },
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

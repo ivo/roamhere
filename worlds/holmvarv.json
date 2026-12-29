@@ -1,0 +1,25 @@
+{
+  "roamhere": "0.1",
+  "id": "holmvarv",
+  "checked": "2026-12-29",
+  "name": "Holmvarv",
+  "place": "Stockholm",
+  "country": [
+    "SE"
+  ],
+  "kind": "city",
+  "summary": "Drive along the quays of Stockholm and over its bridges, or switch on cruise and let the car find the way",
+  "center": {
+    "lat": 59.3251,
+    "lon": 18.0711
+  },
+  "play": "https://holmvarv.fikamon.chatgpt.site/",
+  "makers": [
+    {
+      "name": "Shuang Zheng"
+    }
+  ],
+  "tags": [
+    "drive"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "roamhere": "0.1",
+  "id": "tiny-osaka",
+  "checked": "2026-12-29",
+  "name": "Tiny Osaka",
+  "place": "Osaka",
+  "country": [
+    "JP"
+  ],
+  "kind": "site",
+  "summary": "Walk through Osaka Station among the crowds, from the taxis at the front to the clock plaza under the roof",
+  "center": {
+    "lat": 34.7025,
+    "lon": 135.4959
+  },
+  "play": "https://tinyosaka.com/",
+  "makers": [
+    {
+      "name": "Ben Newton",
+      "url": "https://benenewton.com"
+    }
+  ],
+  "tags": [
+    "walk"
+  ]
+}
