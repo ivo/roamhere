@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "northern-alps-japan",
+  "checked": "2026-12-29",
+  "name": "Northern Alps",
+  "place": "Northern Alps",
+  "country": [
+    "JP"
+  ],
+  "kind": "region",
+  "summary": "Fly or paraglide over Yarigatake, Hotaka and Kamikochi in any season, or land and walk the mountain trails",
+  "center": {
+    "lat": 36.2892,
+    "lon": 137.648
+  },
+  "play": "https://kitalps.vercel.app/",
+  "links": [
+    {
+      "title": "Torazo on X",
+      "url": "https://x.com/tostun5/status/2137505652704718873"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Torazo",
+      "url": "https://x.com/tostun5"
+    }
+  ],
+  "data": [
+    "GSI Japan",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "fly",
+    "walk"
+  ]
+}

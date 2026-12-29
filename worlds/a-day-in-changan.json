@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "a-day-in-changan",
+  "checked": "2026-12-29",
+  "name": "A Day in Tang Chang'an",
+  "place": "Xi'an",
+  "country": [
+    "CN"
+  ],
+  "kind": "city",
+  "summary": "Walk through the West Market of Chang'an around the year 750, or stop a flight over the whole city and look around",
+  "center": {
+    "lat": 34.2475,
+    "lon": 108.9075
+  },
+  "play": "https://a-day-in-changan.pages.dev/?lang=en",
+  "links": [
+    {
+      "title": "MSB on X",
+      "url": "https://x.com/KeWai386772/status/2137480424104612336"
+    }
+  ],
+  "makers": [
+    {
+      "name": "MSB",
+      "url": "https://x.com/KeWai386772"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "GPT-6.3 Astra, Claude Opus 5.6",
+  "data": [
+    "Archaeological survey of Chang'an"
+  ],
+  "source": {
+    "url": "https://github.com/flowith-ai/a-day-in-changan",
+    "licence": "MIT"
+  },
+  "ads": "The page promotes Flowith and has a button for free Claude Code",
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

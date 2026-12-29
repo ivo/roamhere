@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "exit-lah",
+  "checked": "2026-12-29",
+  "name": "Exit Lah!",
+  "place": "Singapore",
+  "country": [
+    "SG"
+  ],
+  "kind": "city",
+  "summary": "Walk from the fare gates to the right exit in five MRT stations, among them Orchard, Bugis and Chinatown",
+  "center": {
+    "lat": 1.3039,
+    "lon": 103.8322
+  },
+  "play": "https://exit-lah.vercel.app/",
+  "links": [
+    {
+      "title": "Natalie Ho on X",
+      "url": "https://x.com/nathoyina/status/2137542469890031677"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Natalie Ho",
+      "url": "https://x.com/nathoyina"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "LTA"
+  ],
+  "tags": [
+    "walk"
+  ]
+}
