@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "wandiligong-valley",
+  "checked": "2026-12-30",
+  "name": "The valley, live",
+  "place": "Wandiligong",
+  "country": [
+    "AU"
+  ],
+  "kind": "region",
+  "summary": "Walk through the forest, fly or glide over a valley in Victoria, under the weather it has right now",
+  "center": {
+    "lat": -36.794,
+    "lon": 146.977
+  },
+  "play": "https://wandiweather.com/valley",
+  "links": [
+    {
+      "title": "Lachlan Donald on X",
+      "url": "https://x.com/lox/status/2137748611438162164"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Lachlan Donald",
+      "url": "https://x.com/lox"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "warsawscape",
+  "checked": "2026-12-30",
+  "name": "Warsawscape",
+  "place": "Warsaw",
+  "country": [
+    "PL"
+  ],
+  "kind": "city",
+  "summary": "Walk a pug through a whimsical Warsaw, drive a car, follow real trams or explore the city as a crow",
+  "center": {
+    "lat": 52.2445,
+    "lon": 21.0095
+  },
+  "play": "https://warsawscape.com/",
+  "links": [
+    {
+      "title": "jakub on X",
+      "url": "https://x.com/jakub_works/status/2135806786360009054"
+    }
+  ],
+  "makers": [
+    {
+      "name": "jakub",
+      "url": "https://x.com/jakub_works"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "GUGiK"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "transit"
+  ]
+}

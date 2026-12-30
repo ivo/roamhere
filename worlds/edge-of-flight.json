@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "edge-of-flight",
+  "checked": "2026-12-30",
+  "name": "Edge of Flight",
+  "place": "Wadi Rum",
+  "country": [
+    "JO"
+  ],
+  "kind": "region",
+  "summary": "18+: fly an aerobatic plane low between the cliffs of Wadi Rum, with a sarcastic flight recorder",
+  "center": {
+    "lat": 29.576,
+    "lon": 35.42
+  },
+  "play": "https://www.edgeofflight.com/",
+  "links": [
+    {
+      "title": "DV Games Studio on GitHub",
+      "url": "https://github.com/DigitalElmo/megaclip/issues/26"
+    }
+  ],
+  "makers": [
+    {
+      "name": "DV Games Studio",
+      "url": "https://www.edgeofflight.com/"
+    }
+  ],
+  "data": [
+    "Copernicus DEM",
+    "Sentinel-2"
+  ],
+  "tags": [
+    "fly",
+    "missions"
+  ]
+}

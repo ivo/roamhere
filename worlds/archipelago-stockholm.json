@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "archipelago-stockholm",
+  "checked": "2026-12-30",
+  "name": "Archipelago",
+  "place": "Stockholm archipelago",
+  "country": [
+    "SE"
+  ],
+  "kind": "region",
+  "summary": "Leave Sandhamn in a small boat, steer by the sea chart, deliver parcels and work up to bigger boats",
+  "center": {
+    "lat": 59.2885,
+    "lon": 18.92
+  },
+  "play": "https://nordicboatgame.com/play/",
+  "links": [
+    {
+      "title": "Markus on X",
+      "url": "https://x.com/Markus47076832/status/2137693383066104089"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Markus",
+      "url": "https://x.com/Markus47076832"
+    }
+  ],
+  "tags": [
+    "boat",
+    "missions"
+  ]
+}

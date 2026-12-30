@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "dabang-darbhanga",
+  "checked": "2026-12-30",
+  "name": "Dabang Darbhanga",
+  "place": "Darbhanga",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Come home from Delhi, ride past Tower Chowk and Raj Qila, eat samosas and find your house. In Hindi",
+  "center": {
+    "lat": 26.1542,
+    "lon": 85.8918
+  },
+  "play": "https://dabangdarbhanga.com/",
+  "links": [
+    {
+      "title": "Dabang Darbhanga on Instagram",
+      "url": "https://www.instagram.com/dabangdarbhanga.game/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "missions"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "old-kaohsiung",
+  "checked": "2026-12-30",
+  "name": "柴山蹦迪 (Chaishan Bengdi)",
+  "place": "Kaohsiung",
+  "country": [
+    "TW"
+  ],
+  "kind": "city",
+  "summary": "Ride a scooter from the seaside campus to the old harbour streets and try the snacks. In Chinese",
+  "center": {
+    "lat": 22.6266,
+    "lon": 120.266
+  },
+  "play": "https://iuchampion.iucat.net/my-hometown",
+  "links": [
+    {
+      "title": "IU CAT on X",
+      "url": "https://x.com/shihchiehlee/status/2138227206304448866"
+    }
+  ],
+  "makers": [
+    {
+      "name": "IU CAT",
+      "url": "https://x.com/shihchiehlee"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

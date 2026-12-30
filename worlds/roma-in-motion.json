@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "roma-in-motion",
+  "checked": "2026-12-30",
+  "name": "Roma in Motion",
+  "place": "Colosseum, Rome",
+  "country": [
+    "IT"
+  ],
+  "kind": "site",
+  "summary": "Fly around the Colosseum in the morning light, walk under its arches or jump over Rome by parachute",
+  "center": {
+    "lat": 41.8902,
+    "lon": 12.4922
+  },
+  "play": "https://roma.w230.net/",
+  "links": [
+    {
+      "title": "Roma in Motion on GitHub",
+      "url": "https://github.com/MustBeSimo/roma-in-motion"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Simone Leonelli",
+      "url": "https://x.com/mustbesimo"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "wings-over-fukuoka",
+  "checked": "2026-12-30",
+  "name": "Wings over Fukuoka",
+  "place": "Fukuoka",
+  "country": [
+    "JP"
+  ],
+  "kind": "city",
+  "summary": "Fly over Hakata Bay as an eagle, down the Naka River and through Canal City. In Chinese and English",
+  "center": {
+    "lat": 33.5936,
+    "lon": 130.3516
+  },
+  "play": "https://weijia-lab.com/fukuoka/",
+  "links": [
+    {
+      "title": "鲜唯佳 on X",
+      "url": "https://x.com/EricXianWeiJia/status/2138118954476613859"
+    }
+  ],
+  "makers": [
+    {
+      "name": "鲜唯佳",
+      "url": "https://x.com/EricXianWeiJia"
+    }
+  ],
+  "data": [
+    "PLATEAU",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "fly"
+  ]
+}

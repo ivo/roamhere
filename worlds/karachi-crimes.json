@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "karachi-crimes",
+  "checked": "2026-12-30",
+  "name": "Karachi Crimes",
+  "place": "Karachi",
+  "country": [
+    "PK"
+  ],
+  "kind": "city",
+  "summary": "Drive under the Malir Halt flyover, deliver hot food, put out fires or chase a runaway car",
+  "center": {
+    "lat": 24.886,
+    "lon": 67.18
+  },
+  "play": "https://karachicrimes.com/",
+  "links": [
+    {
+      "title": "الکاظمی on X",
+      "url": "https://x.com/abdur_rehman26/status/2137973971253702811"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kazmi",
+      "url": "https://x.com/abdur_rehman26"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "missions"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "vizag-ride",
+  "checked": "2026-12-30",
+  "name": "Vizag Ride",
+  "place": "Visakhapatnam",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Walk along RK Beach, take an auto down Beach Road or ride the trains and city buses of Vizag",
+  "center": {
+    "lat": 17.7142,
+    "lon": 83.3237
+  },
+  "play": "https://aroundvizag.click/",
+  "links": [
+    {
+      "title": "Nitish Kumar on X",
+      "url": "https://x.com/imnitishk/status/2138195186161439115"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nitish Kumar",
+      "url": "https://x.com/imnitishk"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "transit",
+    "multiplayer"
+  ]
+}

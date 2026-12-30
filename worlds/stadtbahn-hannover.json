@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "stadtbahn-hannover",
+  "checked": "2026-12-30",
+  "name": "Stadtbahn Hannover",
+  "place": "Hanover",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "Take the driver’s seat of a Hanover tram, open the doors, set the points and greet other drivers. In German",
+  "center": {
+    "lat": 52.3744,
+    "lon": 9.7386
+  },
+  "play": "https://hannover-stadtbahn.de/",
+  "links": [
+    {
+      "title": "Suggestion on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/34"
+    }
+  ],
+  "makers": [
+    {
+      "name": "L4tiv",
+      "url": "https://github.com/L4tiv"
+    },
+    {
+      "name": "zGLados",
+      "url": "https://github.com/zGLados"
+    }
+  ],
+  "data": [
+    "City of Hanover",
+    "OpenStreetMap",
+    "LGLN"
+  ],
+  "tags": [
+    "transit",
+    "multiplayer"
+  ]
+}

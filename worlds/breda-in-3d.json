@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "breda-in-3d",
+  "checked": "2026-12-30",
+  "name": "Breda in 3D",
+  "place": "Breda",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Walk the old streets, look up your own house or take a tour of Princenhage by covered wagon. In Dutch",
+  "center": {
+    "lat": 51.5888,
+    "lon": 4.7755
+  },
+  "play": "https://breda.paulveth.com/",
+  "links": [
+    {
+      "title": "Paul Veth on X",
+      "url": "https://x.com/paulveth/status/2138294124138619278"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Paul Veth",
+      "url": "https://paulveth.com/"
+    }
+  ],
+  "data": [
+    "3DBAG",
+    "PDOK",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "transit"
+  ]
+}

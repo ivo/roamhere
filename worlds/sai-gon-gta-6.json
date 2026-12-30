@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "sai-gon-gta-6",
+  "checked": "2026-12-30",
+  "name": "Sài Gòn GTA 6",
+  "place": "Ho Chi Minh City",
+  "country": [
+    "VN"
+  ],
+  "kind": "city",
+  "summary": "Stroll the river park of Thu Thiem, ride a motorbike or fly over Saigon as a mythical bird. In Vietnamese",
+  "center": {
+    "lat": 10.7722,
+    "lon": 106.709
+  },
+  "play": "https://saigon.vietho.me/",
+  "links": [
+    {
+      "title": "Viet Ho on X",
+      "url": "https://x.com/congviet_ho/status/2137058489700901292"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Viet Ho",
+      "url": "https://x.com/congviet_ho"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}
