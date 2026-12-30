@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "lucknow-map",
+  "checked": "2026-12-30",
+  "name": "Lucknow Map",
+  "place": "Lucknow",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Cycle past the Bara Imambara, take an auto through Hazratganj or fly a drone round the Rumi Darwaza",
+  "center": {
+    "lat": 26.8694,
+    "lon": 80.9126
+  },
+  "play": "https://lucknow-map.pages.dev/",
+  "links": [
+    {
+      "title": "Geet Purwar on X",
+      "url": "https://x.com/geetpurwar/status/2138214465837605366"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Geet Purwar",
+      "url": "https://x.com/geetpurwar"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "multiplayer"
+  ]
+}

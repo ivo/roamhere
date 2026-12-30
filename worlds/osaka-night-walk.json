@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "osaka-night-walk",
+  "checked": "2026-12-30",
+  "name": "大阪 夜の散歩 (Osaka Night Walk)",
+  "place": "Osaka",
+  "country": [
+    "JP"
+  ],
+  "kind": "city",
+  "summary": "As a small robot, run up walls and swing on threads of light from Dotonbori to Osaka Castle. In Japanese",
+  "center": {
+    "lat": 34.6687,
+    "lon": 135.5013
+  },
+  "play": "https://osaka-yoru-sanpo.pages.dev/",
+  "links": [
+    {
+      "title": "じょうじ on X",
+      "url": "https://x.com/jouji_ai/status/2138285745089683529"
+    }
+  ],
+  "makers": [
+    {
+      "name": "じょうじ",
+      "url": "https://x.com/jouji_ai"
+    }
+  ],
+  "data": [
+    "PLATEAU",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}
