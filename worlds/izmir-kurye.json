@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "izmir-kurye",
+  "checked": "2026-12-30",
+  "name": "İzmir Kurye",
+  "place": "İzmir",
+  "country": [
+    "TR"
+  ],
+  "kind": "city",
+  "summary": "18+. Deliver parcels by scooter along the Kordon to Konak and Alsancak. Red lights cost you money. In Turkish",
+  "center": {
+    "lat": 38.4337,
+    "lon": 27.139
+  },
+  "play": "https://tra.dorukyalcinsoy.workers.dev/",
+  "links": [
+    {
+      "title": "Doruk Yalçınsoy on X",
+      "url": "https://x.com/dorukyalcinsoy/status/2132880114581135499"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Doruk Yalçınsoy",
+      "url": "https://x.com/dorukyalcinsoy"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

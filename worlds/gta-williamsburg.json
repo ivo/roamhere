@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-williamsburg",
+  "checked": "2026-12-30",
+  "name": "GTA Williamsburg",
+  "place": "Williamsburg, New York",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Walk or drive from Bedford Avenue station to McCarren Park, past the delis and taxis, under a purple evening sky",
+  "center": {
+    "lat": 40.7171,
+    "lon": -73.9566
+  },
+  "play": "https://gta-williamsburg.ghosttyped.chatgpt.site/",
+  "links": [
+    {
+      "title": "David Bui on X",
+      "url": "https://x.com/ghosttyped/status/2131874414576726046"
+    }
+  ],
+  "makers": [
+    {
+      "name": "David Bui",
+      "url": "https://x.com/ghosttyped"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive"
+  ]
+}

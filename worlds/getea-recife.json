@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "getea-recife",
+  "checked": "2026-12-30",
+  "name": "Gêteá Recife",
+  "place": "Recife",
+  "country": [
+    "BR"
+  ],
+  "kind": "city",
+  "summary": "18+. Start on the big compass rose at Marco Zero, catch a bus, drive for a living or swim out. In Portuguese",
+  "center": {
+    "lat": -8.0631,
+    "lon": -34.8711
+  },
+  "play": "https://getea.co/recife/",
+  "links": [
+    {
+      "title": "Folha de Pernambuco",
+      "url": "https://www.folhape.com.br/colunistas/tecnologia-e-games/getea-recife-cotidiano-da-capital-pernambucana-vira-jogo-inspirado-em-gta/61538/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Emiliano Abad",
+      "url": "https://x.com/emilianoabad"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "multiplayer",
+    "missions"
+  ]
+}

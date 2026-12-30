@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "valezao",
+  "checked": "2026-12-30",
+  "name": "Valezão",
+  "place": "Vale do Taquari",
+  "country": [
+    "BR"
+  ],
+  "kind": "region",
+  "summary": "Drive through nine towns from Lajeado to Encantado, deliver food, race boats and follow a story. In Portuguese",
+  "center": {
+    "lat": -29.4669,
+    "lon": -51.9614
+  },
+  "play": "https://valezao.vercel.app/",
+  "links": [
+    {
+      "title": "Grupo A Hora",
+      "url": "https://grupoahora.net.br/conteudos/2026/12/27/videogame-transforma-vale-em-um-espaco-de-exploracao-e-interacao/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Carreira no Digital",
+      "url": "https://valezao.vercel.app/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "missions"
+  ]
+}
