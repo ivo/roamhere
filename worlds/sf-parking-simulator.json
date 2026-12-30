@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "sf-parking-simulator",
+  "checked": "2026-12-30",
+  "name": "San Francisco Parking Simulator",
+  "place": "San Francisco",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Your friends have a table. Find a legal parking space nearby, on five streets full of signs and rules",
+  "center": {
+    "lat": 37.756,
+    "lon": -122.4187
+  },
+  "play": "https://katherinebernstein.github.io/san-francisco-parking-simulator/",
+  "source": {
+    "url": "https://github.com/katherinebernstein/san-francisco-parking-simulator",
+    "licence": "no licence"
+  },
+  "links": [
+    {
+      "title": "The game on GitHub",
+      "url": "https://github.com/katherinebernstein/san-francisco-parking-simulator"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Katherine Bernstein",
+      "url": "https://github.com/katherinebernstein"
+    }
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

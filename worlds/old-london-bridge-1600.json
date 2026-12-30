@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "old-london-bridge-1600",
+  "checked": "2026-12-30",
+  "name": "Old London Bridge 1600",
+  "place": "London",
+  "country": [
+    "GB"
+  ],
+  "kind": "site",
+  "summary": "Walk across the bridge in 1600, when it was a street over the Thames, and step into the shops",
+  "center": {
+    "lat": 51.5087,
+    "lon": -0.087
+  },
+  "play": "https://old-london-bridge-1600.denis-shiryaev.chatgpt.site/",
+  "links": [
+    {
+      "title": "Denis Shiryaev on X",
+      "url": "https://x.com/literallydenis/status/2134368074816012560"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Denis Shiryaev",
+      "url": "https://x.com/literallydenis"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

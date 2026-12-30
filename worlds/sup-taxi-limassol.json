@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "sup-taxi-limassol",
+  "checked": "2026-12-30",
+  "name": "SUP Taxi",
+  "place": "Limassol",
+  "country": [
+    "CY"
+  ],
+  "kind": "district",
+  "summary": "Carry passengers on your paddleboard to a beach, a yacht or the dolphins, and earn a fare",
+  "center": {
+    "lat": 34.6735,
+    "lon": 33.044
+  },
+  "play": "https://suptaxi.summonsense.com/",
+  "source": {
+    "url": "https://github.com/mikesmnx/suptaxi",
+    "licence": "no licence"
+  },
+  "links": [
+    {
+      "title": "SUP Taxi on GitHub",
+      "url": "https://github.com/mikesmnx/suptaxi"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mikhail Smirnov",
+      "url": "https://github.com/mikesmnx"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "boat",
+    "missions"
+  ]
+}

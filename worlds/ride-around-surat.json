@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-around-surat",
+  "checked": "2026-12-30",
+  "name": "Ride Around Surat",
+  "place": "Surat",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Ride a scooter through the whole city, look for the best food and collect 48 stamps on the way",
+  "center": {
+    "lat": 21.196,
+    "lon": 72.795
+  },
+  "play": "https://ridearoundsurat.vercel.app/",
+  "links": [
+    {
+      "title": "Aniket Aslaliya on X",
+      "url": "https://x.com/aniketaslaliya3/status/2137238824845779433"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Aniket Aslaliya",
+      "url": "https://x.com/aniketaslaliya3"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

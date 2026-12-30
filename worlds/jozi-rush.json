@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "jozi-rush",
+  "checked": "2026-12-30",
+  "name": "Jozi Rush",
+  "place": "Johannesburg",
+  "country": [
+    "ZA"
+  ],
+  "kind": "city",
+  "summary": "Drive a minibus taxi, beat 12 others to the fare and stop at the red robots, or the police will stop you",
+  "center": {
+    "lat": -26.205,
+    "lon": 28.042
+  },
+  "play": "https://jozi-rush-by-thami.thami.chatgpt.site/",
+  "links": [
+    {
+      "title": "Thami on X",
+      "url": "https://x.com/thami_tsa/status/2131589720597807214"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Thami",
+      "url": "https://x.com/thami_tsa"
+    }
+  ],
+  "ads": "Billboards in the streets advertise an app",
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "jerusalem-at-passover",
+  "checked": "2026-12-30",
+  "name": "Jerusalem at Passover",
+  "place": "Jerusalem",
+  "country": [
+    "IL",
+    "PS"
+  ],
+  "kind": "city",
+  "summary": "Walk or fly through the city as it was about 2,000 years ago, in the week before Jesus was put to death",
+  "center": {
+    "lat": 31.7765,
+    "lon": 35.2345
+  },
+  "play": "https://fable-jerusalem.vercel.app/",
+  "links": [
+    {
+      "title": "Katie Parrott on X",
+      "url": "https://x.com/kplikethebird/status/2119900775727902732"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Katie Parrott",
+      "url": "https://x.com/kplikethebird"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "history"
+  ]
+}

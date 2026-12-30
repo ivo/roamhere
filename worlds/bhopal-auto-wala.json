@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "bhopal-auto-wala",
+  "checked": "2026-12-30",
+  "name": "Bhopal Auto Wala",
+  "place": "Bhopal",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Drive an auto-rickshaw by the lake, pick up passengers and fill up on CNG, or just look around",
+  "center": {
+    "lat": 23.252,
+    "lon": 77.385
+  },
+  "play": "https://bhopal-auto-wala.vercel.app/",
+  "links": [
+    {
+      "title": "Harsh on X",
+      "url": "https://x.com/harsh0675/status/2137414904101691640"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Harsh",
+      "url": "https://x.com/harsh0675"
+    }
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

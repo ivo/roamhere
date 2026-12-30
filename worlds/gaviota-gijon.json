@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "gaviota-gijon",
+  "checked": "2026-12-30",
+  "name": "Gaviota Simulator Gijón",
+  "place": "Gijón",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Be a seagull: dive for sandwiches on the beach, practise your aim and land on a roof. In Spanish",
+  "center": {
+    "lat": 43.5405,
+    "lon": -5.653
+  },
+  "play": "https://gijon3d.com/",
+  "links": [
+    {
+      "title": "Moriii on X",
+      "url": "https://x.com/CarlosMori_8/status/2137938886475047370"
+    },
+    {
+      "title": "Orbayu Games",
+      "url": "https://orbayugames.com/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Orbayu Games",
+      "url": "https://orbayugames.com/"
+    }
+  ],
+  "data": [
+    "Catastro",
+    "Instituto Geográfico Nacional",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "fly",
+    "walk",
+    "missions"
+  ]
+}

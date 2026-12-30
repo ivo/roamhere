@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "alaya-singapore",
+  "checked": "2026-12-30",
+  "name": "Ālaya",
+  "place": "Singapore",
+  "country": [
+    "SG"
+  ],
+  "kind": "city",
+  "summary": "Walk your dog along Marina Bay, swim, cycle or drive, and meet other people who are online",
+  "center": {
+    "lat": 1.282,
+    "lon": 103.857
+  },
+  "play": "https://alaya.town/",
+  "links": [
+    {
+      "title": "Prasanna Loganathar on X",
+      "url": "https://x.com/prasannavl/status/2137614563797569643"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Prasanna Loganathar",
+      "url": "https://x.com/prasannavl"
+    }
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "multiplayer"
+  ]
+}

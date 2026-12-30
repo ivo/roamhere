@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "hampi-1520",
+  "checked": "2026-12-30",
+  "name": "Hampi 1520: Vittala Bazaar",
+  "place": "Hampi",
+  "country": [
+    "IN"
+  ],
+  "kind": "site",
+  "summary": "Turn the ruins back into a busy market street and find five things that a traveller wrote about in 1520",
+  "center": {
+    "lat": 15.3424,
+    "lon": 76.474
+  },
+  "play": "https://hampi.geekylax.store/",
+  "links": [
+    {
+      "title": "Lakshmanan LN on X",
+      "url": "https://x.com/geekylax/status/2131992519395430565"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Lakshmanan LN",
+      "url": "https://x.com/geekylax"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions",
+    "history"
+  ]
+}

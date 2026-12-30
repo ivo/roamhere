@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "kowloon-1989",
+  "checked": "2026-12-30",
+  "name": "Kowloon 1989",
+  "place": "Hong Kong",
+  "country": [
+    "HK"
+  ],
+  "kind": "district",
+  "summary": "A horror story in the Walled City: walk its wet lanes with a torch and be careful which door you open",
+  "center": {
+    "lat": 22.3321,
+    "lon": 114.1903
+  },
+  "play": "https://nailai-ai-dll.github.io/kowloon/",
+  "source": {
+    "url": "https://github.com/Nailai-AI-DLL/kowloon",
+    "licence": "own terms"
+  },
+  "links": [
+    {
+      "title": "Nailai7981 on X",
+      "url": "https://x.com/VIBEQUIRKLABS/status/2132347918061609036"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nailai7981",
+      "url": "https://x.com/VIBEQUIRKLABS"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

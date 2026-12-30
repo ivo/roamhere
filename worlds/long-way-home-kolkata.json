@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "long-way-home-kolkata",
+  "checked": "2026-12-30",
+  "name": "Long Way Home",
+  "place": "Kolkata",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Take a yellow taxi over Howrah Bridge and drive on through the city. No fares and no hurry",
+  "center": {
+    "lat": 22.585,
+    "lon": 88.3468
+  },
+  "play": "https://long-way-home-hooghly.trueoatmeal256.chatgpt.site/",
+  "links": [
+    {
+      "title": "Ankan Chatterjee on X",
+      "url": "https://x.com/ankan_coder/status/2134518261878530411"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ankan Chatterjee",
+      "url": "https://x.com/ankan_coder"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive"
+  ]
+}

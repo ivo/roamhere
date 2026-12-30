@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "callejea-sevilla",
+  "checked": "2026-12-30",
+  "name": "Callejea Sevilla",
+  "place": "Seville",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Stroll through the old town, find your street and your bar, or try the challenge of the day",
+  "center": {
+    "lat": 37.386,
+    "lon": -5.9925
+  },
+  "play": "https://www.callejeasevilla.com/",
+  "links": [
+    {
+      "title": "Callejea Sevilla on Instagram",
+      "url": "https://www.instagram.com/callejeasevilla/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Callejea Sevilla",
+      "url": "https://x.com/callejeasevilla"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "multiplayer",
+    "missions"
+  ]
+}
