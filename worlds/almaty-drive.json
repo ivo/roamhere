@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "almaty-drive",
+  "checked": "2026-12-30",
+  "name": "Almaty Drive",
+  "place": "Almaty",
+  "country": [
+    "KZ"
+  ],
+  "kind": "city",
+  "summary": "Drive a Camry, a Cobalt or a Land Cruiser through the whole city, by day or at night. In Kazakh or Russian",
+  "center": {
+    "lat": 43.238,
+    "lon": 76.945
+  },
+  "play": "https://samatuly.github.io/almaty-drive/",
+  "source": {
+    "url": "https://github.com/Samatuly/almaty-drive",
+    "licence": "no licence"
+  },
+  "links": [
+    {
+      "title": "Almaty Drive on GitHub",
+      "url": "https://github.com/Samatuly/almaty-drive"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Serikbolsyn",
+      "url": "https://github.com/Samatuly"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive"
+  ]
+}

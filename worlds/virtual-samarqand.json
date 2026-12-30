@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "virtual-samarqand",
+  "checked": "2026-12-30",
+  "name": "Virtual Samarqand",
+  "place": "Samarkand",
+  "country": [
+    "UZ"
+  ],
+  "kind": "city",
+  "summary": "Drive a Damas, a Matiz or a Nexia around the Registan, by day or when its tiles are lit. In Uzbek",
+  "center": {
+    "lat": 39.6547,
+    "lon": 66.9758
+  },
+  "play": "https://registon.haqdodiy.uz/",
+  "source": {
+    "url": "https://github.com/alihaqberdi/virtual-samarqand",
+    "licence": "AGPL-3.0"
+  },
+  "links": [
+    {
+      "title": "Virtual Samarqand on GitHub",
+      "url": "https://github.com/alihaqberdi/virtual-samarqand"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ali Haqdodiy",
+      "url": "https://github.com/alihaqberdi"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "klang-valley-3d",
+  "checked": "2026-12-30",
+  "name": "Klang Valley 3D",
+  "place": "Kuala Lumpur",
+  "country": [
+    "MY"
+  ],
+  "kind": "region",
+  "summary": "Learn a trip by train, then walk through the park at the Petronas Towers and ride the LRT, MRT or monorail",
+  "center": {
+    "lat": 3.1579,
+    "lon": 101.7118
+  },
+  "play": "https://umunero.github.io/klang-valley-3d/",
+  "source": {
+    "url": "https://github.com/umunero/klang-valley-3d",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "Klang Valley 3D on GitHub",
+      "url": "https://github.com/umunero/klang-valley-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "KT Yap",
+      "url": "https://github.com/umunero"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "transit"
+  ]
+}

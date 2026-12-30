@@ -1,0 +1,47 @@
+{
+  "roamhere": "0.1",
+  "id": "chitwan-open-world",
+  "checked": "2026-12-30",
+  "name": "Chitwan open world",
+  "place": "Chitwan",
+  "country": [
+    "NP"
+  ],
+  "kind": "region",
+  "summary": "Meet rhinos and tigers around Bharatpur and Sauraha, on foot, by jeep or by boat. With weapons and police",
+  "center": {
+    "lat": 27.683,
+    "lon": 84.43
+  },
+  "play": "https://chitwanopenworld.pu10.workers.dev/",
+  "source": {
+    "url": "https://github.com/prasidupadhya/chitwan-open-world",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "prasid on X",
+      "url": "https://x.com/prasidupadhya/status/2137864882833719795"
+    },
+    {
+      "title": "Chitwan open world on GitHub",
+      "url": "https://github.com/prasidupadhya/chitwan-open-world"
+    }
+  ],
+  "makers": [
+    {
+      "name": "prasid",
+      "url": "https://x.com/prasidupadhya"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "boat",
+    "missions"
+  ]
+}

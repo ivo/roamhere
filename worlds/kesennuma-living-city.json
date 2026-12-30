@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "kesennuma-living-city",
+  "checked": "2026-12-30",
+  "name": "Kesennuma Living City",
+  "place": "Kesennuma",
+  "country": [
+    "JP"
+  ],
+  "kind": "city",
+  "summary": "Walk, drive or fly around a fishing port drawn like an anime, with its real weather and tuna boats",
+  "center": {
+    "lat": 38.908,
+    "lon": 141.57
+  },
+  "play": "https://kesennuma-living-city-production.up.railway.app/",
+  "source": {
+    "url": "https://github.com/ss251/kesenmemento-v2",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "Kesennuma Living City on GitHub",
+      "url": "https://github.com/ss251/kesenmemento-v2"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sailesh Sivakumar",
+      "url": "https://github.com/ss251"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "GSI"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "missions"
+  ]
+}

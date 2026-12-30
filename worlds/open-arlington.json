@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "open-arlington",
+  "checked": "2026-12-30",
+  "name": "Open Arlington",
+  "place": "Arlington",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Walk or cycle through a town near Boston, past Capitol Theatre and the old houses, or look from the roofs",
+  "center": {
+    "lat": 42.4154,
+    "lon": -71.1565
+  },
+  "play": "https://vyahhi.github.io/open-arlington/arlington/walk/",
+  "source": {
+    "url": "https://github.com/vyahhi/open-arlington",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "Open Arlington on GitHub",
+      "url": "https://github.com/vyahhi/open-arlington"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nikolay Vyahhi",
+      "url": "https://github.com/vyahhi"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Town of Arlington GIS",
+    "MassGIS",
+    "USGS"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

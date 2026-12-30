@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "open-medford",
+  "checked": "2026-12-30",
+  "name": "Open Medford",
+  "place": "Medford",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Walk or cycle across Medford Square, in a city drawn from public records down to its street trees",
+  "center": {
+    "lat": 42.4184,
+    "lon": -71.1062
+  },
+  "play": "https://openmedford.org/medford/walk/",
+  "source": {
+    "url": "https://github.com/natea/OpenMedford",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "Open Medford on GitHub",
+      "url": "https://github.com/natea/OpenMedford"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nate Aune",
+      "url": "https://github.com/natea"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "MassGIS",
+    "City of Medford GIS",
+    "MBTA"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

@@ -14,6 +14,12 @@
     "lon": -74.0125
   },
   "play": "https://nyceras.com/",
+  "links": [
+    {
+      "title": "NYC Eras on X",
+      "url": "https://x.com/NYCEras3D/status/2135485317134127117"
+    }
+  ],
   "data": [
     "Castello Plan"
   ],

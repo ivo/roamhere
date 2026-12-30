@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "the-smart-city",
+  "checked": "2026-12-30",
+  "name": "The Smart City",
+  "place": "Gurugram",
+  "country": [
+    "IN"
+  ],
+  "kind": "district",
+  "summary": "Stroll among the restaurants of Cyber Hub, then take a car or a small plane along the metro line",
+  "center": {
+    "lat": 28.495,
+    "lon": 77.089
+  },
+  "play": "https://thesmartcity.pages.dev/",
+  "source": {
+    "url": "https://github.com/danishansari-dev/the-smart-city",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "The Smart City on GitHub",
+      "url": "https://github.com/danishansari-dev/the-smart-city"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mohammad Danish Ansari",
+      "url": "https://github.com/danishansari-dev"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

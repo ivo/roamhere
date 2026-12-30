@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "barcelona-3d",
+  "checked": "2026-12-30",
+  "name": "Barcelona 3D",
+  "place": "Barcelona",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Walk down La Rambla under the trees or fly over the Eixample, in a city that you can also build with",
+  "center": {
+    "lat": 41.3809,
+    "lon": 2.1735
+  },
+  "play": "https://orbitaloop.github.io/barcelona-3d/",
+  "source": {
+    "url": "https://github.com/orbitaloop/barcelona-3d",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "Barcelona 3D on GitHub",
+      "url": "https://github.com/orbitaloop/barcelona-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Samuel M",
+      "url": "https://github.com/orbitaloop"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Catastro",
+    "Ajuntament de Barcelona"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

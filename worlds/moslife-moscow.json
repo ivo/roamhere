@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "moslife-moscow",
+  "checked": "2026-12-30",
+  "name": "MosLife",
+  "place": "Moscow",
+  "country": [
+    "RU"
+  ],
+  "kind": "city",
+  "summary": "Start at a street address in snowy Moscow, by car or on foot. Pick single player to skip the sign-up",
+  "center": {
+    "lat": 55.7475,
+    "lon": 37.6235
+  },
+  "play": "https://moslife.app/moscow/",
+  "links": [
+    {
+      "title": "theteplyak on X",
+      "url": "https://x.com/theteplyak/status/2138006261576749287"
+    }
+  ],
+  "makers": [
+    {
+      "name": "theteplyak",
+      "url": "https://x.com/theteplyak"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "multiplayer"
+  ]
+}

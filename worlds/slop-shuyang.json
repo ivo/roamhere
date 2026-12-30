@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "slop-shuyang",
+  "checked": "2026-12-30",
+  "name": "Slop Shuyang",
+  "place": "Shuyang",
+  "country": [
+    "CN"
+  ],
+  "kind": "city",
+  "summary": "Take a taxi, a bike or a helicopter around Shuyang, or walk to one of its 21 landmarks. In Chinese",
+  "center": {
+    "lat": 34.1115,
+    "lon": 118.7688
+  },
+  "play": "https://evangu-cn.github.io/evans-github-pages/slop-shuyang/",
+  "source": {
+    "url": "https://github.com/EvanGu-CN/slop-shuyang",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "Slop Shuyang on GitHub",
+      "url": "https://github.com/EvanGu-CN/slop-shuyang"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Evan Gu",
+      "url": "https://github.com/EvanGu-CN"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly"
+  ]
+}

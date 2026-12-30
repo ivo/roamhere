@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "my-hometown-bareilly",
+  "checked": "2026-12-30",
+  "name": "My Hometown Bareilly",
+  "place": "Bareilly",
+  "country": [
+    "IN"
+  ],
+  "kind": "region",
+  "summary": "Walk past the big jhumka, drive a bus or take the train to the hills of Nainital. Find eight secrets",
+  "center": {
+    "lat": 28.367,
+    "lon": 79.4304
+  },
+  "play": "https://bareilly.prahladsingh.in/",
+  "source": {
+    "url": "https://github.com/PrahladWebDev/my-hometown-bareilly",
+    "licence": "no licence"
+  },
+  "links": [
+    {
+      "title": "My Hometown Bareilly on GitHub",
+      "url": "https://github.com/PrahladWebDev/my-hometown-bareilly"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Prahlad Singh",
+      "url": "https://github.com/PrahladWebDev"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "fly",
+    "missions"
+  ]
+}

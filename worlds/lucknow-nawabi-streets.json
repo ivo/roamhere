@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "lucknow-nawabi-streets",
+  "checked": "2026-12-30",
+  "name": "Lucknow: Nawabi Streets",
+  "place": "Lucknow",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Pick up chai at Charbagh station, deliver it by auto-rickshaw before time runs out and find 12 landmarks",
+  "center": {
+    "lat": 26.85,
+    "lon": 80.945
+  },
+  "play": "https://patelabhay550.github.io/lucknow-game/",
+  "source": {
+    "url": "https://github.com/PatelAbhay550/lucknow-game",
+    "licence": "no licence"
+  },
+  "links": [
+    {
+      "title": "Lucknow: Nawabi Streets on GitHub",
+      "url": "https://github.com/PatelAbhay550/lucknow-game"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Abhay Patel",
+      "url": "https://github.com/PatelAbhay550"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

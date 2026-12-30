@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "open-newton",
+  "checked": "2026-12-30",
+  "name": "Open Newton",
+  "place": "Newton",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Walk or cycle through Newton Centre, then compare the same street with maps from 1831 to 1917",
+  "center": {
+    "lat": 42.3297,
+    "lon": -71.1925
+  },
+  "play": "https://opennewton.org/newton/walk/",
+  "source": {
+    "url": "https://github.com/herzigma/open-newton",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "Open Newton on GitHub",
+      "url": "https://github.com/herzigma/open-newton"
+    }
+  ],
+  "makers": [
+    {
+      "name": "herzigma",
+      "url": "https://github.com/herzigma"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "City of Newton GIS",
+    "MBTA"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

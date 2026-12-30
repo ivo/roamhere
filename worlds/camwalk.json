@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "camwalk",
+  "checked": "2026-12-30",
+  "name": "CamWalk",
+  "place": "Cambridge",
+  "country": [
+    "GB"
+  ],
+  "kind": "city",
+  "summary": "Walk along King’s Parade as a guest, ring for Pip to hear about the view and chat with other walkers",
+  "center": {
+    "lat": 52.2044,
+    "lon": 0.1178
+  },
+  "play": "https://camwalk.app/",
+  "source": {
+    "url": "https://github.com/jizhang495/camwalk",
+    "licence": "Apache-2.0"
+  },
+  "links": [
+    {
+      "title": "CamWalk on GitHub",
+      "url": "https://github.com/jizhang495/camwalk"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ji Zhang",
+      "url": "https://github.com/jizhang495"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "multiplayer"
+  ]
+}

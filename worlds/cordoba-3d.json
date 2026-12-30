@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "cordoba-3d",
+  "checked": "2026-12-30",
+  "name": "Córdoba 3D",
+  "place": "Córdoba",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Cross the Roman bridge on foot, by car or by drone, and step into the Mezquita. In Spanish",
+  "center": {
+    "lat": 37.877,
+    "lon": -4.7785
+  },
+  "play": "https://cordoba-3d-nine.vercel.app/",
+  "source": {
+    "url": "https://github.com/Pablo-Caballero-Maria/cordoba-3d",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "Córdoba 3D on GitHub",
+      "url": "https://github.com/Pablo-Caballero-Maria/cordoba-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Pablo Caballero María",
+      "url": "https://github.com/Pablo-Caballero-Maria"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Catastro",
+    "Instituto Geográfico Nacional"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}
