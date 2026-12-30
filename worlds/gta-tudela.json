@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-tudela",
+  "checked": "2026-12-30",
+  "name": "GTA Tudela: La Ribera",
+  "place": "Tudela",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Start on the Plaza de los Fueros, walk or drive through the town and take on five missions. In Spanish",
+  "center": {
+    "lat": 42.0617,
+    "lon": -1.6067
+  },
+  "play": "https://viciocity.com/",
+  "links": [
+    {
+      "title": "Plaza Nueva",
+      "url": "https://www.plazanueva.com/tudela/fiebre-gta-vi-llega-tudela-videojuego-que-recrea-ciudad/20261126114205332172.html"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jonathan Sánchez"
+    }
+  ],
+  "data": [
+    "IDENA, Gobierno de Navarra",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

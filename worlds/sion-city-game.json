@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "sion-city-game",
+  "checked": "2026-12-30",
+  "name": "Sion City Game",
+  "place": "Sion",
+  "country": [
+    "CH"
+  ],
+  "kind": "city",
+  "summary": "Walk or drive from the Place de la Planta to the castles, or see the town from a drone. In French",
+  "center": {
+    "lat": 46.2331,
+    "lon": 7.3606
+  },
+  "play": "https://sioncitygame.com/",
+  "links": [
+    {
+      "title": "watson",
+      "url": "https://www.watson.ch/fr/divertissement/jeux-video/766551898-un-romand-recree-la-ville-de-sion-dans-un-jeu-video-gratuit"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sion City Game",
+      "url": "https://www.instagram.com/sioncitygame/"
+    }
+  ],
+  "data": [
+    "swisstopo",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

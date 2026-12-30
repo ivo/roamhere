@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "last-day-of-pompeii",
+  "checked": "2026-12-30",
+  "name": "The Last Day of Pompeii",
+  "place": "Pompeii",
+  "country": [
+    "IT"
+  ],
+  "kind": "city",
+  "summary": "Walk through a painted Pompeii while Vesuvius erupts, help people on the way and reach the sea",
+  "center": {
+    "lat": 40.7497,
+    "lon": 14.4869
+  },
+  "play": "https://last-day-of-pompeii.vercel.app/",
+  "links": [
+    {
+      "title": "ball-zee on X",
+      "url": "https://x.com/KaladinOG"
+    }
+  ],
+  "makers": [
+    {
+      "name": "ball-zee",
+      "url": "https://x.com/KaladinOG"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions",
+    "history"
+  ]
+}

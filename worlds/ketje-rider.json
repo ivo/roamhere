@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "ketje-rider",
+  "checked": "2026-12-30",
+  "name": "Ketje Rider",
+  "place": "Brussels",
+  "country": [
+    "BE"
+  ],
+  "kind": "city",
+  "summary": "Deliver fries, drive a tram or ride a winged pony through all 19 communes, alone or with friends",
+  "center": {
+    "lat": 50.866,
+    "lon": 4.318
+  },
+  "play": "https://ketje-rider.be/",
+  "links": [
+    {
+      "title": "BRUZZ",
+      "url": "https://www.bruzz.be/actua/cultuurnieuws/online-game-loodst-je-met-humor-door-surrealistisch-brussels-verkeer-2026-12-28"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Olivier and Jean-François de Locht",
+      "url": "https://x.com/ol_dl"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Urban.brussels"
+  ],
+  "tags": [
+    "drive",
+    "fly",
+    "transit",
+    "multiplayer",
+    "missions"
+  ]
+}

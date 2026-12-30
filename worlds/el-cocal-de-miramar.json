@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "el-cocal-de-miramar",
+  "checked": "2026-12-30",
+  "name": "El Cocàl de Miramar",
+  "place": "Miramare, Trieste",
+  "country": [
+    "IT"
+  ],
+  "kind": "site",
+  "summary": "Be a gull: fly over the park and castle of Miramare, steal sandwiches and fight the bora wind. In Italian",
+  "center": {
+    "lat": 45.7025,
+    "lon": 13.7125
+  },
+  "play": "https://elcocaldemiramar.it/",
+  "links": [
+    {
+      "title": "NordEst News",
+      "url": "https://www.nordestnews.it/2026/11/18/il-gabbiano-di-miramare-fa-3-500-voli-in-quattro-giorni-e-nella-settimana-di-gta-6-arriva-ciapa-la-6/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Federico Vitiello",
+      "url": "https://fedev.it/"
+    }
+  ],
+  "tags": [
+    "fly",
+    "missions"
+  ]
+}

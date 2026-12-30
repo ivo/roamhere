@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-pontevedra",
+  "checked": "2026-12-30",
+  "name": "GTA Pontevedra",
+  "place": "Pontevedra",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Walk and drive through the old town at real size and follow missions with local characters. In Spanish",
+  "center": {
+    "lat": 42.431,
+    "lon": -8.6444
+  },
+  "play": "https://gtapontevedra.com/",
+  "links": [
+    {
+      "title": "El Español",
+      "url": "https://www.elespanol.com/treintayseis/vivir/20261226/pontevedra-propio-gta-puede-jugar-gratis-navegador/1003744507721_0.html"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nai que che fixo"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Catastro",
+    "IGN"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

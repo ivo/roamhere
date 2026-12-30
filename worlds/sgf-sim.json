@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "sgf-sim",
+  "checked": "2026-12-30",
+  "name": "SGF Sim",
+  "place": "Springfield, Missouri",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "Drive or walk through a snowy downtown, go into local bars and hear bands from the city on the radio",
+  "center": {
+    "lat": 37.209,
+    "lon": -93.2923
+  },
+  "play": "https://sgfsim.com/",
+  "links": [
+    {
+      "title": "KY3",
+      "url": "https://www.ky3.com/2026/11/27/ozarks-life-new-video-game-set-downtown-springfield/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Cory King"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

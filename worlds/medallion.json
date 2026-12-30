@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "medallion",
+  "checked": "2026-12-30",
+  "name": "Medallion",
+  "place": "New York",
+  "country": [
+    "US"
+  ],
+  "kind": "district",
+  "summary": "A shift in a yellow cab in Midtown. Pick up people at the kerb, follow the phone and earn your tips",
+  "center": {
+    "lat": 40.756,
+    "lon": -73.986
+  },
+  "play": "https://patch.gg/play/earlpappi/medallion",
+  "links": [
+    {
+      "title": "The maker's page",
+      "url": "https://patch.gg/games/earlpappi/medallion"
+    }
+  ],
+  "makers": [
+    {
+      "name": "earlpappi"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

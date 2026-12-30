@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "sun-moon-lake",
+  "checked": "2026-12-30",
+  "name": "Sun Moon Lake",
+  "place": "Yuchi, Nantou",
+  "country": [
+    "TW"
+  ],
+  "kind": "region",
+  "summary": "Walk along the piers, go fishing, take the ferry or drive around the lake, alone or with friends",
+  "center": {
+    "lat": 23.865,
+    "lon": 120.9115
+  },
+  "play": "https://lake.ryo.lu/",
+  "links": [
+    {
+      "title": "Ryo Lu on X",
+      "url": "https://x.com/ryolu_/status/2131953317786083708"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ryo Lu",
+      "url": "https://x.com/ryolu_"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "multiplayer"
+  ]
+}

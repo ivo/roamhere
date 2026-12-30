@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-tielle-auto-sete",
+  "checked": "2026-12-30",
+  "name": "Grand Tielle Auto Sète",
+  "place": "Sète",
+  "country": [
+    "FR"
+  ],
+  "kind": "city",
+  "summary": "Deliver tielles, the local octopus pies, by car along the canals before time runs out. In French",
+  "center": {
+    "lat": 43.4028,
+    "lon": 3.6967
+  },
+  "play": "https://platformed.studio/gaming/grandtielleauto_sete/",
+  "links": [
+    {
+      "title": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/herault/sete/insolite-recuperer-et-livrer-les-tielles-le-plus-rapidement-possible-sete-devient-le-decor-d-un-jeu-video-parodiant-gta-3451638.html"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Benoît Lebreau",
+      "url": "https://platformed.studio/"
+    }
+  ],
+  "data": [
+    "IGN",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

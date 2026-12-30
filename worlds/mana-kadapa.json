@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "mana-kadapa",
+  "checked": "2026-12-30",
+  "name": "Mana Kadapa",
+  "place": "Kadapa",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Start at Syed Cycle Mart, deliver parcels and ride a bicycle through the streets. Signs in Telugu",
+  "center": {
+    "lat": 14.4753,
+    "lon": 78.821
+  },
+  "play": "https://patch.gg/play/syed2-solutions/mana-kadapa",
+  "links": [
+    {
+      "title": "The maker's page",
+      "url": "https://patch.gg/games/syed2-solutions/mana-kadapa"
+    }
+  ],
+  "makers": [
+    {
+      "name": "syed2-solutions"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Microsoft Building Footprints",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "missions"
+  ]
+}

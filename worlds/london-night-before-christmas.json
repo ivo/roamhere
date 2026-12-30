@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "london-night-before-christmas",
+  "checked": "2026-12-30",
+  "name": "London, the Night Before Christmas",
+  "place": "London",
+  "country": [
+    "GB"
+  ],
+  "kind": "city",
+  "summary": "Walk through the snow in a London drawn in coloured pencil, then fly over the roofs with a snowman",
+  "center": {
+    "lat": 51.5055,
+    "lon": -0.0915
+  },
+  "play": "https://london-the-night-before-christmas.pages.dev/",
+  "links": [
+    {
+      "title": "Mat Groves on X",
+      "url": "https://x.com/Doormat23/status/2136121841953685657"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mat Groves",
+      "url": "https://x.com/Doormat23"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

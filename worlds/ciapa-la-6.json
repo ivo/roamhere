@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "ciapa-la-6",
+  "checked": "2026-12-30",
+  "name": "Ciapa la 6",
+  "place": "Trieste",
+  "country": [
+    "IT"
+  ],
+  "kind": "city",
+  "summary": "Walk along the Molo Audace in a Trieste that looks like an old poster. In Italian and the local dialect",
+  "center": {
+    "lat": 45.6515,
+    "lon": 13.7655
+  },
+  "play": "https://ciapala6.it/",
+  "links": [
+    {
+      "title": "Bora.La",
+      "url": "https://bora.la/2026/11/24/ciapa-la-6-videogioco-trieste/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Federico Vitiello",
+      "url": "https://fedev.it/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

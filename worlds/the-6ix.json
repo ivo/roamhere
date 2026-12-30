@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "the-6ix",
+  "checked": "2026-12-30",
+  "name": "The 6ix",
+  "place": "Toronto",
+  "country": [
+    "CA"
+  ],
+  "kind": "city",
+  "summary": "Drive or fly through downtown Toronto and deliver to the last ferry, alone or with others",
+  "center": {
+    "lat": 43.6426,
+    "lon": -79.3871
+  },
+  "play": "https://playthe6ix.com/",
+  "source": {
+    "url": "https://github.com/rami-maalouf/open-city-streets",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "The 6ix on GitHub",
+      "url": "https://github.com/rami-maalouf/open-city-streets"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rami Maalouf",
+      "url": "https://github.com/rami-maalouf"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "transit",
+    "multiplayer",
+    "missions"
+  ]
+}

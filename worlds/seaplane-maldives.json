@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "seaplane-maldives",
+  "checked": "2026-12-30",
+  "name": "3D Seaplane Maldives",
+  "place": "Maldives (whole country)",
+  "country": [
+    "MV"
+  ],
+  "kind": "country",
+  "summary": "Fly a Twin Otter from the cockpit over reefs and 21 atolls, with guests, as a medevac or just for fun",
+  "center": {
+    "lat": 4.1755,
+    "lon": 73.5093
+  },
+  "play": "https://patch.gg/play/siyamex/maldives-seaplane",
+  "links": [
+    {
+      "title": "The maker's page",
+      "url": "https://patch.gg/games/siyamex/maldives-seaplane"
+    }
+  ],
+  "makers": [
+    {
+      "name": "siyamex",
+      "url": "https://x.com/siyamex"
+    }
+  ],
+  "tags": [
+    "fly",
+    "missions"
+  ]
+}

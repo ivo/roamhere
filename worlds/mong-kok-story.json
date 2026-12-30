@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "mong-kok-story",
+  "checked": "2026-12-30",
+  "name": "旺角揸fit人 (Mong Kok)",
+  "place": "Hong Kong",
+  "country": [
+    "HK"
+  ],
+  "kind": "district",
+  "summary": "Walk Nathan Road between neon signs and red taxis in a crime story like a Hong Kong film. In Cantonese",
+  "center": {
+    "lat": 22.318,
+    "lon": 114.17
+  },
+  "play": "https://mongkok-story.vercel.app/",
+  "links": [
+    {
+      "title": "unwire.hk",
+      "url": "https://unwire.hk/2026/10/07/mongkok-gta-browser-game-real-streets/game-channel/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "morningwu.ai"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

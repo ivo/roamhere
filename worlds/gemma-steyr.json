@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "gemma-steyr",
+  "checked": "2026-12-30",
+  "name": "Gemma Steyr",
+  "place": "Steyr",
+  "country": [
+    "AT"
+  ],
+  "kind": "city",
+  "summary": "Cycle through the old town, ride the bus or fly as a kingfisher. Time and weather match the real Steyr",
+  "center": {
+    "lat": 48.039,
+    "lon": 14.419
+  },
+  "play": "https://gemmasteyr.at/",
+  "links": [
+    {
+      "title": "Heute",
+      "url": "https://www.heute.at/s/steyrer-macht-seine-ganze-heimatstadt-zum-gratis-spiel-120303297"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kevin Herzig"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "transit"
+  ]
+}

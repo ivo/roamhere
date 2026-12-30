@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "alves",
+  "checked": "2026-12-30",
+  "name": "Alves",
+  "place": "Alves, Moray",
+  "country": [
+    "GB"
+  ],
+  "kind": "region",
+  "summary": "Village life by the A96: walk, drive an old estate car and take jobs in Alves, Forres and Elgin",
+  "center": {
+    "lat": 57.644,
+    "lon": -3.455
+  },
+  "play": "https://www.alvesgame.com/",
+  "links": [
+    {
+      "title": "The Northern Scot",
+      "url": "https://www.northern-scot.co.uk/news/grand-theft-auto-nah-grand-theft-alves-moray-man-creat-450516/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ruaridh Martin",
+      "url": "https://www.instagram.com/rvaridh/"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

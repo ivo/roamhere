@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-around-austin",
+  "checked": "2026-12-30",
+  "name": "Ride Around Austin",
+  "place": "Austin",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Cycle up Congress Avenue towards the Capitol, find places on the way and look for the bats",
+  "center": {
+    "lat": 30.267,
+    "lon": -97.743
+  },
+  "play": "https://bike-around-austin.web.app/",
+  "links": [
+    {
+      "title": "Rishik on X",
+      "url": "https://x.com/rdotapps/status/2135905106256359855"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rishik",
+      "url": "https://x.com/rdotapps"
+    }
+  ],
+  "tags": [
+    "bike"
+  ]
+}

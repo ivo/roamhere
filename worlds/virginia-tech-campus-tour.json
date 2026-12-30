@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "virginia-tech-campus-tour",
+  "checked": "2026-12-30",
+  "name": "Virginia Tech Virtual Campus Tour",
+  "place": "Blacksburg",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Walk from the Drillfield to Lane Stadium in four seasons and find twelve landmarks",
+  "center": {
+    "lat": 37.2284,
+    "lon": -80.4234
+  },
+  "play": "https://patch.gg/play/yuanc/virginia-tech-virtual-campus-tour",
+  "source": {
+    "url": "https://github.com/chenyuan99/virginia-tech-virtual-campus-tour",
+    "licence": "MIT"
+  },
+  "links": [
+    {
+      "title": "Virginia Tech Virtual Campus Tour on GitHub",
+      "url": "https://github.com/chenyuan99/virginia-tech-virtual-campus-tour"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Yuan Chen",
+      "url": "https://github.com/chenyuan99"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk"
+  ]
+}

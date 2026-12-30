@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "mragowo-na-rowerze",
+  "checked": "2026-12-30",
+  "name": "Mrągowo na rowerze",
+  "place": "Mrągowo",
+  "country": [
+    "PL"
+  ],
+  "kind": "city",
+  "summary": "Cycle through golden autumn past the town hall and down to the pier, and collect 40 stories. In Polish",
+  "center": {
+    "lat": 53.864,
+    "lon": 21.305
+  },
+  "play": "https://mragowonarowerze.pl/",
+  "links": [
+    {
+      "title": "The town of Mrągowo",
+      "url": "https://www.mragowo.pl/aktualnosci/9891-mragowo-na-wirtualnym-rowerze-mieszkaniec-stworzyl-symulator-miasta-w-skali-1-1"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Maciej Łotysz",
+      "url": "https://numitor.pl/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "GUGiK"
+  ],
+  "tags": [
+    "bike"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "getea-sao-paulo",
+  "checked": "2026-12-30",
+  "name": "Gêteá São Paulo",
+  "place": "São Paulo",
+  "country": [
+    "BR"
+  ],
+  "kind": "city",
+  "summary": "18+. Start on Avenida Paulista, drive for a living, catch a bus or fly from Congonhas. In Portuguese",
+  "center": {
+    "lat": -23.5614,
+    "lon": -46.6559
+  },
+  "play": "https://getea.co/sp/",
+  "links": [
+    {
+      "title": "Hardware.com.br",
+      "url": "https://www.hardware.com.br/noticias/getea-sao-paulo-gta-brasileiro-gratis/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Emiliano Abad",
+      "url": "https://x.com/emilianoabad"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "missions"
+  ]
+}

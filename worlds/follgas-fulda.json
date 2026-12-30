@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "follgas-fulda",
+  "checked": "2026-12-30",
+  "name": "Follgas",
+  "place": "Fulda",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "A winter afternoon by the cathedral. Throw snowballs, drive, race or take a balloon. In German",
+  "center": {
+    "lat": 50.5535,
+    "lon": 9.6718
+  },
+  "play": "https://fuldarhoen.de/follgas",
+  "links": [
+    {
+      "title": "Osthessen-News",
+      "url": "https://osthessen-news.de/n11805609/gta-auf-fuldaerisch-neues-browserspiel-macht-die-domstadt-unsicher.html"
+    }
+  ],
+  "makers": [
+    {
+      "name": "FuldaRhön",
+      "url": "https://fuldarhoen.de/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "missions"
+  ]
+}

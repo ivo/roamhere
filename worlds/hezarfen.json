@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "hezarfen",
+  "checked": "2026-12-30",
+  "name": "Hezarfen",
+  "place": "Istanbul",
+  "country": [
+    "TR"
+  ],
+  "kind": "city",
+  "summary": "Glide on homemade wings from Galata Tower across the Bosphorus, at dawn in the 1630s",
+  "center": {
+    "lat": 41.0256,
+    "lon": 28.9744
+  },
+  "play": "https://meticulai.com/games/hezarfen/",
+  "links": [
+    {
+      "title": "Meticulai on X",
+      "url": "https://x.com/MeticulAi/status/2120697695819940108"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Meticulai",
+      "url": "https://x.com/MeticulAi"
+    }
+  ],
+  "tags": [
+    "fly",
+    "history"
+  ]
+}

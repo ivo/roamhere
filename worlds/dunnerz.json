@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "dunnerz",
+  "checked": "2026-12-30",
+  "name": "Dunnerz: The Game",
+  "place": "Dunedin",
+  "country": [
+    "NZ"
+  ],
+  "kind": "district",
+  "summary": "Student life in North Dunedin: move into a flat, find the party, kayak the flooded Leith. Has a shop",
+  "center": {
+    "lat": -45.864,
+    "lon": 170.514
+  },
+  "play": "https://www.dunnerz.com/",
+  "links": [
+    {
+      "title": "Otago Daily Times",
+      "url": "https://www.odt.co.nz/news/dunedin/grand-theft-dunnerz-graduate-recreates-north-dunedin-in-video-game-tbu1sz2d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Cam Brewitt"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "LINZ"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "missions"
+  ]
+}

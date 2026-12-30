@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "rijles-gta-rijswijk",
+  "checked": "2026-12-30",
+  "name": "Rijles GTA Rijswijk",
+  "place": "Rijswijk",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Take a driving test on the real roads of Rijswijk, then steal cars and shoot, as a joke. In Dutch",
+  "center": {
+    "lat": 52.036,
+    "lon": 4.325
+  },
+  "play": "https://gta.theorio.nl/",
+  "links": [
+    {
+      "title": "Omroep West",
+      "url": "https://www.omroepwest.nl/economie/5175873/van-rijles-naar-chaos-twee-jonge-makers-bouwen-hun-eigen-gta"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Theorio",
+      "url": "https://gta.theorio.nl/"
+    }
+  ],
+  "ads": "The game promotes Theorio, the makers’ own app for the theory test",
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "missions"
+  ]
+}

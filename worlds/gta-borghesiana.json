@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-borghesiana",
+  "checked": "2026-12-30",
+  "name": "GTA Borghesiana",
+  "place": "Rome",
+  "country": [
+    "IT"
+  ],
+  "kind": "district",
+  "summary": "September 2014, first day of school. Walk or cycle through a suburb of Rome and follow the story. In Italian",
+  "center": {
+    "lat": 41.866,
+    "lon": 12.686
+  },
+  "play": "https://gta-borghesiana.vercel.app/",
+  "links": [
+    {
+      "title": "Ivan Mosetti on Substack",
+      "url": "https://ivanmosetti.substack.com/p/come-ho-creato-gta-borghesiana-con"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ivan Mosetti",
+      "url": "https://ivanmosetti.substack.com/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "missions"
+  ]
+}

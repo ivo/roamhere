@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "tiny-wien",
+  "checked": "2026-12-30",
+  "name": "Tiny Wien",
+  "place": "Vienna",
+  "country": [
+    "AT"
+  ],
+  "kind": "city",
+  "summary": "Fly over the roofs as a pigeon, meet other pigeons, or follow the trams on a map with live departures",
+  "center": {
+    "lat": 48.2108,
+    "lon": 16.3574
+  },
+  "play": "https://tinyvienna.at/",
+  "links": [
+    {
+      "title": "VIENNA.AT",
+      "url": "https://www.vienna.at/als-taube-ueber-wien-fliegen-wiener-begeistert-mit-kostenlosem-online-spiel/11698256"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Max G"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Stadt Wien"
+  ],
+  "tags": [
+    "fly",
+    "transit",
+    "multiplayer"
+  ]
+}

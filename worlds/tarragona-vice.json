@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "tarragona-vice",
+  "checked": "2026-12-30",
+  "name": "Tarragona Vice",
+  "place": "Tarragona",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Walk, drive or cycle from the old town to the sea and take small jobs. In Catalan and Spanish",
+  "center": {
+    "lat": 41.1172,
+    "lon": 1.2546
+  },
+  "play": "https://tarragonavice.com/",
+  "links": [
+    {
+      "title": "Diari Més",
+      "url": "https://www.diarimes.com/es/tarragona/261224/gta-tarragona-realidad-asi-tarragona-vice-videojuego-creado-ia_248345.html"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Tarragona Vice",
+      "url": "https://www.instagram.com/tarragonavice"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "missions"
+  ]
+}
