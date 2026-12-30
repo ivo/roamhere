@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "gta-hangzhou",
+  "checked": "2026-12-30",
+  "name": "GTA Hangzhou",
+  "place": "Hangzhou",
+  "country": [
+    "CN"
+  ],
+  "kind": "city",
+  "summary": "Fly over West Lake, row a boat, drive through the city and collect ten famous views. In Chinese",
+  "center": {
+    "lat": 30.249,
+    "lon": 120.155
+  },
+  "play": "https://gta-hangzhou-v022.vercel.app/",
+  "links": [
+    {
+      "title": "Kin on X",
+      "url": "https://x.com/KinGao476942/status/2138096134321275330"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kin",
+      "url": "https://x.com/KinGao476942"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "fly",
+    "walk",
+    "drive",
+    "boat",
+    "missions"
+  ]
+}
