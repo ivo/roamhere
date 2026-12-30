@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "izmir",
+  "checked": "2026-12-30",
+  "name": "İzmir",
+  "place": "İzmir",
+  "country": [
+    "TR"
+  ],
+  "kind": "city",
+  "summary": "Start at the clock tower on Konak Square, then walk or drive along the seafront and meet other players",
+  "center": {
+    "lat": 38.4189,
+    "lon": 27.1287
+  },
+  "play": "https://izmir.kaanyagci.com/",
+  "links": [
+    {
+      "title": "Kaan Yagci on X",
+      "url": "https://x.com/yagcidev/status/2138207120277541186"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kaan Yagci",
+      "url": "https://x.com/yagcidev"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "multiplayer"
+  ]
+}

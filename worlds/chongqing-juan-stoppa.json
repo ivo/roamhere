@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "chongqing-juan-stoppa",
+  "checked": "2026-12-30",
+  "name": "Chongqing",
+  "place": "Chongqing",
+  "country": [
+    "CN"
+  ],
+  "kind": "city",
+  "summary": "Take the tour, stop it anywhere and walk on by yourself, by day or by night, with sounds recorded on site",
+  "center": {
+    "lat": 29.5628,
+    "lon": 106.5802
+  },
+  "play": "https://jstoppa.com/chongqing",
+  "links": [
+    {
+      "title": "Juan Stoppa on X",
+      "url": "https://x.com/juanstoppa/status/2137927119439011902"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Juan Stoppa",
+      "url": "https://x.com/juanstoppa"
+    }
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}
