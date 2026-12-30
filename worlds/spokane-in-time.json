@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "spokane-in-time",
+  "checked": "2026-12-30",
+  "name": "Spokane in Time",
+  "place": "Spokane",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Fly along the river and through Expo ’74, then switch between six years from 1870 to today",
+  "center": {
+    "lat": 47.6621,
+    "lon": -117.4197
+  },
+  "play": "https://spokaneintime.com/",
+  "links": [
+    {
+      "title": "Paul Takisaki on X",
+      "url": "https://x.com/PaulTakisaki/status/2138109731084578843"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Paul Takisaki",
+      "url": "https://x.com/PaulTakisaki"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "fly",
+    "history"
+  ]
+}

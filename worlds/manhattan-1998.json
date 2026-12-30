@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "manhattan-1998",
+  "checked": "2026-12-30",
+  "name": "Manhattan, 1998",
+  "place": "New York",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Walk the island on 16 September 1998, go inside the Twin Towers and visit the street festival in Little Italy",
+  "center": {
+    "lat": 40.7115,
+    "lon": -74.0125
+  },
+  "play": "https://manhattan.davidpakarklis.com/",
+  "links": [
+    {
+      "title": "David Pakarklis on X",
+      "url": "https://x.com/david_pakarklis/status/2138028294633402579"
+    }
+  ],
+  "makers": [
+    {
+      "name": "David Pakarklis",
+      "url": "https://x.com/david_pakarklis"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "history"
+  ]
+}

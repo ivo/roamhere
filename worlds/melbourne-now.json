@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "melbourne-now",
+  "checked": "2026-12-30",
+  "name": "Melbourne Now",
+  "place": "Melbourne",
+  "country": [
+    "AU"
+  ],
+  "kind": "city",
+  "summary": "Walk the streets while every tram, train and bus passes where it is right now, or ride in the driver’s cab",
+  "center": {
+    "lat": -37.8183,
+    "lon": 144.9671
+  },
+  "play": "https://melb.now/",
+  "links": [
+    {
+      "title": "Show HN on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51099219"
+    },
+    {
+      "title": "Melbourne Now on GitHub",
+      "url": "https://github.com/imshuhao/melb.now"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Shuhao Dong",
+      "url": "https://github.com/imshuhao"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "transit"
+  ]
+}

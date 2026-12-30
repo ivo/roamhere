@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "voo-lisboa",
+  "checked": "2026-12-30",
+  "name": "Lisboa",
+  "place": "Lisbon",
+  "country": [
+    "PT"
+  ],
+  "kind": "city",
+  "summary": "Fly over the Tagus as a seagull, then land and waddle along the pavements of Estrela and Campo de Ourique",
+  "center": {
+    "lat": 38.7139,
+    "lon": -9.1605
+  },
+  "play": "https://voo-lisboa.pages.dev/",
+  "links": [
+    {
+      "title": "Jorge on X",
+      "url": "https://x.com/jmiehau/status/2138187801703411808"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jorge",
+      "url": "https://x.com/jmiehau"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "DGT"
+  ],
+  "tags": [
+    "fly",
+    "walk",
+    "transit"
+  ]
+}

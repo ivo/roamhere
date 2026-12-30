@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "iu-simulator",
+  "checked": "2026-12-30",
+  "name": "IU Simulator",
+  "place": "Bloomington",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Walk, skate, bike, drive or fly a jetpack across Indiana University, in any season and any weather",
+  "center": {
+    "lat": 39.1669,
+    "lon": -86.5264
+  },
+  "play": "https://iubsimulator.com/",
+  "links": [
+    {
+      "title": "Rishabh Karnawat on X",
+      "url": "https://x.com/rishabhkio/status/2138075246913892571"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rishabh Karnawat",
+      "url": "https://x.com/rishabhkio"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Indiana Geographic Information Office"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "fly",
+    "missions"
+  ]
+}

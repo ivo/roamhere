@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "iwaki-in-those-days",
+  "checked": "2026-12-30",
+  "name": "Iwaki in Those Days",
+  "place": "Iwaki",
+  "country": [
+    "JP"
+  ],
+  "kind": "district",
+  "summary": "Step into an old photo and walk the scramble crossing outside Iwaki Station as it was around 2000",
+  "center": {
+    "lat": 37.0572,
+    "lon": 140.8925
+  },
+  "play": "https://iwaki-in-those-days.pages.dev/",
+  "links": [
+    {
+      "title": "コジマユウキ on X",
+      "url": "https://x.com/kojimayuuki/status/2138094826897957120"
+    }
+  ],
+  "makers": [
+    {
+      "name": "コジマユウキ",
+      "url": "https://x.com/kojimayuuki"
+    }
+  ],
+  "data": [
+    "PLATEAU",
+    "Geospatial Information Authority of Japan"
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}
