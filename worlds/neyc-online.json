@@ -1,0 +1,32 @@
+{
+  "roamhere": "0.1",
+  "id": "neyc-online",
+  "checked": "2026-12-30",
+  "name": "NEYC Online",
+  "place": "Shenyang",
+  "country": [
+    "CN"
+  ],
+  "kind": "campus",
+  "summary": "Walk through the gate of Northeast Yucai School and past its sports ground in autumn. In Chinese",
+  "center": {
+    "lat": 41.7079,
+    "lon": 123.4302
+  },
+  "play": "https://neyc.pages.dev/",
+  "links": [
+    {
+      "title": "NEYC Online on GitHub",
+      "url": "https://github.com/windlandneko/neyc-online"
+    }
+  ],
+  "makers": [
+    {
+      "name": "windlandneko",
+      "url": "https://github.com/windlandneko"
+    }
+  ],
+  "tags": [
+    "walk"
+  ]
+}

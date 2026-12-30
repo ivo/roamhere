@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "bear-peak",
+  "checked": "2026-12-30",
+  "name": "Bear Peak",
+  "place": "Boulder",
+  "country": [
+    "US"
+  ],
+  "kind": "region",
+  "summary": "Fly from Bear Peak as a red-tailed hawk, then land for a walk on the trails or down Pearl Street",
+  "center": {
+    "lat": 40.0176,
+    "lon": -105.2797
+  },
+  "play": "https://ziling.ai/bear-peak",
+  "links": [
+    {
+      "title": "Ziling Zhang on X",
+      "url": "https://x.com/ZilingZhang/status/2137288897130618914"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ziling Zhang",
+      "url": "https://x.com/ZilingZhang"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "City of Boulder",
+    "USGS 3DEP",
+    "USDA NAIP"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

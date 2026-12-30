@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "fly-over-hyderabad",
+  "checked": "2026-12-30",
+  "name": "Fly over Hyderabad",
+  "place": "Hyderabad",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Glide over Charminar as a paper plane, then ride a motorbike, cycle or walk through the streets below",
+  "center": {
+    "lat": 17.3616,
+    "lon": 78.4747
+  },
+  "play": "https://hyd.siddhardha.dev/",
+  "links": [
+    {
+      "title": "Siddhardha on X",
+      "url": "https://x.com/hi_siddhardha/status/2136747757042126888"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Siddhardha",
+      "url": "https://x.com/hi_siddhardha"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings"
+  ],
+  "tags": [
+    "fly",
+    "drive",
+    "bike",
+    "walk"
+  ]
+}

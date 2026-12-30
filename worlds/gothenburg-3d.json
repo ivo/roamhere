@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "gothenburg-3d",
+  "checked": "2026-12-30",
+  "name": "Gothenburg 3D",
+  "place": "Gothenburg",
+  "country": [
+    "SE"
+  ],
+  "kind": "city",
+  "summary": "Look over the city, choose a street and land there on foot or on a bike. New details appear every day",
+  "center": {
+    "lat": 57.7072,
+    "lon": 11.9668
+  },
+  "play": "https://vadimperetok.in/gothenburg-3d/",
+  "source": {
+    "url": "https://github.com/vadi2/gothenburg-3d",
+    "licence": "GPL-3.0"
+  },
+  "links": [
+    {
+      "title": "Gothenburg 3D on GitHub",
+      "url": "https://github.com/vadi2/gothenburg-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Vadim Peretokin",
+      "url": "https://github.com/vadi2"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}
