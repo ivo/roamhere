@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "caracas-1772-1946",
+  "checked": "2026-12-30",
+  "name": "Caracas, 1772 to 1946",
+  "place": "Caracas",
+  "country": [
+    "VE"
+  ],
+  "kind": "city",
+  "summary": "Pick a year between 1772 and 1946, then walk, fly or drive through the Caracas of that time. In Spanish",
+  "center": {
+    "lat": 10.5061,
+    "lon": -66.9146
+  },
+  "play": "https://caracas.city/",
+  "source": {
+    "url": "https://github.com/grunch/caracas",
+    "licence": "AGPL-3.0"
+  },
+  "links": [
+    {
+      "title": "Caracas on GitHub",
+      "url": "https://github.com/grunch/caracas"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Francisco Calderón",
+      "url": "https://github.com/grunch"
+    }
+  ],
+  "data": [
+    "Historical maps from 1772 to 1946",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "history"
+  ]
+}

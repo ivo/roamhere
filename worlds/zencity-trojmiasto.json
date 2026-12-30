@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "zencity-trojmiasto",
+  "checked": "2026-12-30",
+  "name": "ZenCity Trójmiasto",
+  "place": "Gdańsk, Sopot and Gdynia",
+  "country": [
+    "PL"
+  ],
+  "kind": "region",
+  "summary": "Drive cars, trams, trains, boats and planes, go on foot, or ride inside the trams that are running right now",
+  "center": {
+    "lat": 54.3547,
+    "lon": 18.6465
+  },
+  "play": "https://zct.zendigital.pl/",
+  "links": [
+    {
+      "title": "Sent in on GitHub",
+      "url": "https://github.com/ivo/roamhere/issues/32"
+    }
+  ],
+  "makers": [
+    {
+      "name": "ZenDigital",
+      "url": "https://zendigital.pl/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "GUGiK"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "boat",
+    "transit",
+    "multiplayer"
+  ]
+}
