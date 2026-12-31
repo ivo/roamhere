@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "kashi-yatra",
+  "checked": "2026-12-31",
+  "name": "Kashi Yatra",
+  "place": "Varanasi",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Wander from the ghats into the bazaar, ride or row, and stay for the evening aarti. In six languages",
+  "center": {
+    "lat": 25.3067,
+    "lon": 83.0107
+  },
+  "play": "https://kashi.ammoflix.com/",
+  "links": [
+    {
+      "title": "Ammo Flix Studios",
+      "url": "https://ammoflix.com/en/kashi-yatra/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ammo Flix Studios",
+      "url": "https://ammoflix.com/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "missions",
+    "multiplayer"
+  ]
+}

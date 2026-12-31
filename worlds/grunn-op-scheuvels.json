@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "grunn-op-scheuvels",
+  "checked": "2026-12-31",
+  "name": "Grunn op scheuvels",
+  "place": "Groningen",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Skate the frozen canals of Groningen, walk through the snow or take a bike, and hear the stories of the old city",
+  "center": {
+    "lat": 53.2168,
+    "lon": 6.5595
+  },
+  "play": "https://scheuvels.grunn.cc/",
+  "links": [
+    {
+      "title": "Grunn op scheuvels on GitHub",
+      "url": "https://github.com/Luuk-Ros/grunn-op-scheuvels"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Luuk Ros",
+      "url": "https://github.com/Luuk-Ros"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude",
+  "source": {
+    "url": "https://github.com/Luuk-Ros/grunn-op-scheuvels",
+    "licence": "MIT"
+  },
+  "data": [
+    "3DBAG",
+    "Gemeente Groningen"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

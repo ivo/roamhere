@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "porta-nigra-drive",
+  "checked": "2026-12-31",
+  "name": "Porta Nigra Drive",
+  "place": "Trier",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "Drive through the Roman gate, past the cathedral and over the Mosel, and find the parking space at the maker's home",
+  "center": {
+    "lat": 49.7596,
+    "lon": 6.6439
+  },
+  "play": "https://aryamangodara.github.io/porta-nigra-driving-simulator/",
+  "links": [
+    {
+      "title": "Aryaman Godara on X",
+      "url": "https://x.com/GodaraAryaman/status/2138302826254377119"
+    },
+    {
+      "title": "Porta Nigra Drive on GitHub",
+      "url": "https://github.com/aryamangodara/porta-nigra-driving-simulator"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Aryaman Godara",
+      "url": "https://github.com/aryamangodara"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

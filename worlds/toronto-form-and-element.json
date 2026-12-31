@@ -1,14 +1,14 @@
 {
   "roamhere": "0.1",
   "id": "toronto-form-and-element",
-  "checked": "2026-12-24",
+  "checked": "2026-12-31",
   "name": "Toronto",
   "place": "Toronto",
   "country": [
     "CA"
   ],
   "kind": "city",
-  "summary": "Pick a corner on the map of Toronto and walk from there, by day or by night",
+  "summary": "43 km² of Toronto on foot or in the air, with a subway, all seasons and rush hour on the Don Valley Parkway",
   "center": {
     "lat": 43.6525,
     "lon": -79.3835
@@ -18,6 +18,10 @@
     {
       "title": "Houssam Haidar on X",
       "url": "https://x.com/thirdchillest/status/2135951205000188234"
+    },
+    {
+      "title": "Toronto Simulator on GitHub",
+      "url": "https://github.com/hhaidar/toronto-simulator"
     }
   ],
   "makers": [
@@ -27,6 +31,7 @@
     }
   ],
   "ai": "Claude Opus 5.6",
+  "engine": "PlayCanvas",
   "data": [
     "OpenStreetMap",
     "City of Toronto Open Data",
@@ -34,6 +39,8 @@
     "Copernicus Sentinel"
   ],
   "tags": [
-    "walk"
+    "walk",
+    "drive",
+    "fly"
   ]
 }

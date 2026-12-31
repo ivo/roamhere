@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "bike-cmb",
+  "checked": "2026-12-31",
+  "name": "Bike CMB",
+  "place": "Colombo",
+  "country": [
+    "LK"
+  ],
+  "kind": "city",
+  "summary": "Ride an old black bicycle along the sea at Galle Face, then through Fort and Pettah. Small finds wait on the way",
+  "center": {
+    "lat": 6.9271,
+    "lon": 79.843
+  },
+  "play": "https://bikecmb.app/",
+  "links": [
+    {
+      "title": "Bike CMB on itch.io",
+      "url": "https://cha7ura.itch.io/bike-cmb"
+    }
+  ],
+  "makers": [
+    {
+      "name": "cha7ura",
+      "url": "https://github.com/cha7ura"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Meta and WRI canopy heights"
+  ],
+  "tags": [
+    "bike",
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "ghumgham",
+  "checked": "2026-12-31",
+  "name": "Ghumgham",
+  "place": "Nepal (whole country)",
+  "country": [
+    "NP"
+  ],
+  "kind": "country",
+  "summary": "From the plains to Everest by car, on horseback or on foot. Start in Kathmandu, at a temple or on a high trail",
+  "center": {
+    "lat": 28.39,
+    "lon": 84.12
+  },
+  "play": "https://biplowghimire.dev/visitnepal/play/",
+  "links": [
+    {
+      "title": "The places in the game",
+      "url": "https://biplowghimire.dev/visitnepal/"
+    },
+    {
+      "title": "Biplow Ghimire on X",
+      "url": "https://x.com/ghimibip/status/2138469874267746458"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Biplow Ghimire",
+      "url": "https://x.com/ghimibip"
+    }
+  ],
+  "ai": "Claude Opus",
+  "data": [
+    "OpenStreetMap",
+    "Terrain Tiles on AWS"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "missions"
+  ]
+}
