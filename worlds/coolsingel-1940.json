@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "coolsingel-1940",
+  "checked": "2026-12-31",
+  "name": "Coolsingel, spring 1940",
+  "place": "Coolsingel, Rotterdam",
+  "country": [
+    "NL"
+  ],
+  "kind": "district",
+  "summary": "Walk or fly along the main street of Rotterdam as it was just before the bombs fell. In Dutch",
+  "center": {
+    "lat": 51.9219,
+    "lon": 4.4793
+  },
+  "play": "https://coolsingel1940.pages.dev",
+  "links": [
+    {
+      "title": "maxim on X",
+      "url": "https://x.com/maximaidev/status/2138635793992389007"
+    }
+  ],
+  "makers": [
+    {
+      "name": "maxim",
+      "url": "https://x.com/maximaidev"
+    }
+  ],
+  "ai": "Opus 5.6, Astra",
+  "tags": [
+    "walk",
+    "fly",
+    "history"
+  ]
+}
