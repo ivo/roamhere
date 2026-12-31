@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "nepal-reverie",
+  "checked": "2026-12-31",
+  "name": "Nepal Reverie",
+  "place": "Phewa Lake, Pokhara",
+  "country": [
+    "NP"
+  ],
+  "kind": "site",
+  "summary": "Paddle a kayak across Phewa Lake below the Annapurna range, take photos, go fishing or rest at the camp",
+  "center": {
+    "lat": 28.2125,
+    "lon": 83.947
+  },
+  "play": "https://nepal-reverie.xenomass.chatgpt.site/play/index.html",
+  "links": [
+    {
+      "title": "Anon Branon on X",
+      "url": "https://x.com/kappathet/status/2138316351244779578"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Anon Branon",
+      "url": "https://x.com/kappathet"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Copernicus"
+  ],
+  "tags": [
+    "boat",
+    "walk"
+  ]
+}
