@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "barcelona-simulator",
+  "checked": "2026-12-31",
+  "name": "Barcelona Simulator",
+  "place": "Barcelona",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Walk among trams, bikes and pigeons from the finished tower of the Sagrada Família to the beach, or take any vehicle",
+  "center": {
+    "lat": 41.3911,
+    "lon": 2.1806
+  },
+  "play": "https://www.barcelonasimulator.com/",
+  "links": [
+    {
+      "title": "The maker's page",
+      "url": "https://www.barcelonasimulator.com/en/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "@sergiii_7531",
+      "url": "https://x.com/sergiii_7531"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "ICGC",
+    "IGN"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike"
+  ]
+}
