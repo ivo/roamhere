@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "lux-city",
+  "checked": "2026-12-31",
+  "name": "Lux City",
+  "place": "Luxembourg City",
+  "country": [
+    "LU"
+  ],
+  "kind": "city",
+  "summary": "Walk, cycle, paddle or fly through all 24 quarters, with the real weather and live trams and trains",
+  "center": {
+    "lat": 49.6106,
+    "lon": 6.1303
+  },
+  "play": "https://luxcity.lu/?lang=en",
+  "links": [
+    {
+      "title": "Lux City website",
+      "url": "https://visit.luxcity.lu"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Alexandre Marquet",
+      "url": "https://visit.luxcity.lu"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "ACT Luxembourg"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "fly",
+    "boat",
+    "transit"
+  ]
+}
