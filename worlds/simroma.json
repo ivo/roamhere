@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "simroma",
+  "checked": "2026-12-31",
+  "name": "SimRoma",
+  "place": "Rome",
+  "country": [
+    "IT"
+  ],
+  "kind": "city",
+  "summary": "Ride a bike through today’s Rome, from St Peter’s to the Colosseum and out to the Appian Way, or go on foot, by scooter or by car",
+  "center": {
+    "lat": 41.9,
+    "lon": 12.48
+  },
+  "play": "https://simroma.com/",
+  "links": [
+    {
+      "title": "Annamo on GitHub",
+      "url": "https://github.com/theletterf/annamo"
+    }
+  ],
+  "makers": [
+    {
+      "name": "theletterf",
+      "url": "https://github.com/theletterf"
+    }
+  ],
+  "engine": "three.js",
+  "source": {
+    "url": "https://github.com/theletterf/annamo",
+    "licence": "MIT"
+  },
+  "data": [
+    "Regione Lazio",
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "bike",
+    "walk",
+    "drive"
+  ]
+}

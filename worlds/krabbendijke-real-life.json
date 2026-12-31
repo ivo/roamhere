@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "krabbendijke-real-life",
+  "checked": "2026-12-31",
+  "name": "Krabbendijke Real Life",
+  "place": "Krabbendijke",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Walk or drive through the maker’s home village in Zeeland, built house by house from aerial photos, or fly over it with a drone",
+  "center": {
+    "lat": 51.4308,
+    "lon": 4.1125
+  },
+  "play": "https://krabbendijke.rviwaarden.me/",
+  "links": [
+    {
+      "title": "Salt on X",
+      "url": "https://x.com/saltenator/status/2136147079458070826"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Salt",
+      "url": "https://x.com/saltenator"
+    }
+  ],
+  "ai": "Claude Opus",
+  "data": [
+    "Kadaster",
+    "PDOK"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}
