@@ -1,14 +1,14 @@
 {
   "roamhere": "0.1",
   "id": "ride-around-ahmedabad",
-  "checked": "2026-12-25",
+  "checked": "2026-12-31",
   "name": "Ride Around Ahmedabad",
   "place": "Ahmedabad",
   "country": [
     "IN"
   ],
   "kind": "city",
-  "summary": "Walk the old city, drive a rickshaw, take a boat on the Sabarmati or ride the metro, at any time of day",
+  "summary": "Climb to a roof full of kites, walk the old city, drive a rickshaw, or take a boat or the metro, at any time of day",
   "center": {
     "lat": 23.0245,
     "lon": 72.585
