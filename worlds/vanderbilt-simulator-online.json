@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "vanderbilt-simulator-online",
+  "checked": "2026-12-31",
+  "name": "Vanderbilt Simulator",
+  "place": "Nashville",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Meet others on the Vanderbilt campus for football, disc golf and karts, or go downtown to Broadway",
+  "center": {
+    "lat": 36.1461,
+    "lon": -86.8035
+  },
+  "play": "https://vanderbiltsimulator.vercel.app/",
+  "links": [
+    {
+      "title": "The makers' page",
+      "url": "https://vanderbiltsimulator.vercel.app/contribute/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "@vincelin71 and friends",
+      "url": "https://x.com/vincelin71"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "USGS"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "multiplayer",
+    "missions"
+  ]
+}
