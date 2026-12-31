@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "getaway-in-sthlm",
+  "checked": "2026-12-31",
+  "name": "Getaway in Sthlm",
+  "place": "Stockholm",
+  "country": [
+    "SE"
+  ],
+  "kind": "city",
+  "summary": "A cousin, a padel hall and a hundred million in debt: escape the police across Stockholm, or just drive",
+  "center": {
+    "lat": 59.3251,
+    "lon": 18.0711
+  },
+  "play": "https://www.getawayinsthlm.com/",
+  "links": [
+    {
+      "title": "About the game",
+      "url": "https://theothers.se/getawayinsthlmbeta/about-game.html"
+    },
+    {
+      "title": "Nicklas Andersson on X",
+      "url": "https://x.com/Investeraren/status/2138611079835996243"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Klaus-Peter Beiersdorf",
+      "url": "https://theothers.se/"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

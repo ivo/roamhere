@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "mallorca-days",
+  "checked": "2026-12-31",
+  "name": "Mallorca Days",
+  "place": "Mallorca",
+  "country": [
+    "ES"
+  ],
+  "kind": "region",
+  "summary": "Drive an old convertible from Palma to the bends of Sa Calobra, take a boat, walk, or follow two stories",
+  "center": {
+    "lat": 39.62,
+    "lon": 2.95
+  },
+  "play": "https://game.mallorcaday.com/",
+  "links": [
+    {
+      "title": "highgaz on X",
+      "url": "https://x.com/highgaz/status/2138628857737441737"
+    }
+  ],
+  "makers": [
+    {
+      "name": "highgaz",
+      "url": "https://x.com/highgaz"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "EMODnet",
+    "Copernicus",
+    "CNIG"
+  ],
+  "ads": "The game belongs to a travel guide for Mallorca by the same maker",
+  "tags": [
+    "drive",
+    "walk",
+    "boat",
+    "missions"
+  ]
+}

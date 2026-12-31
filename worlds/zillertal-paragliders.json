@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "zillertal-paragliders",
+  "checked": "2026-12-31",
+  "name": "ZOOM Paragliders",
+  "place": "Zillertal",
+  "country": [
+    "AT"
+  ],
+  "kind": "region",
+  "summary": "Take off from real launch sites with a paraglider, alone or with others, find rising air or go to flight school",
+  "center": {
+    "lat": 47.33,
+    "lon": 11.87
+  },
+  "play": "https://zoom-simulator.vercel.app/",
+  "links": [
+    {
+      "title": "Tobias Lins on X",
+      "url": "https://x.com/tobiaslins/status/2138572832389124119"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Tobias Lins",
+      "url": "https://x.com/tobiaslins"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "basemap.at",
+    "GeoSphere Austria",
+    "Open Glider Network",
+    "OpenStreetMap",
+    "Copernicus"
+  ],
+  "ads": "The paraglider brand Zoom sponsors the game, with its name in the title and on banners",
+  "tags": [
+    "fly",
+    "multiplayer"
+  ]
+}
