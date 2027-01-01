@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "loderfieber",
+  "checked": "2027-01-01",
+  "name": "Loderfieber",
+  "place": "Fieberbrunn",
+  "country": [
+    "AT"
+  ],
+  "kind": "region",
+  "summary": "Ski freely down the real Wildseeloder from the summit, jump its cliffs, do tricks in the air and let the judges score your run",
+  "center": {
+    "lat": 47.4319,
+    "lon": 12.5314
+  },
+  "play": "https://loderfieber.dlhck.com/",
+  "links": [
+    {
+      "title": "David Höck on X",
+      "url": "https://x.com/dlhck_/status/2138656995666530477"
+    }
+  ],
+  "makers": [
+    {
+      "name": "David Höck",
+      "url": "https://x.com/dlhck_"
+    }
+  ],
+  "data": [
+    "Land Tirol",
+    "OpenStreetMap"
+  ]
+}
