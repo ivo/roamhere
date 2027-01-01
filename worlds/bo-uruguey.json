@@ -1,0 +1,46 @@
+{
+  "roamhere": "0.1",
+  "id": "bo-uruguey",
+  "checked": "2027-01-01",
+  "name": "BO! Uruguey",
+  "place": "Villa Soriano",
+  "country": [
+    "UY"
+  ],
+  "kind": "region",
+  "summary": "18+. Two river towns in Uruguay: stroll down the pier at sunset, drive an old Indio or take a boat. In Spanish",
+  "center": {
+    "lat": -33.3985,
+    "lon": -58.3215
+  },
+  "play": "https://bo.vberois.com/",
+  "links": [
+    {
+      "title": "Just for fun, by Valentina Berois",
+      "url": "https://vberois.com/just-for-fun/"
+    },
+    {
+      "title": "Montevideo Portal",
+      "url": "https://www.montevideo.com.uy/18-capitales/Una-uruguaya-en-Alemania-desarrolla-un-GTA-ambientado-en-Mercedes-y-Villa-Soriano-uc986572"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Valentina Berois",
+      "url": "https://vberois.com/"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "IDE Uruguay"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "history"
+  ]
+}

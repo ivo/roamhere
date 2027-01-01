@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "gtx-getxo",
+  "checked": "2027-01-01",
+  "name": "GTX Getxo",
+  "place": "Getxo",
+  "country": [
+    "ES"
+  ],
+  "kind": "city",
+  "summary": "Walk your dog under the hanging ferry of Bizkaia, or drive on to Bilbao. You can play as a guest",
+  "center": {
+    "lat": 43.3232,
+    "lon": -3.0169
+  },
+  "play": "https://gtx.aitor.global/",
+  "links": [
+    {
+      "title": "GTX Getxo",
+      "url": "https://gtx.aitor.global/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Aitor Aguirregabiria de la Sen",
+      "url": "https://gtx.aitor.global/"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "multiplayer"
+  ]
+}

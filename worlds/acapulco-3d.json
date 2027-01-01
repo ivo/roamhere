@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "acapulco-3d",
+  "checked": "2027-01-01",
+  "name": "Acapulco 3D",
+  "place": "Acapulco",
+  "country": [
+    "MX"
+  ],
+  "kind": "city",
+  "summary": "Drive a blue and white Beetle taxi along the bay, walk under the palm trees or fly out to La Quebrada",
+  "center": {
+    "lat": 16.861,
+    "lon": -99.872
+  },
+  "play": "https://acapulco.dev/?3d",
+  "links": [
+    {
+      "title": "Acapulco 3D",
+      "url": "https://acapulco.dev/?3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Luis Angel Gonzalez Gonzalez",
+      "url": "https://x.com/luexig"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

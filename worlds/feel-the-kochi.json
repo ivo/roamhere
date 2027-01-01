@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "feel-the-kochi",
+  "checked": "2027-01-01",
+  "name": "Feel the Kochi",
+  "place": "Kochi",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Five days before New Year the big Pappanji is missing. Look for him by scooter through the comic-style lanes of Fort Kochi",
+  "center": {
+    "lat": 9.9665,
+    "lon": 76.242
+  },
+  "play": "https://feelthekochi.com",
+  "links": [
+    {
+      "title": "Harish Kumar on X",
+      "url": "https://x.com/kochiboy30/status/2137491192317378704"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Harish Kumar",
+      "url": "https://x.com/kochiboy30"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

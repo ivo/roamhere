@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "b7-wuppertal",
+  "checked": "2027-01-01",
+  "name": "B7",
+  "place": "Wuppertal",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "A rainy night under the Schwebebahn: take an old city car along the B7, with working wipers, mirrors and courier jobs",
+  "center": {
+    "lat": 51.2563,
+    "lon": 7.144
+  },
+  "play": "https://b7.talfahrt.dev/",
+  "links": [
+    {
+      "title": "iTopnews (German)",
+      "url": "https://www.itopnews.de/2026/12/drei-tage-ki-jetzt-spielt-gta-vi-in-wuppertal/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jerome Ceric",
+      "url": "https://b7.talfahrt.dev/"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Geobasis NRW",
+    "basemap.de"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}
