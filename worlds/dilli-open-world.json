@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "dilli-open-world",
+  "checked": "2027-01-01",
+  "name": "दिल्ली (Dilli)",
+  "place": "Delhi",
+  "country": [
+    "IN"
+  ],
+  "kind": "district",
+  "summary": "Laps around Connaught Place, the Metro from Rajiv Chowk, shops to walk into and a story with guns and police",
+  "center": {
+    "lat": 28.6315,
+    "lon": 77.2167
+  },
+  "play": "https://raghav4.github.io/dilli-open-world/",
+  "links": [
+    {
+      "title": "Raghav on X",
+      "url": "https://x.com/rghvsh/status/2137810110999326863"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Raghav",
+      "url": "https://x.com/rghvsh"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/raghav4/dilli-open-world",
+    "licence": "MIT"
+  },
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "missions"
+  ]
+}

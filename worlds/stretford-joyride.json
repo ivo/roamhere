@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "stretford-joyride",
+  "checked": "2027-01-01",
+  "name": "Stretford Joyride",
+  "place": "Stretford, Manchester",
+  "country": [
+    "GB"
+  ],
+  "kind": "district",
+  "summary": "Get chased by the police past the brick terraces of Stretford, Chorlton and Trafford, by car, boat or plane",
+  "center": {
+    "lat": 53.4466,
+    "lon": -2.3086
+  },
+  "play": "https://stretfordjoyride.com/",
+  "links": [
+    {
+      "title": "James Lewis on X",
+      "url": "https://x.com/jameslewis/status/2138713084348989472"
+    }
+  ],
+  "makers": [
+    {
+      "name": "James Lewis",
+      "url": "https://x.com/jameslewis"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "boat"
+  ]
+}

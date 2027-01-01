@@ -1,0 +1,45 @@
+{
+  "roamhere": "0.1",
+  "id": "grand-theft-bolo",
+  "checked": "2027-01-01",
+  "name": "Grand Theft Bolo",
+  "place": "Bologna",
+  "country": [
+    "IT"
+  ],
+  "kind": "city",
+  "summary": "Walk across Piazza Maggiore, step into churches and shops, or take a car, bike or bus through all of Bologna",
+  "center": {
+    "lat": 44.4938,
+    "lon": 11.343
+  },
+  "play": "https://grandtheftbolo.archleo.net/",
+  "links": [
+    {
+      "title": "Bologna in 3D on GitHub",
+      "url": "https://github.com/leonardoman9/bologna-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "leonardoman9",
+      "url": "https://github.com/leonardoman9"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/leonardoman9/bologna-3d",
+    "licence": "no licence"
+  },
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Regione Emilia-Romagna"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "transit",
+    "missions"
+  ]
+}

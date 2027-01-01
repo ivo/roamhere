@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "canggu-ride",
+  "checked": "2027-01-01",
+  "name": "Canggu Ride",
+  "place": "Canggu",
+  "country": [
+    "ID"
+  ],
+  "kind": "district",
+  "summary": "Ride a motorbike through the real streets of Canggu in Bali. Five missions, starting with a pizza for friends",
+  "center": {
+    "lat": -8.6505,
+    "lon": 115.1318
+  },
+  "play": "https://canggu.cc/",
+  "links": [
+    {
+      "title": "Victor Metelskiy on X",
+      "url": "https://x.com/VictorMetelskiy/status/2138901259692437701"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Victor Metelskiy",
+      "url": "https://x.com/VictorMetelskiy"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Opus 5.6",
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

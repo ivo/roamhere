@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "saltburn",
+  "checked": "2027-01-01",
+  "name": "Saltburn",
+  "place": "Saltburn-by-the-Sea",
+  "country": [
+    "GB"
+  ],
+  "kind": "city",
+  "summary": "An English seaside town to walk, drive, cycle or cross as a gull, with minigolf, a pier and pizza to deliver",
+  "center": {
+    "lat": 54.5838,
+    "lon": -0.9722
+  },
+  "play": "https://saltburn.fun/",
+  "links": [
+    {
+      "title": "James on X",
+      "url": "https://x.com/JamesHealey94/status/2138704490358272185"
+    }
+  ],
+  "makers": [
+    {
+      "name": "James",
+      "url": "https://x.com/JamesHealey94"
+    }
+  ],
+  "ai": "ChatGPT",
+  "data": [
+    "OpenStreetMap",
+    "GBMaps",
+    "Ordnance Survey"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "fly",
+    "missions"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "vytegra",
+  "checked": "2027-01-01",
+  "name": "Вытегра",
+  "place": "Vytegra",
+  "country": [
+    "RU"
+  ],
+  "kind": "city",
+  "summary": "Drive a Lada through a small snowy town in northern Russia, with wooden houses, river locks and the real weather",
+  "center": {
+    "lat": 61.0064,
+    "lon": 36.4495
+  },
+  "play": "https://vytegra.up.railway.app/",
+  "links": [
+    {
+      "title": "Ivan Balukov on X",
+      "url": "https://x.com/balukov/status/2138642094495592518"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ivan Balukov",
+      "url": "https://x.com/balukov"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "MET Norway"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

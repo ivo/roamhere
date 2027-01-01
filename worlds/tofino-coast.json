@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "tofino-coast",
+  "checked": "2027-01-01",
+  "name": "Tofino",
+  "place": "Tofino",
+  "country": [
+    "CA"
+  ],
+  "kind": "region",
+  "summary": "Surf Cox Bay, walk through the rainforest, paddle a kayak, or cycle and skate along the coast of Vancouver Island",
+  "center": {
+    "lat": 49.1053,
+    "lon": -125.8743
+  },
+  "play": "https://tofino-coast.pages.dev/",
+  "links": [
+    {
+      "title": "Dylan Lister on X",
+      "url": "https://x.com/DylanLister88/status/2138406672532189287"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Dylan Lister",
+      "url": "https://x.com/DylanLister88"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "LidarBC"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "boat"
+  ]
+}

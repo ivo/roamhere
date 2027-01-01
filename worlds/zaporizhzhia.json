@@ -28,7 +28,7 @@
   ],
   "source": {
     "url": "https://github.com/vltansky/zp",
-    "licence": "no licence"
+    "licence": "AGPL-3.0"
   },
   "data": [
     "OpenStreetMap",

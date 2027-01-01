@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "nagoya-sky-view",
+  "checked": "2027-01-01",
+  "name": "Nagoya Sky View",
+  "place": "Nagoya",
+  "country": [
+    "JP"
+  ],
+  "kind": "city",
+  "summary": "Fly a drone from Nagoya Castle down between the houses, over more than 30,000 buildings, by day or at night",
+  "center": {
+    "lat": 35.1856,
+    "lon": 136.8997
+  },
+  "play": "https://nagoya-sky-view.pages.dev/",
+  "links": [
+    {
+      "title": "Tatsu on X",
+      "url": "https://x.com/tatsu_studio/status/2138506345787871439"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Tatsu",
+      "url": "https://x.com/tatsu_studio"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Claude Code",
+  "data": [
+    "PLATEAU"
+  ],
+  "tags": [
+    "fly"
+  ]
+}

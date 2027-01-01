@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "walled-montevideo",
+  "checked": "2027-01-01",
+  "name": "Montevideo amurallado",
+  "place": "Montevideo",
+  "country": [
+    "UY"
+  ],
+  "kind": "district",
+  "summary": "Montevideo behind its walls around 1810. Walk through the gate of the citadel, or lay today’s streets over it",
+  "center": {
+    "lat": -34.9067,
+    "lon": -56.2005
+  },
+  "play": "https://ciudadela.gustavguez.com/",
+  "links": [
+    {
+      "title": "Gustavo Rodríguez on X",
+      "url": "https://x.com/gustavguez/status/2138772216489676921"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Gustavo Rodríguez",
+      "url": "https://gustavguez.com/"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/gustavguez/ciudadela-3d",
+    "licence": "MIT"
+  },
+  "engine": "three.js",
+  "data": [
+    "Intendencia de Montevideo"
+  ],
+  "tags": [
+    "walk",
+    "missions",
+    "history"
+  ]
+}

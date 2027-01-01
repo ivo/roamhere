@@ -1,0 +1,30 @@
+{
+  "roamhere": "0.1",
+  "id": "mana-riga",
+  "checked": "2027-01-01",
+  "name": "Mana Rīga",
+  "place": "Riga",
+  "country": [
+    "LV"
+  ],
+  "kind": "city",
+  "summary": "Drive a trolleybus or a taxi through the real streets of Riga, race, or spend two minutes as a pigeon",
+  "center": {
+    "lat": 56.9466,
+    "lon": 24.1166
+  },
+  "play": "https://manariga.lv/",
+  "links": [
+    {
+      "title": "Mana Rīga on Instagram",
+      "url": "https://www.instagram.com/manarigalv"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "transit",
+    "missions",
+    "fly"
+  ]
+}

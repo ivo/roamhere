@@ -1,0 +1,30 @@
+{
+  "roamhere": "0.1",
+  "id": "mjolbyspelet",
+  "checked": "2027-01-01",
+  "name": "Mjölbyspelet",
+  "place": "Mjölby",
+  "country": [
+    "SE"
+  ],
+  "kind": "city",
+  "summary": "A whole Swedish town to walk, drive and fly through. Find your house, drive the bus or play minigolf by the river",
+  "center": {
+    "lat": 58.3262,
+    "lon": 15.1225
+  },
+  "play": "https://mjolbyspelet.se/",
+  "links": [
+    {
+      "title": "Mikael Emtinger on X",
+      "url": "https://x.com/mikaelemtinger/status/2138664635918348549"
+    }
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "transit",
+    "multiplayer"
+  ]
+}

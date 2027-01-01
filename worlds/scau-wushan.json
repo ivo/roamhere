@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "scau-wushan",
+  "checked": "2027-01-01",
+  "name": "游历五山 (Wushan)",
+  "place": "South China Agricultural University, Guangzhou",
+  "country": [
+    "CN"
+  ],
+  "kind": "campus",
+  "summary": "Ride a campus e-bike through the gate of SCAU, play football or badminton, and bring your friends online",
+  "center": {
+    "lat": 23.158,
+    "lon": 113.353
+  },
+  "play": "https://kevinyoung-kw.github.io/scau-wushan/",
+  "links": [
+    {
+      "title": "SCAU Wushan on GitHub",
+      "url": "https://github.com/KevinYoung-Kw/scau-wushan"
+    }
+  ],
+  "makers": [
+    {
+      "name": "KevinYoung-Kw",
+      "url": "https://github.com/KevinYoung-Kw"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/KevinYoung-Kw/scau-wushan",
+    "licence": "GPL-3.0"
+  },
+  "engine": "Wushan Engine",
+  "tags": [
+    "walk",
+    "bike",
+    "multiplayer"
+  ]
+}

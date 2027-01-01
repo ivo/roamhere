@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "indore-gully-diaries",
+  "checked": "2027-01-01",
+  "name": "Indore Gully Diaries II",
+  "place": "Indore",
+  "country": [
+    "IN"
+  ],
+  "kind": "district",
+  "summary": "Stand before Rajwada palace, take a motorcycle into the streets of Indore or stop for a game of gully cricket",
+  "center": {
+    "lat": 22.7187,
+    "lon": 75.8553
+  },
+  "play": "https://indore-gully-diaries-ii.beigelapis1024.chatgpt.site/",
+  "links": [
+    {
+      "title": "Ganeshp on X",
+      "url": "https://x.com/Ganeshp40964304/status/2138345204914827504"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ganeshp",
+      "url": "https://x.com/Ganeshp40964304"
+    }
+  ],
+  "ai": "ChatGPT",
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

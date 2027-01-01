@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "sanskari-nagari",
+  "checked": "2027-01-01",
+  "name": "Sanskari Nagari",
+  "place": "Vadodara",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Ride a scooter through Vadodara, dance garba with hundreds of people and settle traffic fines with a cup of chai",
+  "center": {
+    "lat": 22.2995,
+    "lon": 73.205
+  },
+  "play": "https://sanskari-nagari.vercel.app/",
+  "links": [
+    {
+      "title": "NisargXplores on X",
+      "url": "https://x.com/NisargPatel5563/status/2138524269390995915"
+    }
+  ],
+  "makers": [
+    {
+      "name": "NisargXplores",
+      "url": "https://x.com/NisargPatel5563"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/nisargpatel7042lva/sanskari-nagari",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}
