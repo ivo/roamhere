@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "palisades-tahoe",
+  "checked": "2027-01-01",
+  "name": "Palisades Tahoe Ski Simulation",
+  "place": "Olympic Valley",
+  "country": [
+    "US"
+  ],
+  "kind": "region",
+  "summary": "Ski four real mountains above Lake Tahoe from the top of the lift to the village, on the named runs or by any line you like",
+  "center": {
+    "lat": 39.1838,
+    "lon": -120.2417
+  },
+  "play": "https://palisades.slippytoad.com/",
+  "links": [
+    {
+      "title": "Nick Atkins on X",
+      "url": "https://x.com/slippytoad/status/2138905106229981570"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Nick Atkins",
+      "url": "https://x.com/slippytoad"
+    }
+  ],
+  "data": [
+    "USGS",
+    "OpenStreetMap"
+  ]
+}
