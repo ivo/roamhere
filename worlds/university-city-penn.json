@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "university-city-penn",
+  "checked": "2027-01-01",
+  "name": "University City",
+  "place": "University City, Philadelphia",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "The campus of Penn and the streets around it in late October, on foot, by bike or by car. Search for a building or a room",
+  "center": {
+    "lat": 39.9527,
+    "lon": -75.1969
+  },
+  "play": "https://university-city.evanhu.workers.dev/",
+  "links": [
+    {
+      "title": "Evan Hu on X",
+      "url": "https://x.com/hyf0823/status/2139090511499518269"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Evan Hu",
+      "url": "https://x.com/hyf0823"
+    }
+  ],
+  "data": [
+    "City of Philadelphia LiDAR"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike"
+  ]
+}
