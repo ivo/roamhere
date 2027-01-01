@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "penn-state-campus-simulator",
+  "checked": "2027-01-01",
+  "name": "Penn State Campus Simulator",
+  "place": "State College",
+  "country": [
+    "US"
+  ],
+  "kind": "campus",
+  "summary": "Meet others on Old Main Lawn in autumn, and go inside many of the campus buildings",
+  "center": {
+    "lat": 40.7965,
+    "lon": -77.8627
+  },
+  "play": "https://psu.campussimulator.com/",
+  "links": [
+    {
+      "title": "Aidan Zarski on X",
+      "url": "https://x.com/AidanZarski/status/2138746395331006485"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Aidan Zarski",
+      "url": "https://x.com/AidanZarski"
+    }
+  ],
+  "data": [
+    "USGS 3DEP"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly",
+    "multiplayer"
+  ]
+}

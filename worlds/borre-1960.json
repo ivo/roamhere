@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "borre-1960",
+  "checked": "2027-01-01",
+  "name": "Borre in the 1960s",
+  "place": "Borre",
+  "country": [
+    "NO"
+  ],
+  "kind": "district",
+  "summary": "A Norwegian village as it was around 1960. Click a house to read what is known about it. In Norwegian",
+  "center": {
+    "lat": 59.381,
+    "lon": 10.459
+  },
+  "play": "https://map.brudvik.org/",
+  "links": [
+    {
+      "title": "Borre3D on GitHub",
+      "url": "https://github.com/brudvik/Borre3D"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kjell Arne Brudvik",
+      "url": "https://www.brudvik.org/"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/brudvik/Borre3D",
+    "licence": "MIT"
+  },
+  "engine": "three.js",
+  "data": [
+    "Kartverket",
+    "OpenStreetMap",
+    "National Library of Norway"
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "history"
+  ]
+}

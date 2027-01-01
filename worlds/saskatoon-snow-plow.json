@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "saskatoon-snow-plow",
+  "checked": "2027-01-01",
+  "name": "Saskatoon Snow Plow",
+  "place": "Saskatoon",
+  "country": [
+    "CA"
+  ],
+  "kind": "city",
+  "summary": "Clear the snow from the real streets of Saskatoon, and mind the parked cars",
+  "center": {
+    "lat": 52.13,
+    "lon": -106.67
+  },
+  "play": "https://plow.vianbeni.ca/",
+  "links": [
+    {
+      "title": "Vianbeni",
+      "url": "https://vianbeni.ca/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Vianbeni",
+      "url": "https://vianbeni.ca/"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Natural Resources Canada"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

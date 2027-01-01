@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "bangor-1908",
+  "checked": "2027-01-01",
+  "name": "Bangor 1908",
+  "place": "Bangor",
+  "country": [
+    "GB"
+  ],
+  "kind": "district",
+  "summary": "Walk the Welsh High Street of about 1908, with its shops, horse carts and people in their best hats",
+  "center": {
+    "lat": 53.2275,
+    "lon": -4.128
+  },
+  "play": "https://greencat667.github.io/bangor-1908/walk.html",
+  "links": [
+    {
+      "title": "Bangor 1908 on GitHub",
+      "url": "https://github.com/greencat667/bangor-1908"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Christian Graham",
+      "url": "https://github.com/greencat667"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/greencat667/bangor-1908",
+    "licence": "MIT"
+  },
+  "ai": "Claude, Codex, Gemini",
+  "data": [
+    "Ordnance Survey 1899",
+    "Welsh Government LiDAR"
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

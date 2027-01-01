@@ -1,0 +1,46 @@
+{
+  "roamhere": "0.1",
+  "id": "meanwhile-in-tampere",
+  "checked": "2027-01-01",
+  "name": "Meanwhile in Tampere",
+  "place": "Tampere",
+  "country": [
+    "FI"
+  ],
+  "kind": "city",
+  "summary": "Walk the market square, sail on the lake, take the tram. There are 101 sights to find",
+  "center": {
+    "lat": 61.498,
+    "lon": 23.761
+  },
+  "play": "https://meanwhile-in-tampere.pages.dev/",
+  "links": [
+    {
+      "title": "Meanwhile in Tampere on GitHub",
+      "url": "https://github.com/technodromeltd/meanwhile-in-tampere"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Eero",
+      "url": "https://github.com/technodromeltd"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/technodromeltd/meanwhile-in-tampere",
+    "licence": "MIT"
+  },
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "National Land Survey of Finland",
+    "City of Tampere"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "boat",
+    "transit",
+    "bike"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "bornholm-rundt-76",
+  "checked": "2027-01-01",
+  "name": "Bornholm Rundt ’76",
+  "place": "Bornholm",
+  "country": [
+    "DK"
+  ],
+  "kind": "region",
+  "summary": "Around the Danish island in a 1976 sports car. An extra mode brings aliens and weapons",
+  "center": {
+    "lat": 55.13,
+    "lon": 14.92
+  },
+  "play": "https://iamdavidsen.github.io/bornholm-rundt-76/",
+  "links": [
+    {
+      "title": "Bornholm Rundt ’76 on GitHub",
+      "url": "https://github.com/iamdavidsen/bornholm-rundt-76"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Rasmus Davidsen",
+      "url": "https://github.com/iamdavidsen"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

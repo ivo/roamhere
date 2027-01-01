@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "manhattan-project-grok",
+  "checked": "2027-01-01",
+  "name": "The Manhattan Project",
+  "place": "New York",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Manhattan on foot, by taxi or by helicopter, with traffic, street stalls and steam from the road",
+  "center": {
+    "lat": 40.758,
+    "lon": -73.9855
+  },
+  "play": "https://the-manhattan-project-grok.com/",
+  "links": [
+    {
+      "title": "DogeDesigner on X",
+      "url": "https://x.com/cb_doge/status/2138744210824331484"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jason Ginsberg"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Grok 5",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

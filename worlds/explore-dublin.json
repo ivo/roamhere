@@ -1,0 +1,42 @@
+{
+  "roamhere": "0.1",
+  "id": "explore-dublin",
+  "checked": "2027-01-01",
+  "name": "Explore Dublin",
+  "place": "Dublin",
+  "country": [
+    "IE"
+  ],
+  "kind": "city",
+  "summary": "Cycle past Trinity College, or fly over the city as a pigeon",
+  "center": {
+    "lat": 53.3445,
+    "lon": -6.2592
+  },
+  "play": "https://explore-dublin.kgoucher.workers.dev/",
+  "links": [
+    {
+      "title": "Kieron Goucher on X",
+      "url": "https://x.com/n1mbus/status/2138676917318418447"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Kieron Goucher",
+      "url": "https://x.com/n1mbus"
+    }
+  ],
+  "ai": "ChatGPT Dot",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Office of Public Works",
+    "National Transport Authority"
+  ],
+  "tags": [
+    "bike",
+    "walk",
+    "drive",
+    "fly"
+  ]
+}

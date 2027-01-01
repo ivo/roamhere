@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "sf-racing",
+  "checked": "2027-01-01",
+  "name": "SF Racing",
+  "place": "San Francisco",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Drive over the Golden Gate Bridge and down the bends of Lombard Street. With weapons and police",
+  "center": {
+    "lat": 37.79,
+    "lon": -122.42
+  },
+  "play": "https://sfracing.app/",
+  "links": [
+    {
+      "title": "DogeDesigner on X",
+      "url": "https://x.com/cb_doge/status/2138745597108822213"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ethan Reid",
+      "url": "https://x.com/EthanReidMorro"
+    }
+  ],
+  "engine": "three.js",
+  "ai": "Grok 5",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "DataSF"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

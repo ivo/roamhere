@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "palace-of-yugoslavia",
+  "checked": "2027-01-01",
+  "name": "SIV",
+  "place": "Belgrade",
+  "country": [
+    "RS"
+  ],
+  "kind": "site",
+  "summary": "Walk from salon to salon in the government palace of Yugoslavia. In Serbian, with quotes by Tito",
+  "center": {
+    "lat": 44.8217,
+    "lon": 20.4283
+  },
+  "play": "https://yugo3d-siv.vercel.app/",
+  "links": [
+    {
+      "title": "Imponderabilia on X",
+      "url": "https://x.com/Elektro_Pionir/status/2138617859660034465"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Imponderabilia",
+      "url": "https://x.com/Elektro_Pionir"
+    }
+  ],
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "tikal-through-time",
+  "checked": "2027-01-01",
+  "name": "Tikal: A Journey Through Time",
+  "place": "Tikal",
+  "country": [
+    "GT"
+  ],
+  "kind": "site",
+  "summary": "Stand on the Great Plaza of the Maya city and move the years from 800 BC to today",
+  "center": {
+    "lat": 17.222,
+    "lon": -89.6237
+  },
+  "play": "https://farev.github.io/tikal-through-time/",
+  "links": [
+    {
+      "title": "Tikal on GitHub",
+      "url": "https://github.com/farev/tikal-through-time"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Fabian Arevalo",
+      "url": "https://www.fabianarevalo.com/"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "Mapzen Terrain Tiles"
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "history"
+  ]
+}

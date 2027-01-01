@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "la-ventana-kite",
+  "checked": "2027-01-01",
+  "name": "La Ventana · Kite Session",
+  "place": "La Ventana",
+  "country": [
+    "MX"
+  ],
+  "kind": "region",
+  "summary": "Kitesurf in the winter wind on a bay in Baja California Sur",
+  "center": {
+    "lat": 24.05,
+    "lon": -109.99
+  },
+  "play": "https://steveoscar.github.io/la-ventana-kite/",
+  "links": [
+    {
+      "title": "La Ventana on GitHub",
+      "url": "https://github.com/SteveOscar/la-ventana-kite"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Steven Olson",
+      "url": "https://github.com/SteveOscar"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "boat",
+    "missions"
+  ]
+}

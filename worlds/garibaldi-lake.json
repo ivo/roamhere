@@ -1,0 +1,30 @@
+{
+  "roamhere": "0.1",
+  "id": "garibaldi-lake",
+  "checked": "2027-01-01",
+  "name": "Garibaldi Lake",
+  "place": "Garibaldi Lake",
+  "country": [
+    "CA"
+  ],
+  "kind": "region",
+  "summary": "Fly low over a blue mountain lake in British Columbia",
+  "center": {
+    "lat": 49.935,
+    "lon": -123.02
+  },
+  "play": "https://three-garibaldi.netlify.app/",
+  "links": [
+    {
+      "title": "Three.js on X",
+      "url": "https://x.com/threejs/status/2136969966499090472"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "Copernicus"
+  ],
+  "tags": [
+    "fly"
+  ]
+}

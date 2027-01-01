@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "oberjoch",
+  "checked": "2027-01-01",
+  "name": "Oberjoch",
+  "place": "Oberjoch",
+  "country": [
+    "DE"
+  ],
+  "kind": "region",
+  "summary": "Ski down the real slopes of a Bavarian resort, by day or under floodlights, and ride the lifts",
+  "center": {
+    "lat": 47.517,
+    "lon": 10.417
+  },
+  "play": "https://oberjoch.ordian.ai/",
+  "links": [
+    {
+      "title": "Max Pfeiffer on X",
+      "url": "https://x.com/MaxPfeifferAI/status/2136576180719698328"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Max Pfeiffer",
+      "url": "https://x.com/MaxPfeifferAI"
+    }
+  ],
+  "ai": "GPT-6.3 Astra",
+  "data": [
+    "OpenStreetMap",
+    "LiDAR"
+  ],
+  "tags": [
+    "transit"
+  ]
+}

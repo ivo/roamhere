@@ -1,0 +1,33 @@
+{
+  "roamhere": "0.1",
+  "id": "djibouti-au-volant",
+  "checked": "2027-01-01",
+  "name": "Djibouti au volant",
+  "place": "Djibouti",
+  "country": [
+    "DJ"
+  ],
+  "kind": "city",
+  "summary": "Drive a green and white taxi along the sea and take people across the city",
+  "center": {
+    "lat": 11.588,
+    "lon": 43.145
+  },
+  "play": "https://taxi.buildwithabdallah.com/",
+  "links": [
+    {
+      "title": "Abdallah Tah",
+      "url": "https://www.buildwithabdallah.com/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Abdallah Tah",
+      "url": "https://github.com/Abdallah-Tah"
+    }
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

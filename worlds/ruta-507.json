@@ -1,0 +1,41 @@
+{
+  "roamhere": "0.1",
+  "id": "ruta-507",
+  "checked": "2027-01-01",
+  "name": "Ruta 507",
+  "place": "Panama City",
+  "country": [
+    "PA"
+  ],
+  "kind": "city",
+  "summary": "Drive a painted diablo rojo bus along the Cinta Costera, or take the jetpack. It follows the local time",
+  "center": {
+    "lat": 8.973,
+    "lon": -79.535
+  },
+  "play": "https://ruta507.anantek.com/",
+  "links": [
+    {
+      "title": "Cojarbi on X",
+      "url": "https://x.com/ayahni/status/2138749530677895271"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Cojarbi",
+      "url": "https://x.com/ayahni"
+    }
+  ],
+  "ai": "GPT-6.3 Astra",
+  "data": [
+    "OpenStreetMap",
+    "Mapzen Terrain Tiles",
+    "Municipio de Panamá"
+  ],
+  "tags": [
+    "drive",
+    "fly",
+    "walk",
+    "multiplayer"
+  ]
+}
