@@ -27,10 +27,6 @@
     }
   ],
   "engine": "three.js",
-  "source": {
-    "url": "https://github.com/Aayush0966/Streetahari",
-    "licence": "MIT"
-  },
   "data": [
     "OpenStreetMap",
     "Overture Maps",
