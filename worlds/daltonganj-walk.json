@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "daltonganj-walk",
+  "checked": "2027-01-01",
+  "name": "Daltonganj Walk",
+  "place": "Daltonganj",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Come home to a small town in Jharkhand, meet Raju at the clock tower and take an auto through the bazaar",
+  "center": {
+    "lat": 24.0397,
+    "lon": 84.0658
+  },
+  "play": "https://1-harshr.github.io/daltonganj-walk/",
+  "links": [
+    {
+      "title": "Daltonganj Walk on GitHub",
+      "url": "https://github.com/1-harshr/daltonganj-walk"
+    }
+  ],
+  "makers": [
+    {
+      "name": "1-harshr",
+      "url": "https://github.com/1-harshr"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/1-harshr/daltonganj-walk",
+    "licence": "no licence"
+  },
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "missions"
+  ]
+}

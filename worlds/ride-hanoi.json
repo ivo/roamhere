@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "ride-hanoi",
+  "checked": "2027-01-01",
+  "name": "Ride Hanoi",
+  "place": "Hanoi",
+  "country": [
+    "VN"
+  ],
+  "kind": "city",
+  "summary": "Ride a motorbike along the lakes at sunset, or play the last three days of the year as a delivery rider",
+  "center": {
+    "lat": 21.0436,
+    "lon": 105.8372
+  },
+  "play": "https://ridehanoi.pages.dev/",
+  "links": [
+    {
+      "title": "Thanh Nguyen on X",
+      "url": "https://x.com/tomnguyen_v/status/2138206455216193769"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Thanh Nguyen",
+      "url": "https://x.com/tomnguyen_v"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "drive",
+    "missions"
+  ]
+}

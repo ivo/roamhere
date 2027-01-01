@@ -1,0 +1,44 @@
+{
+  "roamhere": "0.1",
+  "id": "1337-khouribga",
+  "checked": "2027-01-01",
+  "name": "1337 Khouribga",
+  "place": "Khouribga",
+  "country": [
+    "MA"
+  ],
+  "kind": "campus",
+  "summary": "Meet others at a coding school in Morocco, play chess, drive through the car park and pet the campus cats",
+  "center": {
+    "lat": 32.8822,
+    "lon": -6.8978
+  },
+  "play": "https://1337-campus.benkhattab.com/",
+  "links": [
+    {
+      "title": "Mohammed on X",
+      "url": "https://x.com/mobenkhattab/status/2138028028219555927"
+    },
+    {
+      "title": "1337 Khouribga on GitHub",
+      "url": "https://github.com/1337Impact/1337-khouribga-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mohammed",
+      "url": "https://x.com/mobenkhattab"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/1337Impact/1337-khouribga-3d",
+    "licence": "MIT"
+  },
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "drive",
+    "bike",
+    "multiplayer"
+  ]
+}

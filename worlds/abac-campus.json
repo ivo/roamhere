@@ -1,0 +1,36 @@
+{
+  "roamhere": "0.1",
+  "id": "abac-campus",
+  "checked": "2027-01-01",
+  "name": "ABAC Campus",
+  "place": "Bang Sao Thong",
+  "country": [
+    "TH"
+  ],
+  "kind": "campus",
+  "summary": "Walk or cycle past the marble halls of Assumption University and collect twelve stamps on the way",
+  "center": {
+    "lat": 13.6138,
+    "lon": 100.8338
+  },
+  "play": "https://abac.auxiaoyou.com/",
+  "links": [
+    {
+      "title": "Travis Zhang on X",
+      "url": "https://x.com/hellotravisss/status/2137275075271516626"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Travis Zhang",
+      "url": "https://x.com/hellotravisss"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}

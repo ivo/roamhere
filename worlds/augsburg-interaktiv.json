@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "augsburg-interaktiv",
+  "checked": "2027-01-01",
+  "name": "Augsburg interaktiv",
+  "place": "Augsburg",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "Step into the Golden Hall, steer a kayak down the Olympic canoe course or fly over the old town",
+  "center": {
+    "lat": 48.3689,
+    "lon": 10.8986
+  },
+  "play": "https://augsburg-interactive.com/",
+  "links": [
+    {
+      "title": "Christian Strohmayr on X",
+      "url": "https://x.com/Chris_Strohmayr/status/2138618670989406349"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Christian Strohmayr",
+      "url": "https://x.com/Chris_Strohmayr"
+    }
+  ],
+  "data": [
+    "Bayerische Vermessungsverwaltung",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "boat",
+    "fly"
+  ]
+}

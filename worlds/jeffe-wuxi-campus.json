@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "jeffe-wuxi-campus",
+  "checked": "2027-01-01",
+  "name": "花瓣来信 (Jeffe Wuxi Campus)",
+  "place": "Wuxi",
+  "country": [
+    "CN"
+  ],
+  "kind": "campus",
+  "summary": "Cycle under the cherry trees of Wuxi University, change the season and look for letters and an orange cat",
+  "center": {
+    "lat": 31.5835,
+    "lon": 120.466
+  },
+  "play": "https://jeffe-wuxi-campus.pages.dev/",
+  "links": [
+    {
+      "title": "Jeffe Wuxi Campus on GitHub",
+      "url": "https://github.com/JeffeStudio/Jeffe-Wuxi-Campus"
+    }
+  ],
+  "makers": [
+    {
+      "name": "JeffeStudio",
+      "url": "https://github.com/JeffeStudio"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/JeffeStudio/Jeffe-Wuxi-Campus",
+    "licence": "no licence"
+  },
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "missions"
+  ]
+}
