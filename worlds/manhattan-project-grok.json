@@ -16,13 +16,14 @@
   "play": "https://the-manhattan-project-grok.com/",
   "links": [
     {
-      "title": "DogeDesigner on X",
-      "url": "https://x.com/cb_doge/status/2138744210824331484"
+      "title": "Jason Ginsberg on X",
+      "url": "https://x.com/JasonBud/status/2138740997534212226"
     }
   ],
   "makers": [
     {
-      "name": "Jason Ginsberg"
+      "name": "Jason Ginsberg",
+      "url": "https://x.com/JasonBud"
     }
   ],
   "engine": "three.js",
