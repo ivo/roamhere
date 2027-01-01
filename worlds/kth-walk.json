@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "kth-walk",
+  "checked": "2027-01-01",
+  "name": "KTH Walk",
+  "place": "Stockholm",
+  "country": [
+    "SE"
+  ],
+  "kind": "campus",
+  "summary": "Walk or cycle through the snow on the brick campus of KTH, past Christmas trees, the metro station and the student cafés",
+  "center": {
+    "lat": 59.347,
+    "lon": 18.072
+  },
+  "play": "https://kth-simulator.vercel.app/",
+  "links": [
+    {
+      "title": "KTH-simulator on GitHub",
+      "url": "https://github.com/Mihir-Bhargav/KTH-simulator"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Mihir Bhargav",
+      "url": "https://github.com/Mihir-Bhargav"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike"
+  ]
+}
