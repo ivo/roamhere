@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "montis-kuju",
+  "checked": "2027-01-01",
+  "name": "MONTIS",
+  "place": "Kujū Mountains",
+  "country": [
+    "JP"
+  ],
+  "kind": "region",
+  "summary": "Hike the Kujū Mountains on the trails or off them, in any season, hour and weather, or fly over the peaks like a bird",
+  "center": {
+    "lat": 33.0822,
+    "lon": 131.2489
+  },
+  "play": "https://kuju-simulator.pages.dev/",
+  "links": [
+    {
+      "title": "daisuke hizume on X",
+      "url": "https://x.com/daisukehizume/status/2138968570839302548"
+    }
+  ],
+  "makers": [
+    {
+      "name": "daisuke hizume",
+      "url": "https://x.com/daisukehizume"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "GSI Japan",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}
