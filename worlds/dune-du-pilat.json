@@ -1,0 +1,29 @@
+{
+  "roamhere": "0.1",
+  "id": "dune-du-pilat",
+  "checked": "2027-01-01",
+  "name": "Snow",
+  "place": "Dune du Pilat",
+  "country": [
+    "FR"
+  ],
+  "kind": "site",
+  "summary": "Snowboard down Europe’s tallest sand dune to the sea, in any direction you like, with sails out on the water",
+  "center": {
+    "lat": 44.5894,
+    "lon": -1.2131
+  },
+  "play": "https://etienne.design/tools/snowboard/?rendu=photo&glisse=snowboard&parcours=libre.pilatvagues&perso=snowlab",
+  "links": [
+    {
+      "title": "Etienne Mineur on X",
+      "url": "https://x.com/etienne_mineur/status/2139042578016153936"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Etienne Mineur",
+      "url": "https://x.com/etienne_mineur"
+    }
+  ]
+}
