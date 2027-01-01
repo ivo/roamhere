@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "pune-metro-simulator",
+  "checked": "2027-01-01",
+  "name": "Pune Metro Simulator",
+  "place": "Pune",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Drive the metro across Pune on three real lines, stop on the mark and leave on time. Or ride along and fly a drone",
+  "center": {
+    "lat": 18.507,
+    "lon": 73.805
+  },
+  "play": "https://metro-sim.unmesh.dev/",
+  "links": [
+    {
+      "title": "Unmesh Gundecha on X",
+      "url": "https://x.com/upgundecha/status/2138673755388064047"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Aarav Gundecha"
+    },
+    {
+      "name": "Unmesh Gundecha",
+      "url": "https://x.com/upgundecha"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "transit"
+  ]
+}
