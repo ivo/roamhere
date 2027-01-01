@@ -27,6 +27,10 @@
       "url": "https://x.com/0xaxit"
     }
   ],
+  "source": {
+    "url": "https://github.com/0xaxit/blrstartupclub",
+    "licence": "MIT"
+  },
   "data": [
     "OpenStreetMap"
   ],
