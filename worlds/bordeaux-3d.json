@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "bordeaux-3d",
+  "checked": "2027-01-01",
+  "name": "Bordeaux 3D",
+  "place": "Bordeaux",
+  "country": [
+    "FR"
+  ],
+  "kind": "city",
+  "summary": "Cycle from the Miroir d’eau to the old city gates, and read the story of the buildings you pass. In French",
+  "center": {
+    "lat": 44.8412,
+    "lon": -0.5697
+  },
+  "play": "https://bordeaux-3d.pages.dev/",
+  "links": [
+    {
+      "title": "Laura Decroix on X",
+      "url": "https://x.com/laura_decroix/status/2138962323494641842"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Laura Decroix",
+      "url": "https://x.com/laura_decroix"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "OpenCities",
+    "IGN",
+    "Bordeaux Métropole"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "drive",
+    "transit",
+    "boat",
+    "history"
+  ]
+}

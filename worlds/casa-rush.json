@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "casa-rush",
+  "checked": "2027-01-01",
+  "name": "Casa Rush",
+  "place": "Casablanca",
+  "country": [
+    "MA"
+  ],
+  "kind": "city",
+  "summary": "Drive along the Corniche to the Hassan II mosque at sunset, deliver spices or pick a stop on the four tram lines. In French",
+  "center": {
+    "lat": 33.605,
+    "lon": -7.632
+  },
+  "play": "https://mmgaquiz.com/casa/",
+  "links": [
+    {
+      "title": "MMGA on X",
+      "url": "https://x.com/makemorocco/status/2138689251604668427"
+    }
+  ],
+  "makers": [
+    {
+      "name": "MMGA",
+      "url": "https://x.com/makemorocco"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions",
+    "transit",
+    "boat",
+    "fly"
+  ]
+}

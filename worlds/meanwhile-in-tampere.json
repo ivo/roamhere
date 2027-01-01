@@ -2,7 +2,7 @@
   "roamhere": "0.1",
   "id": "meanwhile-in-tampere",
   "checked": "2027-01-01",
-  "name": "Meanwhile in Tampere",
+  "name": "Tampere 2027",
   "place": "Tampere",
   "country": [
     "FI"
@@ -13,11 +13,15 @@
     "lat": 61.498,
     "lon": 23.761
   },
-  "play": "https://meanwhile-in-tampere.pages.dev/",
+  "play": "https://tampere-2027.pages.dev/",
   "links": [
     {
-      "title": "Meanwhile in Tampere on GitHub",
-      "url": "https://github.com/technodromeltd/meanwhile-in-tampere"
+      "title": "Hero Labs on X",
+      "url": "https://x.com/hero_labss/status/2138956956882616790"
+    },
+    {
+      "title": "Tampere 2027 on GitHub",
+      "url": "https://github.com/technodromeltd/tampere-2027"
     }
   ],
   "makers": [
@@ -27,7 +31,7 @@
     }
   ],
   "source": {
-    "url": "https://github.com/technodromeltd/meanwhile-in-tampere",
+    "url": "https://github.com/technodromeltd/tampere-2027",
     "licence": "MIT"
   },
   "engine": "three.js",
