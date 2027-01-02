@@ -1,23 +1,23 @@
 {
   "roamhere": "0.1",
   "id": "austin-grackle",
-  "checked": "2027-01-01",
-  "name": "Austin Grackle",
+  "checked": "2027-01-02",
+  "name": "Austin Bat City",
   "place": "Austin",
   "country": [
     "US"
   ],
   "kind": "city",
-  "summary": "Be a grackle and fly between the towers of downtown Austin",
+  "summary": "Fly like a bat between the towers of downtown Austin, or stop in the air and look around",
   "center": {
     "lat": 30.265,
     "lon": -97.742
   },
-  "play": "https://killedbyapixel.github.io/AustinGrackle/",
+  "play": "https://killedbyapixel.github.io/AustinBatCity/",
   "links": [
     {
-      "title": "Austin Grackle on GitHub",
-      "url": "https://github.com/KilledByAPixel/AustinGrackle"
+      "title": "Austin Bat City on GitHub",
+      "url": "https://github.com/KilledByAPixel/AustinBatCity"
     }
   ],
   "makers": [
@@ -27,7 +27,7 @@
     }
   ],
   "source": {
-    "url": "https://github.com/KilledByAPixel/AustinGrackle",
+    "url": "https://github.com/KilledByAPixel/AustinBatCity",
     "licence": "MIT"
   },
   "engine": "LittleJS",
