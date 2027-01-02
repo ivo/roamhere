@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "malbun-ski",
+  "checked": "2027-01-02",
+  "name": "Malbun in 3D",
+  "place": "Malbun",
+  "country": [
+    "LI"
+  ],
+  "kind": "region",
+  "summary": "Ski wherever you like in Malbun, take the lift up again or try a race. In German",
+  "center": {
+    "lat": 47.102,
+    "lon": 9.609
+  },
+  "play": "https://sebastianbeck.li/malbun",
+  "links": [
+    {
+      "title": "Sebastian Beck on X",
+      "url": "https://x.com/sebastianbeck_/status/2138664522818682958"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sebastian Beck",
+      "url": "https://x.com/sebastianbeck_"
+    }
+  ],
+  "data": [
+    "swisstopo",
+    "OpenStreetMap",
+    "Open-Meteo"
+  ],
+  "tags": [
+    "missions"
+  ]
+}

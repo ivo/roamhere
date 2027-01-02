@@ -1,7 +1,7 @@
 {
   "roamhere": "0.1",
   "id": "walk-around-saigon",
-  "checked": "2026-12-24",
+  "checked": "2027-01-02",
   "name": "Đi bộ Sài Gòn",
   "place": "Ho Chi Minh City",
   "country": [
@@ -13,7 +13,7 @@
     "lat": 10.7798,
     "lon": 106.699
   },
-  "play": "https://walkaroundhcm.vercel.app/",
+  "play": "https://dibosaigon.vercel.app/",
   "links": [
     {
       "title": "Tin on X",

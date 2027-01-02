@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "sendai-sky",
+  "checked": "2027-01-02",
+  "name": "仙台SKY (Sendai Sky)",
+  "place": "Sendai",
+  "country": [
+    "JP"
+  ],
+  "kind": "city",
+  "summary": "Fly a drone from the castle hill or from the roof of a ramen shop, by day or at night. In Japanese",
+  "center": {
+    "lat": 38.26,
+    "lon": 140.87
+  },
+  "play": "https://jikaseimen.github.io/jikaseimenkirinji/sendai-sky.html",
+  "links": [
+    {
+      "title": "自家製麺キリンジ on X",
+      "url": "https://x.com/ramen_after_all/status/2138905788236406972"
+    }
+  ],
+  "makers": [
+    {
+      "name": "自家製麺キリンジ",
+      "url": "https://x.com/ramen_after_all"
+    }
+  ],
+  "data": [
+    "PLATEAU",
+    "GSI",
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "fly"
+  ]
+}

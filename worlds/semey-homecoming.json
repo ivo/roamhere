@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "semey-homecoming",
+  "checked": "2027-01-02",
+  "name": "Semey: Homecoming",
+  "place": "Semey",
+  "country": [
+    "KZ"
+  ],
+  "kind": "city",
+  "summary": "Come home to a snowy evening by the Irtysh. Walk or take a car. You carry a pistol",
+  "center": {
+    "lat": 50.4111,
+    "lon": 80.2275
+  },
+  "play": "https://semey3d.vercel.app/",
+  "links": [
+    {
+      "title": "stuppl on X",
+      "url": "https://x.com/yerali_stuppl/status/2138929051570221347"
+    }
+  ],
+  "makers": [
+    {
+      "name": "stuppl",
+      "url": "https://x.com/yerali_stuppl"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "multiplayer"
+  ]
+}

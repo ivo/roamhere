@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "haikou-bay",
+  "checked": "2027-01-02",
+  "name": "Haikou Bay",
+  "place": "Haikou",
+  "country": [
+    "CN"
+  ],
+  "kind": "city",
+  "summary": "Walk along the bay by the Cloudscape Pavilion, or fly over it, at any hour of the day",
+  "center": {
+    "lat": 20.05,
+    "lon": 110.32
+  },
+  "play": "https://haikou.leiping.dev/viewer/",
+  "links": [
+    {
+      "title": "Show HN: Haikou Bay",
+      "url": "https://news.ycombinator.com/item?id=50873660"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Perry Lei",
+      "url": "https://x.com/leiping_"
+    }
+  ],
+  "engine": "three.js",
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

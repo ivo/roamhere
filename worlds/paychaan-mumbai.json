@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "paychaan-mumbai",
+  "checked": "2027-01-02",
+  "name": "Paychaan",
+  "place": "Mumbai",
+  "country": [
+    "IN"
+  ],
+  "kind": "city",
+  "summary": "Wake up in a small room in Mumbai, go out on foot, drive a cab by the sea or carry lunch boxes",
+  "center": {
+    "lat": 18.944,
+    "lon": 72.823
+  },
+  "play": "https://paychaan.pages.dev/",
+  "links": [
+    {
+      "title": "Shrinish Vhanbatte on X",
+      "url": "https://x.com/bhattetweets/status/2139064718056931829"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Shrinish Vhanbatte",
+      "url": "https://x.com/bhattetweets"
+    }
+  ],
+  "ads": "The start page has a waitlist for a bigger PC game",
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}

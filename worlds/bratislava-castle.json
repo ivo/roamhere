@@ -1,0 +1,43 @@
+{
+  "roamhere": "0.1",
+  "id": "bratislava-castle",
+  "checked": "2027-01-02",
+  "name": "Bratislava Castle and Old Town",
+  "place": "Bratislava",
+  "country": [
+    "SK"
+  ],
+  "kind": "city",
+  "summary": "Walk through the castle and the old town, or look down on them from the air. In Slovak",
+  "center": {
+    "lat": 48.1421,
+    "lon": 17.1
+  },
+  "play": "https://lukaskraic.github.io/bratislava-castle-3d/",
+  "links": [
+    {
+      "title": "Bratislava Castle on GitHub",
+      "url": "https://github.com/lukaskraic/bratislava-castle-3d"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Lukas Kraic",
+      "url": "https://github.com/lukaskraic"
+    }
+  ],
+  "ai": "Claude Opus 5.5",
+  "engine": "Godot",
+  "source": {
+    "url": "https://github.com/lukaskraic/bratislava-castle-3d",
+    "licence": "MIT"
+  },
+  "data": [
+    "OpenStreetMap",
+    "ZBGIS"
+  ],
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

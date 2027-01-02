@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "nalanda-as-a-monk",
+  "checked": "2027-01-02",
+  "name": "Nālandā: Walk in as a monk",
+  "place": "Rajgir",
+  "country": [
+    "IN"
+  ],
+  "kind": "site",
+  "summary": "Put on a robe and walk into the old monastery university as a monk, around the year 680",
+  "center": {
+    "lat": 25.1357,
+    "lon": 85.4438
+  },
+  "play": "https://app.playatoms.com/nalanda",
+  "links": [
+    {
+      "title": "Ashwani Kottapalli on X",
+      "url": "https://x.com/AshwaniK39/status/2138860856301764766"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ashwani Kottapalli",
+      "url": "https://x.com/AshwaniK39"
+    }
+  ],
+  "ai": "Astra 6.3",
+  "ads": "The game runs on Atoms, the maker’s own platform",
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

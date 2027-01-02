@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "djir-prijepolje",
+  "checked": "2027-01-02",
+  "name": "Đir",
+  "place": "Prijepolje",
+  "country": [
+    "RS"
+  ],
+  "kind": "city",
+  "summary": "Choose a small old car and drive around a cartoon Prijepolje, with taxi shifts and burek to deliver",
+  "center": {
+    "lat": 43.3897,
+    "lon": 19.6487
+  },
+  "play": "https://djir.city/",
+  "links": [
+    {
+      "title": "RapTToR on X",
+      "url": "https://x.com/rapttors/status/2138833891548958874"
+    }
+  ],
+  "makers": [
+    {
+      "name": "RapTToR",
+      "url": "https://x.com/rapttors"
+    }
+  ],
+  "tags": [
+    "drive",
+    "missions",
+    "multiplayer"
+  ]
+}

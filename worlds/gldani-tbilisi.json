@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "gldani-tbilisi",
+  "checked": "2027-01-02",
+  "name": "გლდანი (Gldani)",
+  "place": "Tbilisi",
+  "country": [
+    "GE"
+  ],
+  "kind": "district",
+  "summary": "Walk or cycle between the tall blocks of Gldani, ride a bus or fly a drone. In Georgian and English",
+  "center": {
+    "lat": 41.793,
+    "lon": 44.823
+  },
+  "play": "https://irakli-research.github.io/gldani-map/",
+  "links": [
+    {
+      "title": "Gldani on GitHub",
+      "url": "https://github.com/irakli-research/gldani-map"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Irakli Kavtaradze",
+      "url": "https://github.com/irakli-research"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "transit"
+  ]
+}

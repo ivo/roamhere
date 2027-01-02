@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "kamakura-great-buddha-walk",
+  "checked": "2027-01-02",
+  "name": "Kamakura Great Buddha Walk",
+  "place": "Kamakura",
+  "country": [
+    "JP"
+  ],
+  "kind": "city",
+  "summary": "Be the Great Buddha: stand up, walk over the trees and roofs of Kamakura and look for twelve places",
+  "center": {
+    "lat": 35.3168,
+    "lon": 139.5357
+  },
+  "play": "https://yshutaro.github.io/kamakura-daibutsu-web/",
+  "links": [
+    {
+      "title": "シュウケン on X",
+      "url": "https://x.com/Shu_ken_ro/status/2139226355795660845"
+    }
+  ],
+  "makers": [
+    {
+      "name": "シュウケン",
+      "url": "https://x.com/Shu_ken_ro"
+    }
+  ],
+  "ai": "Claude Code",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "walk",
+    "missions"
+  ]
+}

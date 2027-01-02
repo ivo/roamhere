@@ -1,0 +1,34 @@
+{
+  "roamhere": "0.1",
+  "id": "campus-quest-eugene",
+  "checked": "2027-01-02",
+  "name": "Campus Quest",
+  "place": "Eugene",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "The campus in Eugene with ducks to throw and beavers to bonk, in the real weather of the hour",
+  "center": {
+    "lat": 44.0448,
+    "lon": -123.0726
+  },
+  "play": "https://nanitch.com/campus",
+  "links": [
+    {
+      "title": "Jason Page on X",
+      "url": "https://x.com/Jasonepage/status/2139078283740504216"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Jason Page",
+      "url": "https://x.com/Jasonepage"
+    }
+  ],
+  "tags": [
+    "walk",
+    "missions",
+    "multiplayer"
+  ]
+}

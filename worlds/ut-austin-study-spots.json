@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "ut-austin-study-spots",
+  "checked": "2027-01-02",
+  "name": "UT Austin in 3D",
+  "place": "Austin",
+  "country": [
+    "US"
+  ],
+  "kind": "city",
+  "summary": "Walk or fly over the campus, or sit down at a table, set a timer and study for real",
+  "center": {
+    "lat": 30.2849,
+    "lon": -97.736
+  },
+  "play": "https://synk.today/UT",
+  "links": [
+    {
+      "title": "Ali Khader on X",
+      "url": "https://x.com/ali_mkay/status/2138813325320307100"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ali Khader",
+      "url": "https://x.com/ali_mkay"
+    }
+  ],
+  "ai": "Claude",
+  "data": [
+    "OpenStreetMap",
+    "USGS",
+    "USDA"
+  ],
+  "ads": "A button leads to Synk, the maker’s study app",
+  "tags": [
+    "walk",
+    "fly"
+  ]
+}

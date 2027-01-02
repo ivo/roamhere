@@ -1,7 +1,7 @@
 {
   "roamhere": "0.1",
   "id": "kerala-3d",
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "name": "Kerala 3D",
   "place": "Kochi",
   "country": [
@@ -13,7 +13,7 @@
     "lat": 10.079,
     "lon": 76.34
   },
-  "play": "https://aswin-haridas.github.io/Kerala3d/",
+  "play": "https://kerala3d.chipped-falcon-67f.workers.dev/",
   "makers": [
     {
       "name": "aswin-haridas",

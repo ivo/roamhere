@@ -1,0 +1,38 @@
+{
+  "roamhere": "0.1",
+  "id": "pompeii-79",
+  "checked": "2027-01-02",
+  "name": "Pompeii 79: Before the Ash",
+  "place": "Pompeii",
+  "country": [
+    "IT"
+  ],
+  "kind": "site",
+  "summary": "Walk the streets of Pompeii and read what people wrote on the walls. In English and Russian",
+  "center": {
+    "lat": 40.7497,
+    "lon": 14.4869
+  },
+  "play": "https://pompeii-79.pages.dev/",
+  "links": [
+    {
+      "title": "Akero on X",
+      "url": "https://x.com/SultanAkero/status/2139018174821695591"
+    },
+    {
+      "title": "Pompeii 79 on GitHub",
+      "url": "https://github.com/SultanKent/pompeii-79"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Akero",
+      "url": "https://x.com/SultanAkero"
+    }
+  ],
+  "ai": "GPT-6.3 Astra",
+  "tags": [
+    "walk",
+    "history"
+  ]
+}

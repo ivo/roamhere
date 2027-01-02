@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "into-the-qingming-scroll",
+  "checked": "2027-01-02",
+  "name": "清明上河图 · 入画 (Into the Qingming Scroll)",
+  "place": "Kaifeng",
+  "country": [
+    "CN"
+  ],
+  "kind": "city",
+  "summary": "Take a photo of an old scroll, step into it and walk over the Rainbow Bridge. In Chinese",
+  "center": {
+    "lat": 34.7895,
+    "lon": 114.349
+  },
+  "play": "https://qingming.hashneuron.space/",
+  "links": [
+    {
+      "title": "王小庄 on X",
+      "url": "https://x.com/BlockInsight214/status/2139146836820803785"
+    }
+  ],
+  "makers": [
+    {
+      "name": "王小庄",
+      "url": "https://x.com/BlockInsight214"
+    }
+  ],
+  "ai": "Grok 5",
+  "tags": [
+    "walk",
+    "history",
+    "missions"
+  ]
+}

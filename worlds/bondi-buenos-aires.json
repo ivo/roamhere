@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "bondi-buenos-aires",
+  "checked": "2027-01-02",
+  "name": "Bondi",
+  "place": "Buenos Aires",
+  "country": [
+    "AR"
+  ],
+  "kind": "city",
+  "summary": "Drive a city bus past the Obelisk, on the route or wherever you like. The game counts the insults",
+  "center": {
+    "lat": -34.6037,
+    "lon": -58.3816
+  },
+  "play": "https://blood-bondi.vercel.app/",
+  "links": [
+    {
+      "title": "Facuu on X",
+      "url": "https://x.com/Facuuurz/status/2138976032678166713"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Facuu",
+      "url": "https://x.com/Facuuurz"
+    }
+  ],
+  "engine": "three.js",
+  "data": [
+    "OpenStreetMap",
+    "GCBA, BA Data"
+  ],
+  "tags": [
+    "drive",
+    "transit",
+    "missions"
+  ]
+}

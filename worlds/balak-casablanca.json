@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "balak-casablanca",
+  "checked": "2027-01-02",
+  "name": "Balak!",
+  "place": "Casablanca",
+  "country": [
+    "MA"
+  ],
+  "kind": "city",
+  "summary": "Carry hot bread, mint tea and fish through Casablanca by bike, and try not to drop any of it",
+  "center": {
+    "lat": 33.592,
+    "lon": -7.619
+  },
+  "play": "https://balak.bellarej.app/",
+  "links": [
+    {
+      "title": "Supersen on X",
+      "url": "https://x.com/supersen0/status/2139112589573677082"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Supersen",
+      "url": "https://x.com/supersen0"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "tags": [
+    "bike",
+    "missions"
+  ]
+}

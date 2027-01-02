@@ -1,0 +1,39 @@
+{
+  "roamhere": "0.1",
+  "id": "duesseldorf-in-3d",
+  "checked": "2027-01-02",
+  "name": "Düsseldorf in 3D",
+  "place": "Düsseldorf",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "Walk through the old town or along the Kö, ride a bus or take a pedal boat, in the time and weather of now",
+  "center": {
+    "lat": 51.225,
+    "lon": 6.776
+  },
+  "play": "https://duesseldorf.3dcity.live/en",
+  "links": [
+    {
+      "title": "Düsseldorf in 3D on Instagram",
+      "url": "https://www.instagram.com/p/Dhio0_sAa5m/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Michael van Bonn",
+      "url": "https://duesseldorf.3dcity.live/en"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "Geobasis NRW"
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "boat",
+    "transit"
+  ]
+}

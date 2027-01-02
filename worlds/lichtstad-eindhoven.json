@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "lichtstad-eindhoven",
+  "checked": "2027-01-02",
+  "name": "Lichtstad",
+  "place": "Eindhoven",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Be the last lamplighter of Eindhoven: walk or cycle, talk to people and bring back the light",
+  "center": {
+    "lat": 51.4426,
+    "lon": 5.4781
+  },
+  "play": "https://lichtstad.gleviosaa.workers.dev/",
+  "links": [
+    {
+      "title": "Lichtstad Game on X",
+      "url": "https://x.com/playlichtstad/status/2138901927660585101"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Lichtstad Game",
+      "url": "https://x.com/playlichtstad"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "3DBAG",
+    "PDOK"
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "missions",
+    "multiplayer"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "poznan-bike-and-jetpack",
+  "checked": "2027-01-02",
+  "name": "Poznań: By bike and jetpack",
+  "place": "Poznań",
+  "country": [
+    "PL"
+  ],
+  "kind": "city",
+  "summary": "Cycle over the Old Market Square, then press J and fly over the roofs with a jetpack",
+  "center": {
+    "lat": 52.4082,
+    "lon": 16.9335
+  },
+  "play": "https://tanzanite69.github.io/poznan-jetpack/",
+  "links": [
+    {
+      "title": "Ivan Matz on X",
+      "url": "https://x.com/iva_matz/status/2138316718548328610"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Ivan Matz",
+      "url": "https://x.com/iva_matz"
+    }
+  ],
+  "ai": "Claude",
+  "data": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "GEOPOZ",
+    "Mapterhorn"
+  ],
+  "tags": [
+    "bike",
+    "fly"
+  ]
+}

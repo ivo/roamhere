@@ -1,0 +1,40 @@
+{
+  "roamhere": "0.1",
+  "id": "utrecht-in-3d",
+  "checked": "2027-01-02",
+  "name": "Utrecht in 3D",
+  "place": "Utrecht",
+  "country": [
+    "NL"
+  ],
+  "kind": "city",
+  "summary": "Look up at the Dom, walk along the Oudegracht, ride a bus or take a pedal boat, in the time and weather of now",
+  "center": {
+    "lat": 52.0907,
+    "lon": 5.1214
+  },
+  "play": "https://utrecht.3dcity.live/en",
+  "links": [
+    {
+      "title": "Utrecht in 3D on Instagram",
+      "url": "https://www.instagram.com/reel/DhiP9Z8BLuE/"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Michael van Bonn",
+      "url": "https://utrecht.3dcity.live/en"
+    }
+  ],
+  "data": [
+    "OpenStreetMap",
+    "3DBAG",
+    "Gemeente Utrecht"
+  ],
+  "tags": [
+    "walk",
+    "fly",
+    "boat",
+    "transit"
+  ]
+}
