@@ -1,0 +1,37 @@
+{
+  "roamhere": "0.1",
+  "id": "saigon-by-scooter",
+  "checked": "2027-01-02",
+  "name": "Saigon by Scooter",
+  "place": "Ho Chi Minh City",
+  "country": [
+    "VN"
+  ],
+  "kind": "city",
+  "summary": "Ride a scooter through the traffic of Saigon, deliver parcels or get off and walk. The story mode needs an account",
+  "center": {
+    "lat": 10.7757,
+    "lon": 106.7004
+  },
+  "play": "https://saigonbyscooter.com/",
+  "links": [
+    {
+      "title": "LeTyson131994 on X",
+      "url": "https://x.com/LeTyson131994/status/2139179168323743761"
+    }
+  ],
+  "makers": [
+    {
+      "name": "LeTyson131994",
+      "url": "https://x.com/LeTyson131994"
+    }
+  ],
+  "data": [
+    "OpenStreetMap"
+  ],
+  "tags": [
+    "walk",
+    "drive",
+    "missions"
+  ]
+}
