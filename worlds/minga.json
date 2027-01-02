@@ -1,0 +1,35 @@
+{
+  "roamhere": "0.1",
+  "id": "minga",
+  "checked": "2027-01-02",
+  "name": "Minga",
+  "place": "Munich",
+  "country": [
+    "DE"
+  ],
+  "kind": "city",
+  "summary": "Munich today and around 1175, in 1570 and in 1810. Walk, ride a bicycle or fly over the roofs as a pigeon",
+  "center": {
+    "lat": 48.1374,
+    "lon": 11.5755
+  },
+  "play": "https://minga.city/",
+  "links": [
+    {
+      "title": "Sascha Jürgens on X",
+      "url": "https://x.com/agilofingr/status/2139002457581600890"
+    }
+  ],
+  "makers": [
+    {
+      "name": "Sascha Jürgens",
+      "url": "https://x.com/agilofingr"
+    }
+  ],
+  "tags": [
+    "walk",
+    "bike",
+    "fly",
+    "history"
+  ]
+}
